@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-11-28",
-   "made": "4 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 260 h (expected every 14 h or les); KPC-Data watchdog (Key bots); flow board (silent: no finished run in 200 h (expected every 26 h or les); park-info engine (silent: no finished run in 50 h (expected every ",
+   "made": "5 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 262 h (expected every 14 h or les); KPC-Data watchdog (Key bots); flow board (silent: no finished run in 202 h (expected every 26 h or les); park-info engine (silent: no finished run in 53 h (expected every ",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46168941822",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46182393031",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,9 +1092,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-11-28",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46168941822",
+   "made": "2026-11-28 19:41 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Nov 28 19:11 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46182393031",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1214,7 +1214,7 @@
    "last_run": "2026-11-28",
    "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46168941822",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46182393031",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
@@ -1307,7 +1307,7 @@
   },
   "waiting room": {
    "last_run": "2026-11-28",
-   "made": "heartbeat 3 h old, 35 files waiting",
+   "made": "heartbeat 1 h old, 35 files waiting",
    "result": "green",
    "waiting_on": "nothing"
   },
