@@ -1,5 +1,5 @@
 {
- "made": "2026-11-29 12:57 UTC",
+ "made": "2026-11-29 19:16 UTC",
  "snap": {
   "date": "2026-11-29",
   "outlines": {
@@ -1385,9 +1385,9 @@
   "Storage keeper (weekly)": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "STORAGE WARNING: KPC-Links 731 MB (line 650); KPC-Data 783 MB (line 400) / KPC-Links 731 MB, KPC-Data 783 MB, branch lookup 0 MB, branch picture-maps 89 MB, artifacts MB (this repo) 1197 MB",
+   "made": "STORAGE WARNING: KPC-Links 731 MB (line 650); KPC-Data 821 MB (line 400) / KPC-Links 731 MB, KPC-Data 821 MB, branch lookup 0 MB, branch picture-maps 89 MB, artifacts MB (this repo) 1361 MB",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46252301046",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46291224774",
    "waiting_on": "HQ: over the line = decide (squash / move files); the keeper never rewrites main"
   },
   "T1 map-match": {
@@ -1417,9 +1417,9 @@
   "Tool trial: audit": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "exit 0 2026-11-29: done in 8.5 min: ../out/audit/summary.md, worst.csv, questions.json",
+   "made": "exit 0 2026-11-29: done in 23.7 min: ../out/audit/summary.md, worst.csv, questions.json",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
    "waiting_on": "chat 11 grades tools-out/audit/ against the spec pass mark; open files only when red"
   },
   "Tool trial: inspire": {
@@ -1433,9 +1433,9 @@
   "Tool trial: missedfers": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "exit 0 2026-11-29: 2026-11-29T06:19:04 exit 0",
+   "made": "exit 0 2026-11-29: 2026-11-29T14:37:59 exit 0",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
    "waiting_on": "chat 11 grades tools-out/missedfers/ against the spec pass mark; open files only when red"
   },
   "Tool trial: parcels": {
@@ -1473,9 +1473,9 @@
   "Tool trial: trace": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "exit 0 2026-11-29: done in 0 s; 0 requests; 0 left",
+   "made": "exit 0 2026-11-29: done in 1 s; 0 requests; 0 left",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
    "waiting_on": "chat 11 grades tools-out/trace/ against the spec pass mark; open files only when red"
   },
   "Tool trial: watch": {
@@ -1616,9 +1616,9 @@
  "storage": {
   "date": "2026-11-29",
   "KPC-Links": 731,
-  "KPC-Data": 783,
+  "KPC-Data": 821,
   "branch lookup": 0,
   "branch picture-maps": 89,
-  "artifacts MB (this repo)": 1197
+  "artifacts MB (this repo)": 1361
  }
 }
