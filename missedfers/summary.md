@@ -1,4 +1,4 @@
-# Missed 2-fer leads (2026-11-22)
+# Missed 2-fer leads (2026-11-29)
 
 Leads only: the official outlines and the club's 2-fer rules decide. No callsigns are kept here.
 
@@ -61,4 +61,4 @@ Rejected: below thresholds 631, known (already ours) 164, too far apart 123
 | 40 | US-3788 | US-3803 | Wickliffe Mounds State Historic Site / Coil Estate Wildlife Management Area | US-KY | 4 | 3 | 8.87 | pin/pin | check-official-map |
 | 41 | US-3803 | US-3838 | Coil Estate Wildlife Management Area / Winford Wildlife Management Area | US-KY | 4 | 3 | 3.55 | pin/pin | check-official-map |
 
-Source: https://api.pota.app (park lists and activation histories), read 2026-11-22.
+Source: https://api.pota.app (park lists and activation histories), read 2026-11-29.
