@@ -3,7 +3,7 @@
 - tool version 1.0.0; areas: all US, then all Canada
 - work items: 279 done of 279 - complete
 - parks with an official size: 2967; flagged: 192; unmatched rows: 318322
-- web requests this run: 7
+- web requests this run: 24
 
 ## One line per agency
 
@@ -48,7 +48,7 @@
 - US-CO | U.S. Fish and Wildlife Service | read OK (pdf table "Table 3. National Wildlife Refuges": 21 pages, 620 rows read, 1 lines not read, 0 rows not adding up; all 56 blocks add up to the list's own totals; 39 units printed in several places; 11 rows under no state the tool knows) | rows read 12, matched 8, unmatched 4, flagged 0 | https://www.fws.gov/sites/default/files/documents/2026-01/2025_annual_report_of_lands_data_tables-v2.pdf
 - US-CO | USDA Forest Service | failed: blocked by robots.txt | rows read 0, matched 0, unmatched 0, flagged 0 | https://usfs-public.app.box.com/index.php?rm=box_download_shared_file&shared_name=rhq1lm3rq3wauhtz6yulanuzoijaaqsw&file_id=f_2146441076608
 - US-CO | USDA Forest Service (hand copy) | read OK (hand sizes) | rows read 13, matched 12, unmatched 1, flagged 0 | https://usfs-public.app.box.com/s/rhq1lm3rq3wauhtz6yulanuzoijaaqsw/folder/360409342995
-- US-CT | CT DEEP State Parks | read OK (csv); kept: the re-read on 2026-11-29 failed (failed: network error: HostRefused: <urlopen error services1.arcgis.com: services*.arcgis.com, saved copies only (no liv) | rows read 491, matched 140, unmatched 351, flagged 4 | https://geodata.ct.gov/api/download/v1/items/ce4e1d1825154603b9b48d861bb050ff/csv?layers=0
+- US-CT | CT DEEP State Parks | read OK (csv); kept: the re-read on 2026-11-29 failed (failed: size column 'ACRE GIS' not found (columns: )) | rows read 491, matched 140, unmatched 351, flagged 4 | https://geodata.ct.gov/api/download/v1/items/ce4e1d1825154603b9b48d861bb050ff/csv?layers=0
 - US-CT | CT DEEP Wildlife Division | read OK (csv); kept: the re-read on 2026-11-29 failed (failed: size column 'ACRE GIS' not found (columns: )) | rows read 491, matched 134, unmatched 357, flagged 4 | https://geodata.ct.gov/api/download/v1/items/ce4e1d1825154603b9b48d861bb050ff/csv?layers=0
 - US-CT | National Park Service | read OK (xlsx) | rows read 436, matched 263, unmatched 173, flagged 10 | https://www.nps.gov/subjects/lwcf/upload/NPS-Acreage-09-30-2026.xlsx
 - US-DC | National Park Service | read OK (xlsx) | rows read 436, matched 263, unmatched 173, flagged 10 | https://www.nps.gov/subjects/lwcf/upload/NPS-Acreage-09-30-2026.xlsx
