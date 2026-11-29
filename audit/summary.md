@@ -23,9 +23,9 @@ It decides nothing: it ranks. Score 0 = all pass; +3 OUTSIDE / WAY OFF / MISMATC
 
 ## US-TN
 
-- parks: 277 (235 with an outline graded, 14 with no outline, 28 with records this tool can't read)
-- pass every test: 136; have flags: 141; source down (retry): 235
-- flags: NEAR 72, TINY HOLES 42, SLIVERS 28, SELF-INTERSECTION 27, DUPLICATE 24, SPILL 15, OUTSIDE 10, MISMATCH 8, CONFLICT 5, WEAK 3, SCATTERED 2
+- parks: 277 (234 with an outline graded, 14 with no outline, 29 with records this tool can't read)
+- pass every test: 137; have flags: 140; source down (retry): 236
+- flags: NEAR 72, TINY HOLES 42, SLIVERS 28, SELF-INTERSECTION 27, DUPLICATE 24, SPILL 14, OUTSIDE 10, MISMATCH 8, CONFLICT 5, WEAK 3, SCATTERED 2
 
 | score | ref | park | why |
 |---|---|---|---|

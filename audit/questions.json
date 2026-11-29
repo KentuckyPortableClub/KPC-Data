@@ -14,9 +14,9 @@
   "US-TN": {
    "built": "2026-11-29",
    "parks": 277,
-   "flagged": 141,
+   "flagged": 140,
    "asked": 50,
-   "source_down": 235
+   "source_down": 236
   },
   "CA-ON": {
    "built": "2026-11-29",
@@ -2475,38 +2475,6 @@
   },
   {
    "area": "US-TN",
-   "ref": "US-0034",
-   "park": "Great Smoky Mountains National Park",
-   "tier": "audit",
-   "why": "SPILL: The outline covers 52% of US-6264 Roundtop Mountain State Natural Area, with no 2-fer row (maybe the wrong record).",
-   "kind": "map accuracy",
-   "record": "padus#3448",
-   "record_name": "Great Smoky Mountains National Park",
-   "acres_approx": 241082.0,
-   "layer": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0",
-   "agency": "",
-   "record_link": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0/query?objectIds=3448&outFields=*&returnGeometry=false&f=html",
-   "pota_link": "https://pota.app/#/park/US-0034",
-   "question": "Is this saved outline right for this park? Check the record against the agency's own map and POTA's park page. Answer YES (keep), NO (wrong record or wrong land), or NOT SURE.",
-   "answer": null,
-   "checked_by": null,
-   "how": null,
-   "source": "KPC 10 map audit, 2026-11-29",
-   "st": "US-TN",
-   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0/query?objectIds=3448&outFields=*&returnGeometry=false&f=html",
-   "name_field": "",
-   "licence": "",
-   "note": "score 3: T6 SPILL",
-   "score": 3,
-   "picture": "",
-   "flags": [
-    "SPILL"
-   ],
-   "down": false,
-   "repaired": false
-  },
-  {
-   "area": "US-TN",
    "ref": "US-0533",
    "park": "Chickasaw National Wildlife Refuge",
    "tier": "audit",
@@ -3321,6 +3289,39 @@
    "flags": [
     "SELF-INTERSECTION",
     "SLIVERS"
+   ],
+   "down": false,
+   "repaired": true
+  },
+  {
+   "area": "US-TN",
+   "ref": "US-0642",
+   "park": "Natchez Trace Parkway National Parkway",
+   "tier": "audit",
+   "why": "SELF-INTERSECTION: The shape has problems: Ring Self-intersection[-89.9755724943113 32.5252903653566] (+1 more flag).",
+   "kind": "map accuracy",
+   "record": "padus#3552",
+   "record_name": "Natchez Trace Parkway",
+   "acres_approx": 31527.2,
+   "layer": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0",
+   "agency": "",
+   "record_link": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0/query?objectIds=3552&outFields=*&returnGeometry=false&f=html",
+   "pota_link": "https://pota.app/#/park/US-0642",
+   "question": "Is this saved outline right for this park? Check the record against the agency's own map and POTA's park page. Answer YES (keep), NO (wrong record or wrong land), or NOT SURE.",
+   "answer": null,
+   "checked_by": null,
+   "how": null,
+   "source": "KPC 10 map audit, 2026-11-29",
+   "st": "US-TN",
+   "url": "https://edits.nationalmap.gov/arcgis/rest/services/PAD-US/PAD_US/MapServer/0/query?objectIds=3552&outFields=*&returnGeometry=false&f=html",
+   "name_field": "",
+   "licence": "",
+   "note": "score 2: T5 SELF-INTERSECTION, T8 DUPLICATE",
+   "score": 2,
+   "picture": "",
+   "flags": [
+    "SELF-INTERSECTION",
+    "DUPLICATE"
    ],
    "down": false,
    "repaired": true
