@@ -2,11 +2,11 @@
 
 Leads only: the official outlines and the club's 2-fer rules decide. No callsigns are kept here.
 
-Areas asked: 1. Parks with history: 193. Raw same-day pairs: 959. Rove days dropped: 327. Pairs listed: 41. Problems: 0.
+Areas asked: 1. Parks with history: 193. Raw same-day pairs: 961. Rove days dropped: 328. Pairs listed: 41. Problems: 0.
 
 Known live-list pairs seen in raw counts with >= 3 activators: 62 (all excluded from the list).
 
-Rejected: below thresholds 631, known (already ours) 164, too far apart 123
+Rejected: below thresholds 632, known (already ours) 164, too far apart 124
 
 ## Counts per area and route
 
