@@ -2,13 +2,13 @@
 
 | area | SAME | FIRST LOOK | GREW | SHRANK | MOVED | RECORD GONE | RENAMED | LAYER MOVED | SOURCE DOWN | CAN'T TELL |
 |---|---|---|---|---|---|---|---|---|---|---|
-| US-KY | 0 | 173 | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 2 |
-| US-TN | 0 | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
-| CA-ON | 0 | 812 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 141 |
+| US-KY | 173 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 18 | 2 |
+| US-TN | 28 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 235 | 0 |
+| CA-ON | 812 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 141 |
 
 ## Changed parks (1)
 
-- **CA-ON CA-1545 Nipigon River Conservation Reserve**: RECORD GONE. No longer on the agency's layer: record 8433 ('NIPIGON RIVER CONSERVATION RESERVE') on Ontario cons (a record named 'NIPIGON RIVER CONSERVATION RESERVE' is on the layer as number 22401: probably renumbered). First look at this park: its fingerprint was saved; changes are reported from the next run. 100.0% of the old outline is still inside the new one.
+- **CA-ON CA-1545 Nipigon River Conservation Reserve**: RECORD GONE. No longer on the agency's layer: record 8433 ('NIPIGON RIVER CONSERVATION RESERVE') on Ontario cons (a record named 'NIPIGON RIVER CONSERVATION RESERVE' is on the layer as number 22401: probably renumbered). 100.0% of the old outline is still inside the new one.
 
 ## Could not check (396), tried again next run
 
@@ -52,4 +52,4 @@
 - CAN'T TELL (1): This park could not be checked: no layer address for 'ON-LSRCA Lak' in layers.json or the tool's list. Parks: CA-6358.
 - CAN'T TELL (1): This park could not be checked: no layer address for 'Hard look~17' in layers.json or the tool's list. Parks: CA-6617.
 
-Layers: 26 looked at, 0 not edited since the last run. Web requests this run: 383.
+Layers: 26 looked at, 4 not edited since the last run. Web requests this run: 146.
