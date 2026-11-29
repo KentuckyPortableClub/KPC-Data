@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-29T09:26Z",
+ "checked": "2026-11-29T10:26Z",
  "switched_on": false,
  "results": [
   {
@@ -280,6 +280,33 @@
    "net": true
   },
   {
+   "path": "data/wwff/EAFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "723937a601d94678",
+   "net": false
+  },
+  {
+   "path": "data/wwff/LAFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "3e4a26adef5e3440",
+   "net": false
+  },
+  {
+   "path": "data/wwff/OEFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "3105e5f3810b6522",
+   "net": false
+  },
+  {
    "path": "data/wwff/PAFF.json",
    "kind": "wwff",
    "why": [],
@@ -294,8 +321,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "1561165fa08fb687",
-   "net": true
+   "fp": "5c9bd5591f1e02db",
+   "net": false
   },
   {
    "path": "data/wwff/S5FF.json",
@@ -312,8 +339,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "1636e50dc009c221",
-   "net": true
+   "fp": "169df9c50643ac1b",
+   "net": false
   },
   {
    "path": "data/wwff/VEFF.json",

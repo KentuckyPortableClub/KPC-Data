@@ -1,4 +1,4 @@
-# Waiting for a grader (2026-11-29 09:26Z, written by the waiting room)
+# Waiting for a grader (2026-11-29 10:26Z, written by the waiting room)
 Rows the same as the live (already graded) copy keep their old YES: check only the NEW + CHANGED rows listed. Held = a check failed: fix first.
 
 - **data/campinfo/US-CO.json** (campinfo, PASS; grader chat 11): 154 new, 501 changed, 2 gone, 102 same (carried); check: CO-0068ac64ff, CO-0511b3728f, CO-0757f2fc8d, CO-09ac37a889, CO-0bcea7b416, CO-0c29ced837, CO-0e7cc0fe0f, CO-148ab21b82, CO-18b78e2d0d, CO-1dd9a7a093, CO-1fd8f69ef5, CO-23cf27e39a, CO-26a7d73e76, CO-280ffd6a5d, CO-285d7da9b5, CO-28f9330e93, CO-2fd063bcf1, CO-3430931b23, CO-3baf5babf4, CO-3d7279f592, CO-4098208f31, CO-42605599db, CO-45b34a6a39, CO-464c77c1bc, CO-46d010e0fe ...
@@ -26,10 +26,13 @@ Rows the same as the live (already graded) copy keep their old YES: check only t
 - **data/campstate/US-VT.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 147 same (carried)
 - **data/us-key/index.json** (key, PASS; grader chat 11 (+ chat 2 G-4); held build US-44613348117): 0 new, 50 changed, 0 gone, 0 same (carried); check: AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, LA, MA, MD, ME, MI, MN, MO, MS ...
 - **data/world-key/AU.json** (key, PASS; grader chat 11 (+ chat 2 G-4); held build NONE (no build stamp: a YES cannot name a build yet)): 0 new, 1 changed, 0 gone, 10738 same (carried); check: AU-8945
+- **data/wwff/EAFF.json** (wwff, PASS; grader chat 11): 0 new, 3 changed, 0 gone, 2769 same (carried); check: EAFF-1735, EAFF-2759, EAFF-2774
+- **data/wwff/LAFF.json** (wwff, PASS; grader chat 11): 0 new, 2 changed, 0 gone, 678 same (carried); check: LAFF-0046, LAFF-0268
+- **data/wwff/OEFF.json** (wwff, PASS; grader chat 11): 1 new, 0 changed, 0 gone, 672 same (carried); check: OEFF-0312
 - **data/wwff/PAFF.json** (wwff, PASS; grader chat 11): 0 new, 5 changed, 0 gone, 283 same (carried); check: PAFF-0003, PAFF-0015, PAFF-0019, PAFF-0079, PAFF-0104
-- **data/wwff/PYFF.json** (wwff, PASS; grader chat 11): 1 new, 0 changed, 0 gone, 1207 same (carried); check: PYFF-1208
+- **data/wwff/PYFF.json** (wwff, PASS; grader chat 11): 7 new, 1 changed, 0 gone, 1206 same (carried); check: PYFF-1208, PYFF-1209, PYFF-1210, PYFF-1211, PYFF-1212, PYFF-1213, PYFF-1214, PYFF-0562
 - **data/wwff/S5FF.json** (wwff, PASS; grader chat 11): 0 new, 3 changed, 0 gone, 415 same (carried); check: S5FF-0238, S5FF-0248, S5FF-0256
-- **data/wwff/SMFF.json** (wwff, PASS; grader chat 11): 0 new, 73 changed, 0 gone, 9456 same (carried); check: SMFF-0623, SMFF-2539, SMFF-2638, SMFF-3304, SMFF-3340, SMFF-3762, SMFF-3896, SMFF-5456, SMFF-6476, SMFF-6540, SMFF-6541, SMFF-6542, SMFF-6543, SMFF-6546, SMFF-6548, SMFF-6697, SMFF-6698, SMFF-6757, SMFF-6981, SMFF-6982, SMFF-6984, SMFF-6986, SMFF-6987, SMFF-6989, SMFF-7228 ...
+- **data/wwff/SMFF.json** (wwff, PASS; grader chat 11): 0 new, 82 changed, 0 gone, 9447 same (carried); check: SMFF-0623, SMFF-2539, SMFF-2638, SMFF-3304, SMFF-3340, SMFF-3762, SMFF-3896, SMFF-5456, SMFF-6476, SMFF-6540, SMFF-6541, SMFF-6542, SMFF-6543, SMFF-6546, SMFF-6548, SMFF-6697, SMFF-6698, SMFF-6757, SMFF-6854, SMFF-6855, SMFF-6858, SMFF-6859, SMFF-6860, SMFF-6861, SMFF-6972 ...
 - **data/wwff/VEFF.json** (wwff, PASS; grader chat 11): 0 new, 4 changed, 0 gone, 5260 same (carried); check: VEFF-2551, VEFF-2787, VEFF-2794, VEFF-2795
 - **data/wwff/VKFF.json** (wwff, PASS; grader chat 11): 493 new, 0 changed, 0 gone, 6356 same (carried); check: VKFF-6431, VKFF-6432, VKFF-6433, VKFF-6434, VKFF-6435, VKFF-6436, VKFF-6437, VKFF-6438, VKFF-6439, VKFF-6440, VKFF-6441, VKFF-6442, VKFF-6443, VKFF-6444, VKFF-6445, VKFF-6446, VKFF-6447, VKFF-6448, VKFF-6449, VKFF-6450, VKFF-6451, VKFF-6452, VKFF-6453, VKFF-6454, VKFF-6455 ...
 - **data/acres.json** (acres, HOLD; grader chat 11): new file (no live copy), no rows to list; why held: 1 rows without acres or a source (e.g. US-4564)
