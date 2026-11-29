@@ -14,7 +14,7 @@
    "last_run": "2026-11-29",
    "made": "1068 audit rows not clean in 43 areas; waiting for audit 66",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46287875659",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46302665529",
    "waiting_on": "chat 11 / 12 (audit answers), chat 2 (fixes)"
   },
   "Cell coverage (FCC)": {
@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "4 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 284 h (expected every 14 h or les); KPC-Data watchdog (Key bots); flow board (silent: no finished run in 224 h (expected every 26 h or les); park-info engine (silent: no finished run in 74 h (expected every ",
+   "made": "5 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 286 h (expected every 14 h or les); KPC-Data watchdog (Key bots); flow board (silent: no finished run in 227 h (expected every 26 h or les); park-info engine (silent: no finished run in 77 h (expected every ",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46286017611",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46302665529",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,17 +1092,17 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46287875659",
+   "made": "2026-11-29 19:46 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Nov 29 19:11 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46302665529",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
    "areas": "",
    "last_run": "2026-11-29",
-   "made": "STORAGE WARNING: KPC-Links 731 MB (line 650); KPC-Data 783 MB (line 400) / KPC-Links 731 MB, KPC-Data 783 MB, branch lookup 0 MB, branch picture-maps 89 MB, artifacts MB (this repo) 1197 MB",
+   "made": "STORAGE WARNING: KPC-Links 731 MB (line 650); KPC-Data 821 MB (line 400) / KPC-Links 731 MB, KPC-Data 821 MB, branch lookup 0 MB, branch picture-maps 89 MB, artifacts MB (this repo) 1361 MB",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46252301046",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46291224774",
    "waiting_on": "HQ: over the line = decide (squash / move files); the keeper never rewrites main"
   },
   "T1 map-match": {
@@ -1214,7 +1214,7 @@
    "last_run": "2026-11-29",
    "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46287875659",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46302665529",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
@@ -1307,7 +1307,7 @@
   },
   "waiting room": {
    "last_run": "2026-11-29",
-   "made": "heartbeat 2 h old, 38 files waiting",
+   "made": "heartbeat 1 h old, 38 files waiting",
    "result": "green",
    "waiting_on": "nothing"
   },
