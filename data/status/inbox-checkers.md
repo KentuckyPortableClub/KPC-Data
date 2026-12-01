@@ -441,7 +441,8 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM BOT closures super-bot (2026-11-30): FAILED its gate: US-KY — 17 of 26 of Kentucky's own reader's items found here on the same park (65%); 53 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46345986736)
 - FROM BOT kpc_us_trails (2026-11-30): grade me: national trails data/trails/ — 145 national trails in the index, 9 rebuilt, 36 kept / failed · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46388922074)
 - FROM BOT kpc_us_trails (2026-11-30): grade me: national trails data/trails/ — 145 national trails in the index, 10 rebuilt, 35 kept / failed · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46503864482)
-- FROM WAITING ROOM (held since 2026-11-20, 10 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
-- FROM WAITING ROOM (held since 2026-11-08, 22 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
-- FROM WAITING ROOM (held since 2026-11-10, 20 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
-- FROM WAITING ROOM (held since 2026-11-10, 20 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
+- FROM WAITING ROOM (held since 2026-11-20, 11 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
+- FROM WAITING ROOM (held since 2026-11-08, 23 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
+- FROM WAITING ROOM (held since 2026-11-10, 21 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
+- FROM WAITING ROOM (held since 2026-11-10, 21 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
+- FROM WAITING ROOM HEALTH (2026-12-01): RED: 32 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)

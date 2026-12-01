@@ -1251,10 +1251,10 @@
   },
   "key-doctor": {
    "areas": "",
-   "last_run": "2026-11-30",
-   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 0 held, 0 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-11-30.md ",
+   "last_run": "2026-12-01",
+   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 0 held, 0 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-01.md ",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46412336250",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46542267895",
    "waiting_on": "chat 10 (came-back NOs / stuck areas); per-park release in release-approved"
   },
   "layer intake": {
@@ -1306,10 +1306,10 @@
    "waiting_on": "nothing (facts only)"
   },
   "waiting room": {
-   "last_run": "2026-11-30",
-   "made": "heartbeat 3 h old, 39 files waiting",
-   "result": "green",
-   "waiting_on": "nothing"
+   "last_run": "2026-12-01",
+   "made": "32 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
+   "result": "red",
+   "waiting_on": "chat 11 (look at the waiting room run)"
   },
   "world finder v2": {
    "areas": "",
@@ -1328,5 +1328,5 @@
    "waiting_on": "chat 8 grades the leads"
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-01"
 }

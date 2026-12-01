@@ -1,4 +1,4 @@
-# Waiting room: morning list (2026-11-30)
+# Waiting room: morning list (2026-12-01)
 
 For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in data/waiting/approved.json; the nightly run lets it out.
 
@@ -6,9 +6,9 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 
 | since | days | file | last check | why |
 |---|---|---|---|---|
-| 2026-11-08 | 22 | data/trails/US-13626.json | HOLD | F-T3 length 16 -> 114 km (outside -25% / +50%) |
-| 2026-11-10 | 20 | data/truth/US-UT.json | HOLD | F-R2 6 OFF rows share the size 2,200,000.0 ac |
-| 2026-11-10 | 20 | data/truth/US-WA.json | HOLD | F-R2 5 OFF rows share the size 564.0 ac; F-R3 69 of 115 sized parks are OFF (over half: a reading problem?) |
+| 2026-11-08 | 23 | data/trails/US-13626.json | HOLD | F-T3 length 16 -> 114 km (outside -25% / +50%) |
+| 2026-11-10 | 21 | data/truth/US-UT.json | HOLD | F-R2 6 OFF rows share the size 2,200,000.0 ac |
+| 2026-11-10 | 21 | data/truth/US-WA.json | HOLD | F-R2 5 OFF rows share the size 564.0 ac; F-R3 69 of 115 sized parks are OFF (over half: a reading problem?) |
 | ? | ? | data/campinfo/US-CO.json | PASS |  |
 | ? | ? | data/campinfo/US-GA.json | PASS |  |
 | ? | ? | data/campinfo/US-WV.json | PASS |  |
@@ -32,7 +32,7 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 | ? | ? | data/campstate/US-UT.json | PASS |  |
 | ? | ? | data/campstate/US-VA.json | PASS |  |
 | ? | ? | data/campstate/US-VT.json | PASS |  |
-| 2026-11-20 | 10 | data/acres.json | HOLD | 1 rows without acres or a source (e.g. US-4564) |
+| 2026-11-20 | 11 | data/acres.json | HOLD | 1 rows without acres or a source (e.g. US-4564) |
 | ? | ? | data/trails/index.json | RELEASE |  |
 | ? | ? | data/us-key/index.json | RELEASE |  |
 | ? | ? | data/world-key/AU.json | PASS |  |
