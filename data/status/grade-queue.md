@@ -1,4 +1,4 @@
-# Waiting for a grader (2026-12-02 12:47Z, written by the waiting room)
+# Waiting for a grader (2026-12-02 23:22Z, written by the waiting room)
 Rows the same as the live (already graded) copy keep their old YES: check only the NEW + CHANGED rows listed. Held = a check failed: fix first.
 
 - **data/campinfo/US-CO.json** (campinfo, PASS; grader chat 11): 154 new, 501 changed, 2 gone, 102 same (carried); check: CO-0068ac64ff, CO-0511b3728f, CO-0757f2fc8d, CO-09ac37a889, CO-0bcea7b416, CO-0c29ced837, CO-0e7cc0fe0f, CO-148ab21b82, CO-18b78e2d0d, CO-1dd9a7a093, CO-1fd8f69ef5, CO-23cf27e39a, CO-26a7d73e76, CO-280ffd6a5d, CO-285d7da9b5, CO-28f9330e93, CO-2fd063bcf1, CO-3430931b23, CO-3baf5babf4, CO-3d7279f592, CO-4098208f31, CO-42605599db, CO-45b34a6a39, CO-464c77c1bc, CO-46d010e0fe ...
@@ -6,13 +6,13 @@ Rows the same as the live (already graded) copy keep their old YES: check only t
 - **data/campinfo/US-WV.json** (campinfo, PASS; grader chat 11): 0 new, 50 changed, 0 gone, 51 same (carried); check: 10086085, 10122583, 10158455, 10158515, 10161357, 10234906, 232006, 232007, 232008, 232009, 232019, 232095, 232162, 232331, 232424, 233422, 233443, 233493, 233604, 233678, 233725, 233990, 234132, 239752, 239756 ...
 - **data/campstate/US-AK.json** (campstate, PASS; grader chat 11): 34 new, 0 changed, 26 gone, 45 same (carried); check: AK-2d3744960d, AK-b32212e8ed, AK-4584f65948, AK-f83d48a603, AK-77b9942dc6, AK-4873639044, AK-dbf8562e93, AK-9fc5090cd6, AK-e680aaa94d, AK-ef221f2231, AK-39c2dfd761, AK-fdb068f37a, AK-ff4830cde6, AK-d9f456b6ac, AK-0c590d3287, AK-818844dcf8, AK-ddcbcf8519, AK-853f60dc8a, AK-12b9680d63, AK-f1c1d5bab5, AK-105bb1ed24, AK-40e02eb334, AK-f84b20cc7f, AK-f9febf9f78, AK-79a5e4df5d ...
 - **data/campstate/US-AZ.json** (campstate, PASS; grader chat 11): 0 new, 1 changed, 0 gone, 102 same (carried); check: AZ-3b3d128f9d
-- **data/campstate/US-CO.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 106 same (carried)
+- **data/campstate/US-CO.json** (campstate, PASS; grader chat 11): 1 new, 0 changed, 0 gone, 106 same (carried); check: CO-4b021ca41d
 - **data/campstate/US-FL.json** (campstate, PASS; grader chat 11): 405 new, 0 changed, 149 gone, 0 same (carried); check: FL-db0f9af265, FL-a30c2b6bc8, FL-d4bd887dd7, FL-49e9ff7735, FL-2a1d4fefcb, FL-bcad19e689, FL-aa5ea7c8f7, FL-f1f86b7120, FL-57ddb9e8ab, FL-15d056c64b, FL-40efb30f7f, FL-b4b1a8a4d4, FL-276fd3c9a6, FL-6d7c18aa78, FL-f6f54f3f73, FL-6819ca054d, FL-27cce7cd33, FL-630cd496ab, FL-afb39a82c5, FL-b0f233d89c, FL-e993adf47d, FL-8a01bf39fa, FL-e38c466632, FL-bc7aae2d5e, FL-4c51b9186f ...
 - **data/campstate/US-HI.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 8 same (carried)
 - **data/campstate/US-IA.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 94 same (carried)
 - **data/campstate/US-IN.json** (campstate, PASS; grader chat 11): 1 new, 0 changed, 1 gone, 16 same (carried); check: IN-7f29dbf80a
 - **data/campstate/US-MN.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 53 same (carried)
-- **data/campstate/US-MT.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 76 same (carried)
+- **data/campstate/US-MT.json** (campstate, PASS; grader chat 11): 0 new, 1 changed, 0 gone, 75 same (carried); check: MT-bfd39353e4
 - **data/campstate/US-ND.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 2 same (carried)
 - **data/campstate/US-NH.json** (campstate, PASS; grader chat 11): 0 new, 0 changed, 0 gone, 12 same (carried)
 - **data/campstate/US-NM.json** (campstate, PASS; grader chat 11): 0 new, 3 changed, 0 gone, 49 same (carried); check: NM-181c751793, NM-021855d92c, NM-06e903fa8b
