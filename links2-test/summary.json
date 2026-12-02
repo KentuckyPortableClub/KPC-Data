@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-31T22:59:32+00:00",
+  "generated_at": "2026-12-02T06:46:16+00:00",
   "agencies": [
     {
       "agency": "Tennessee State Parks (TDEC)",
@@ -194,6 +194,18 @@
     },
     {
       "agency": "fs.usda.gov unit page",
+      "index_url": "https://www.fs.usda.gov/mapfinder",
+      "status": "error",
+      "counts": null,
+      "pages_fetched": null,
+      "candidates": null,
+      "browser_used": null,
+      "seconds": null,
+      "error": "RuntimeError: index page could not be fetched: HTTP 404 https://www.fs.usda.gov/mapfinder",
+      "notes": null
+    },
+    {
+      "agency": "fs.usda.gov unit page",
       "index_url": "https://www.fs.usda.gov/cherokee",
       "status": "done",
       "counts": {
@@ -216,6 +228,6 @@
     "OK": 2,
     "POSSIBLE": 5,
     "SHARED": 0,
-    "NONE": 154
+    "NONE": 155
   }
 }

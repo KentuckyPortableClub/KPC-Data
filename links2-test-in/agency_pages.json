@@ -36,6 +36,7 @@
    "US-13362",
    "US-13514",
    "US-13563",
+   "US-13670",
    "US-2952",
    "US-3791",
    "US-3792",
@@ -99,11 +100,13 @@
    "US-6240",
    "US-6244",
    "US-6250",
+   "US-6253",
+   "US-6257",
    "US-6259",
    "US-6271",
+   "US-6274",
    "US-6279",
    "US-7565",
-   "US-7566",
    "US-7567",
    "US-7568",
    "US-7569",
@@ -204,6 +207,7 @@
    "US-13362",
    "US-13514",
    "US-13563",
+   "US-13670",
    "US-2952",
    "US-3791",
    "US-3792",
@@ -267,11 +271,13 @@
    "US-6240",
    "US-6244",
    "US-6250",
+   "US-6253",
+   "US-6257",
    "US-6259",
    "US-6271",
+   "US-6274",
    "US-6279",
    "US-7565",
-   "US-7566",
    "US-7567",
    "US-7568",
    "US-7569",
@@ -431,6 +437,21 @@
   "index_url": "https://www.fs.usda.gov/wildflowers/regions/southern/SheltoweeTrace/index.shtml",
   "park_refs": [
    "US-11181"
+  ],
+  "max_depth": 2,
+  "follow_patterns": [
+   "map",
+   "brochure",
+   "visit",
+   "plan"
+  ]
+ },
+ {
+  "agency": "fs.usda.gov unit page",
+  "state_or_prov": "",
+  "index_url": "https://www.fs.usda.gov/mapfinder",
+  "park_refs": [
+   "US-13670"
   ],
   "max_depth": 2,
   "follow_patterns": [
