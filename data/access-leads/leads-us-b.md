@@ -2,41 +2,6 @@
 
 From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, then add the good ones.
 
-## NY (16 new)
-
-- **GRSM_PARKING / PARKING_AREAS** · 673 points · area field `LOC_NAME` · type field `TYPE`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_PARKING/FeatureServer/0
-- **Public_Fishing_Parking_Areas / Public Fishing Parking Areas** · 651 points · area field `` · type field ``  
-  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Public_Fishing_Parking_Areas/FeatureServer/2
-- **ANST_Facilities / Parking** · 483 points · area field `Name` · type field `Type`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ANST_Facilities/FeatureServer/2
-- **MarineBoatLaunch / All_Fishing** · 336 points · area field `NAME` · type field `DESCRIPTIO`  
-  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineBoatLaunch/FeatureServer/0
-- **Pheasant_Parking / Pheasant_Parking** · 234 points · area field `` · type field ``  
-  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Pheasant_Parking/FeatureServer/0
-- **GRSM_TRAILHEADS / TRAILHEADS** · 154 points · area field `LOC_NAME` · type field `THEAD_TYPE`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_TRAILHEADS/FeatureServer/0
-- **MarineBoatLaunch / All_Ramps** · 136 points · area field `NAME` · type field `DESCRIPTIO`  
-  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineBoatLaunch/FeatureServer/1
-- **NAMA_Parking_Meters / Parking Meters** · 117 points · area field `UnitName` · type field `Enforcement_Type`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NAMA_Parking_Meters/FeatureServer/0
-- **GRTE_TRANS_Parking_1 / GRTE_TRANS_Parking** · 35 points · area field `UNITNAME` · type field `POITYPE`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_TRANS_Parking_1/FeatureServer/0
-- **ASIS_Boat_Access / ASIS: Boat Access Points** · 16 points · area field `SITENAME` · type field `CLASS`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ASIS_Boat_Access/FeatureServer/0
-- **FIIS_Boat_Launches / FACILITY_BoatLaunch_NortheastOceanData_SunriseHwyBuffer_pt** · 13 points · area field `name` · type field `launchType`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/FIIS_Boat_Launches/FeatureServer/0
-- **HAFE_Climbing_Parking_Public / HAFE Climbing Parking** · 6 points · area field `Name` · type field ``  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/HAFE_Climbing_Parking_Public/FeatureServer/0
-- **MarineAccess / Marine Waterway Access Sites** · 5 points · area field `Name` · type field ``  
-  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineAccess/FeatureServer/0
-- **GRTE_FACILITY_EntranceStation_1 / GRTE_FACILITY_Entrance Station** · 3 points · area field `UNITNAME` · type field `POITYPE`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_FACILITY_EntranceStation_1/FeatureServer/0
-- **EVER_CUL_Campgrounds / Everglades National Park Campgrounds** · 2 points · area field `CampSite` · type field `Type`  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/EVER_CUL_Campgrounds/FeatureServer/0
-- **HAFE_Climbing_Access_Points_Public / HAFE Climbing Access Points** · 2 points · area field `Name` · type field ``  
-  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/HAFE_Climbing_Access_Points_Public/FeatureServer/0
-
 ## MA (20 new)
 
 - **GRSM_PARKING / PARKING_AREAS** · 673 points · area field `LOC_NAME` · type field `TYPE`  
@@ -148,3 +113,60 @@ From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, 
 
 - **NJDEP_Park_Mapping_Activity_public_view / NJDEP Park Mapping Activity** · 169 points · area field `` · type field `what_type_of_feature_would_you`  
   https://services1.arcgis.com/QWdNfRs7lkPq4g4Q/ArcGIS/rest/services/NJDEP_Park_Mapping_Activity_public_view/FeatureServer/0
+
+## NY (16 new)
+
+- **GRSM_PARKING / PARKING_AREAS** · 673 points · area field `LOC_NAME` · type field `TYPE`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_PARKING/FeatureServer/0
+- **Public_Fishing_Parking_Areas / Public Fishing Parking Areas** · 651 points · area field `` · type field ``  
+  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Public_Fishing_Parking_Areas/FeatureServer/2
+- **ANST_Facilities / Parking** · 483 points · area field `Name` · type field `Type`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ANST_Facilities/FeatureServer/2
+- **MarineBoatLaunch / All_Fishing** · 336 points · area field `NAME` · type field `DESCRIPTIO`  
+  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineBoatLaunch/FeatureServer/0
+- **Pheasant_Parking / Pheasant_Parking** · 234 points · area field `` · type field ``  
+  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/Pheasant_Parking/FeatureServer/0
+- **GRSM_TRAILHEADS / TRAILHEADS** · 154 points · area field `LOC_NAME` · type field `THEAD_TYPE`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRSM_TRAILHEADS/FeatureServer/0
+- **MarineBoatLaunch / All_Ramps** · 136 points · area field `NAME` · type field `DESCRIPTIO`  
+  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineBoatLaunch/FeatureServer/1
+- **NAMA_Parking_Meters / Parking Meters** · 117 points · area field `UnitName` · type field `Enforcement_Type`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NAMA_Parking_Meters/FeatureServer/0
+- **GRTE_TRANS_Parking_1 / GRTE_TRANS_Parking** · 35 points · area field `UNITNAME` · type field `POITYPE`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_TRANS_Parking_1/FeatureServer/0
+- **ASIS_Boat_Access / ASIS: Boat Access Points** · 16 points · area field `SITENAME` · type field `CLASS`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/ASIS_Boat_Access/FeatureServer/0
+- **FIIS_Boat_Launches / FACILITY_BoatLaunch_NortheastOceanData_SunriseHwyBuffer_pt** · 13 points · area field `name` · type field `launchType`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/FIIS_Boat_Launches/FeatureServer/0
+- **HAFE_Climbing_Parking_Public / HAFE Climbing Parking** · 6 points · area field `Name` · type field ``  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/HAFE_Climbing_Parking_Public/FeatureServer/0
+- **MarineAccess / Marine Waterway Access Sites** · 5 points · area field `Name` · type field ``  
+  https://services6.arcgis.com/DZHaqZm9cxOD4CWM/ArcGIS/rest/services/MarineAccess/FeatureServer/0
+- **GRTE_FACILITY_EntranceStation_1 / GRTE_FACILITY_Entrance Station** · 3 points · area field `UNITNAME` · type field `POITYPE`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_FACILITY_EntranceStation_1/FeatureServer/0
+- **EVER_CUL_Campgrounds / Everglades National Park Campgrounds** · 2 points · area field `CampSite` · type field `Type`  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/EVER_CUL_Campgrounds/FeatureServer/0
+- **HAFE_Climbing_Access_Points_Public / HAFE Climbing Access Points** · 2 points · area field `Name` · type field ``  
+  https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/HAFE_Climbing_Access_Points_Public/FeatureServer/0
+
+## NM (3 new)
+
+- **Fishing_Waters_Map / Fishing Access** · 476 points · area field `` · type field `Access_Type`  
+  https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/Fishing_Waters_Map/FeatureServer/5
+- **Fishing_Waters_Map / Boat Ramps** · 67 points · area field `` · type field `Ramp_type`  
+  https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/Fishing_Waters_Map/FeatureServer/4
+- **Fishing_Waters_Map_WFL1 / Boat Ramps** · 67 points · area field `` · type field `Ramp_type`  
+  https://services2.arcgis.com/CjbW1bVhK4dB3WOa/arcgis/rest/services/Fishing_Waters_Map_WFL1/FeatureServer/3
+
+## MT (5 new)
+
+- **FWPLND_FAS_WEEDS / Montana Fish, Wildlife & Parks Fishing Access Site Noxious Weed Inventory Locations (2005-2009)** · 13663 points · area field `` · type field ``  
+  https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/FWPLND_FAS_WEEDS/FeatureServer/0
+- **fwplnd/fwpLands / Fishing Access Site Locations** · 337 points · area field `NAME` · type field `BOAT_FAC`  
+  https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/1
+- **FISH_FAS_ACCESSPRIORITIES / Fishing Access Site Priority Locations** · 277 points · area field `SITE_NAME` · type field `OWNERTYPE`  
+  https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/FISH_FAS_ACCESSPRIORITIES/FeatureServer/0
+- **FWPLND_UGBPOINTIDENTIFY / UGBHEP Access Areas Points - 2025** · 238 points · area field `` · type field `PROJ_TYPE`  
+  https://services3.arcgis.com/Cdxz8r11hT0MGzg1/arcgis/rest/services/FWPLND_UGBPOINTIDENTIFY/FeatureServer/0
+- **fwplnd/fwpLands / State Park Locations** · 57 points · area field `NAME` · type field `BOAT_FAC`  
+  https://fwp-gis.mt.gov/arcgis/rest/services/fwplnd/fwpLands/MapServer/4
