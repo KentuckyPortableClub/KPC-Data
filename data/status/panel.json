@@ -1,7 +1,7 @@
 {
- "made": "2026-12-02 12:47 UTC",
+ "made": "2026-12-03 12:52 UTC",
  "snap": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "outlines": {
    "US": {
     "official": 11297,
@@ -144,7 +144,7 @@
   }
  },
  "first": {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "outlines": {
    "US": {
     "official": 11297,
@@ -305,11 +305,11 @@
   },
   "Cell coverage (FCC)": {
    "areas": "",
-   "last_run": "2026-11-02",
-   "made": "OFF until fixed: the bot read the wrong FCC fields, so every park showed carriers 'None'. Timer turned off in PR1; no new cell data until it's fixed.",
+   "last_run": "2026-12-03",
+   "made": "test read 2026-12-03 by hand: carrier fields still being fixed, results not trusted",
    "result": "amber",
-   "run": "",
-   "waiting_on": "fix kpc_cell_bot.py carrier fields"
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47085167481",
+   "waiting_on": "fix kpc_cell_bot.py carrier fields (PR1)"
   },
   "Engine crawler": {
    "areas": "",
@@ -1521,10 +1521,10 @@
   },
   "closures super-bot": {
    "areas": "1 done, 0 left",
-   "last_run": "2026-12-02",
+   "last_run": "2026-12-03",
    "made": "1 areas read, 1 saved; see data/closures/review.md",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46808017855",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47023043639",
    "waiting_on": "chat 11 grades the Kentucky side-by-side; Brandon GO before any merge (CL-5)"
   },
   "hours fees permits bot": {
@@ -1537,10 +1537,10 @@
   },
   "key-doctor": {
    "areas": "",
-   "last_run": "2026-12-02",
-   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 0 held, 0 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-02.md ",
+   "last_run": "2026-12-03",
+   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 0 held, 0 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-03.md ",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46846978851",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47109716300",
    "waiting_on": "chat 10 (came-back NOs / stuck areas); per-park release in release-approved"
   },
   "layer intake": {
@@ -1592,8 +1592,8 @@
    "waiting_on": "nothing (facts only)"
   },
   "waiting room": {
-   "last_run": "2026-12-02",
-   "made": "38 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
+   "last_run": "2026-12-03",
+   "made": "20 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
    "result": "red",
    "waiting_on": "chat 11 (look at the waiting room run)"
   },
