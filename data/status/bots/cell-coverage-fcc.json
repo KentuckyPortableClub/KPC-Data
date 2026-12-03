@@ -1,9 +1,9 @@
 {
- "last_run": "2026-11-02",
- "run": "",
+ "last_run": "2026-12-03",
+ "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47085167481",
  "result": "amber",
- "made": "OFF until fixed: the bot read the wrong FCC fields, so every park showed carriers 'None'. Timer turned off in PR1; no new cell data until it's fixed.",
- "waiting_on": "fix kpc_cell_bot.py carrier fields",
+ "made": "test read 2026-12-03 by hand: carrier fields still being fixed, results not trusted",
+ "waiting_on": "fix kpc_cell_bot.py carrier fields (PR1)",
  "areas": "",
  "bot": "Cell coverage (FCC)"
 }

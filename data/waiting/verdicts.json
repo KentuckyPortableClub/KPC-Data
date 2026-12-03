@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T23:22Z",
+ "checked": "2026-12-03T10:23Z",
  "switched_on": false,
  "results": [
   {
@@ -221,6 +221,39 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "e8d88d2da5d73b1a",
+   "net": false
+  },
+  {
+   "path": "data/cell/US-KY.json",
+   "kind": "cell",
+   "why": [],
+   "notes": [
+    "193 parks, 0 with no FCC data at the pin, FCC as-of 2026-06-30"
+   ],
+   "verdict": "PASS",
+   "fp": "2632e789c045a709",
+   "net": false
+  },
+  {
+   "path": "data/cell/test-NV.json",
+   "kind": "cell",
+   "why": [],
+   "notes": [
+    "1 parks, 0 with no FCC data at the pin, FCC as-of 2026-06-30"
+   ],
+   "verdict": "PASS",
+   "fp": "cb3637dd54fb9be0",
+   "net": false
+  },
+  {
+   "path": "data/cell/test-VA.json",
+   "kind": "cell",
+   "why": [],
+   "notes": [
+    "1 parks, 0 with no FCC data at the pin, FCC as-of 2026-06-30"
+   ],
+   "verdict": "PASS",
+   "fp": "e070f8e79f5c521b",
    "net": false
   },
   {
