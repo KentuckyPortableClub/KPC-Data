@@ -1,8 +1,5 @@
 {
  "restarted": {
-  "kpc-copy-from-links.yml|2026-11-26T13:11:00+00:00": "2026-11-26T13:43+00:00 started",
-  "kpc-park-pages.yml|2026-11-26T12:23:00+00:00": "2026-11-26T13:43+00:00 started",
-  "kpc-waiting-room.yml|2026-11-26T11:13:00+00:00": "2026-11-26T13:43+00:00 started",
   "kpc-closures.yml|2026-11-26T13:38:00+00:00": "2026-11-26T16:06+00:00 started",
   "kpc-copy-from-links.yml|2026-11-26T15:11:00+00:00": "2026-11-26T16:06+00:00 started",
   "kpc-park-pages.yml|2026-11-26T15:23:00+00:00": "2026-11-26T16:06+00:00 started",
@@ -111,11 +108,15 @@
   "kpc-parking-explorer.yml|2026-12-03T09:18:00+00:00": "2026-12-03T10:21+00:00 started",
   "kpc-sota-land.yml|2026-12-03T09:24:00+00:00": "2026-12-03T10:21+00:00 started",
   "kpc-copy-from-links.yml|2026-12-03T12:11:00+00:00": "2026-12-03T12:51+00:00 started",
-  "kpc-waiting-room.yml|2026-12-03T11:13:00+00:00": "2026-12-03T12:51+00:00 started"
+  "kpc-waiting-room.yml|2026-12-03T11:13:00+00:00": "2026-12-03T12:51+00:00 started",
+  "kpc-closures.yml|2026-12-03T13:38:00+00:00": "2026-12-03T14:43+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-03T14:11:00+00:00": "2026-12-03T14:43+00:00 started",
+  "kpc-youtube-comments.yml|2026-12-03T13:36:00+00:00": "2026-12-03T14:43+00:00 skipped (not restarted)"
  },
- "last": "2026-12-03T12:51+00:00",
+ "last": "2026-12-03T14:43+00:00",
  "last_restarted": [
-  "kpc-copy-from-links.yml (missed Dec 03 12:11 UTC)",
-  "kpc-waiting-room.yml (missed Dec 03 11:13 UTC)"
+  "kpc-closures.yml (missed Dec 03 13:38 UTC)",
+  "kpc-copy-from-links.yml (missed Dec 03 14:11 UTC)",
+  "kpc-youtube-comments.yml (missed Dec 03 13:36 UTC, NOT restarted: its next scheduled run catches up)"
  ]
 }
