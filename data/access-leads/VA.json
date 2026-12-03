@@ -1,92 +1,6 @@
 {
- "checked": "2026-10-26",
+ "checked": "2026-12-03",
  "leads": [
-  {
-   "agency": "",
-   "area": "",
-   "count": 3081,
-   "fields": [
-    "src_table",
-    "src_name",
-    "join_table",
-    "join_name",
-    "use_why",
-    "src_gdb",
-    "NAMELSAD"
-   ],
-   "known": false,
-   "layer": "Aquatic recreation access points",
-   "sample": [
-    {
-     "NAMELSAD": "James City County",
-     "join_name": "Chickahominy Riverside Park",
-     "join_table": "public_lands_final",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Chickahominy Riverside Park",
-     "src_table": "dcrWaterAccess2020_upd"
-    },
-    {
-     "NAMELSAD": "Stafford County",
-     "join_name": "Aquia Landing Park",
-     "join_table": "public_lands_final",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Aquia Landing Park",
-     "src_table": "dcrWaterAccess2020_upd"
-    },
-    {
-     "NAMELSAD": "Westmoreland County",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Colonial Beach Beaches",
-     "src_table": "dcrWaterAccess2020_upd"
-    }
-   ],
-   "service": "Aquatic_recreation_access_points",
-   "typef": "use_why",
-   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/Aquatic_recreation_access_points/FeatureServer/0"
-  },
-  {
-   "agency": "",
-   "area": "",
-   "count": 3081,
-   "fields": [
-    "src_table",
-    "src_name",
-    "join_table",
-    "join_name",
-    "use_why",
-    "src_gdb",
-    "NAMELSAD"
-   ],
-   "known": false,
-   "layer": "Aquatic recreation access points",
-   "sample": [
-    {
-     "NAMELSAD": "James City County",
-     "join_name": "Chickahominy Riverside Park",
-     "join_table": "public_lands_final",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Chickahominy Riverside Park",
-     "src_table": "dcrWaterAccess2020_upd"
-    },
-    {
-     "NAMELSAD": "Stafford County",
-     "join_name": "Aquia Landing Park",
-     "join_table": "public_lands_final",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Aquia Landing Park",
-     "src_table": "dcrWaterAccess2020_upd"
-    },
-    {
-     "NAMELSAD": "Westmoreland County",
-     "src_gdb": "rec_datasets_v2021.gdb",
-     "src_name": "Colonial Beach Beaches",
-     "src_table": "dcrWaterAccess2020_upd"
-    }
-   ],
-   "service": "Aquatic_recreation_access_points",
-   "typef": "use_why",
-   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/Aquatic_recreation_access_points/FeatureServer/0"
-  },
   {
    "agency": "VA-DCR, Robbie Rhur",
    "area": "PARK_NAME",
@@ -238,110 +152,6 @@
    "service": "LocalParks",
    "typef": "TRAIL_TYPE",
    "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/LocalParks/FeatureServer/0"
-  },
-  {
-   "agency": "",
-   "area": "Name",
-   "count": 1648,
-   "fields": [
-    "Uses",
-    "LOCATION",
-    "Name",
-    "LANDLINK",
-    "MALEVEL",
-    "Park_Name",
-    "Creator",
-    "Editor"
-   ],
-   "known": false,
-   "layer": "Trailheads",
-   "sample": [
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "http://www.dcr.virginia.gov/state-parks/new-river-trail#general_information",
-     "LOCATION": "Pulaski",
-     "MALEVEL": "state",
-     "Name": "New River Trail State Park",
-     "Park_Name": "New River Trail State park",
-     "Uses": "H-B-E"
-    },
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "https://www.virginia.org/listings/OutdoorsAndSports/PandapasPond/",
-     "LOCATION": "Montgomery",
-     "MALEVEL": "several",
-     "Name": "Pandapas Pond and Poverty Creek Trails",
-     "Park_Name": "Pandapas Pond",
-     "Uses": "H"
-    },
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "www.danville-va.gov",
-     "LOCATION": "City of Danville",
-     "MALEVEL": "local",
-     "Name": "Riverwalk Trail",
-     "Park_Name": "Danville Riverwalk",
-     "Uses": "H-B"
-    }
-   ],
-   "service": "Managed_Trails",
-   "typef": "Uses",
-   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/Managed_Trails/FeatureServer/1"
-  },
-  {
-   "agency": "",
-   "area": "Name",
-   "count": 1648,
-   "fields": [
-    "Uses",
-    "LOCATION",
-    "Name",
-    "LANDLINK",
-    "MALEVEL",
-    "Park_Name",
-    "Creator",
-    "Editor"
-   ],
-   "known": false,
-   "layer": "Trailheads",
-   "sample": [
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "http://www.dcr.virginia.gov/state-parks/new-river-trail#general_information",
-     "LOCATION": "Pulaski",
-     "MALEVEL": "state",
-     "Name": "New River Trail State Park",
-     "Park_Name": "New River Trail State park",
-     "Uses": "H-B-E"
-    },
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "https://www.virginia.org/listings/OutdoorsAndSports/PandapasPond/",
-     "LOCATION": "Montgomery",
-     "MALEVEL": "several",
-     "Name": "Pandapas Pond and Poverty Creek Trails",
-     "Park_Name": "Pandapas Pond",
-     "Uses": "H"
-    },
-    {
-     "Creator": "jamie.vanemmerik_vdcr",
-     "Editor": "jamie.vanemmerik_vdcr",
-     "LANDLINK": "www.danville-va.gov",
-     "LOCATION": "City of Danville",
-     "MALEVEL": "local",
-     "Name": "Riverwalk Trail",
-     "Park_Name": "Danville Riverwalk",
-     "Uses": "H-B"
-    }
-   ],
-   "service": "Managed_Trails",
-   "typef": "Uses",
-   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/Managed_Trails/FeatureServer/1"
   },
   {
    "agency": "",
@@ -996,6 +806,196 @@
    "service": "BCLSP_Most_boat_launch",
    "typef": "",
    "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/BCLSP_Most_boat_launch/FeatureServer/0"
+  },
+  {
+   "agency": "",
+   "area": "",
+   "count": 3081,
+   "fields": [
+    "src_table",
+    "src_name",
+    "join_table",
+    "join_name",
+    "use_why",
+    "src_gdb",
+    "NAMELSAD"
+   ],
+   "known": true,
+   "layer": "Aquatic recreation access points",
+   "sample": [
+    {
+     "NAMELSAD": "James City County",
+     "join_name": "Chickahominy Riverside Park",
+     "join_table": "public_lands_final",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Chickahominy Riverside Park",
+     "src_table": "dcrWaterAccess2020_upd"
+    },
+    {
+     "NAMELSAD": "Stafford County",
+     "join_name": "Aquia Landing Park",
+     "join_table": "public_lands_final",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Aquia Landing Park",
+     "src_table": "dcrWaterAccess2020_upd"
+    },
+    {
+     "NAMELSAD": "Westmoreland County",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Colonial Beach Beaches",
+     "src_table": "dcrWaterAccess2020_upd"
+    }
+   ],
+   "service": "Aquatic_recreation_access_points",
+   "typef": "use_why",
+   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/Aquatic_recreation_access_points/FeatureServer/0"
+  },
+  {
+   "agency": "",
+   "area": "",
+   "count": 3081,
+   "fields": [
+    "src_table",
+    "src_name",
+    "join_table",
+    "join_name",
+    "use_why",
+    "src_gdb",
+    "NAMELSAD"
+   ],
+   "known": true,
+   "layer": "Aquatic recreation access points",
+   "sample": [
+    {
+     "NAMELSAD": "James City County",
+     "join_name": "Chickahominy Riverside Park",
+     "join_table": "public_lands_final",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Chickahominy Riverside Park",
+     "src_table": "dcrWaterAccess2020_upd"
+    },
+    {
+     "NAMELSAD": "Stafford County",
+     "join_name": "Aquia Landing Park",
+     "join_table": "public_lands_final",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Aquia Landing Park",
+     "src_table": "dcrWaterAccess2020_upd"
+    },
+    {
+     "NAMELSAD": "Westmoreland County",
+     "src_gdb": "rec_datasets_v2021.gdb",
+     "src_name": "Colonial Beach Beaches",
+     "src_table": "dcrWaterAccess2020_upd"
+    }
+   ],
+   "service": "Aquatic_recreation_access_points",
+   "typef": "use_why",
+   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/Aquatic_recreation_access_points/FeatureServer/0"
+  },
+  {
+   "agency": "",
+   "area": "Name",
+   "count": 1648,
+   "fields": [
+    "Uses",
+    "LOCATION",
+    "Name",
+    "LANDLINK",
+    "MALEVEL",
+    "Park_Name",
+    "Creator",
+    "Editor"
+   ],
+   "known": true,
+   "layer": "Trailheads",
+   "sample": [
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "http://www.dcr.virginia.gov/state-parks/new-river-trail#general_information",
+     "LOCATION": "Pulaski",
+     "MALEVEL": "state",
+     "Name": "New River Trail State Park",
+     "Park_Name": "New River Trail State park",
+     "Uses": "H-B-E"
+    },
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "https://www.virginia.org/listings/OutdoorsAndSports/PandapasPond/",
+     "LOCATION": "Montgomery",
+     "MALEVEL": "several",
+     "Name": "Pandapas Pond and Poverty Creek Trails",
+     "Park_Name": "Pandapas Pond",
+     "Uses": "H"
+    },
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "www.danville-va.gov",
+     "LOCATION": "City of Danville",
+     "MALEVEL": "local",
+     "Name": "Riverwalk Trail",
+     "Park_Name": "Danville Riverwalk",
+     "Uses": "H-B"
+    }
+   ],
+   "service": "Managed_Trails",
+   "typef": "Uses",
+   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/Managed_Trails/FeatureServer/1"
+  },
+  {
+   "agency": "",
+   "area": "Name",
+   "count": 1648,
+   "fields": [
+    "Uses",
+    "LOCATION",
+    "Name",
+    "LANDLINK",
+    "MALEVEL",
+    "Park_Name",
+    "Creator",
+    "Editor"
+   ],
+   "known": true,
+   "layer": "Trailheads",
+   "sample": [
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "http://www.dcr.virginia.gov/state-parks/new-river-trail#general_information",
+     "LOCATION": "Pulaski",
+     "MALEVEL": "state",
+     "Name": "New River Trail State Park",
+     "Park_Name": "New River Trail State park",
+     "Uses": "H-B-E"
+    },
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "https://www.virginia.org/listings/OutdoorsAndSports/PandapasPond/",
+     "LOCATION": "Montgomery",
+     "MALEVEL": "several",
+     "Name": "Pandapas Pond and Poverty Creek Trails",
+     "Park_Name": "Pandapas Pond",
+     "Uses": "H"
+    },
+    {
+     "Creator": "jamie.vanemmerik_vdcr",
+     "Editor": "jamie.vanemmerik_vdcr",
+     "LANDLINK": "www.danville-va.gov",
+     "LOCATION": "City of Danville",
+     "MALEVEL": "local",
+     "Name": "Riverwalk Trail",
+     "Park_Name": "Danville Riverwalk",
+     "Uses": "H-B"
+    }
+   ],
+   "service": "Managed_Trails",
+   "typef": "Uses",
+   "url": "https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/Managed_Trails/FeatureServer/1"
   },
   {
    "agency": "",

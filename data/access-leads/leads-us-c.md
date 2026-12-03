@@ -2,6 +2,19 @@
 
 From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, then add the good ones.
 
+## OK (5 new)
+
+- **ADA_Compliance / Ramps** · 26796 points · area field `` · type field `Ramp_Type`  
+  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ADA_Compliance/FeatureServer/0
+- **OLAP_UpdatedLayers_062626_OnX_View / OLAP Parking Alerts 062626** · 299 points · area field `` · type field `PointType`  
+  https://services1.arcgis.com/jRf8jjFwxedITdFe/arcgis/rest/services/OLAP_UpdatedLayers_062626_OnX_View/FeatureServer/6
+- **OLAP_UpdatedLayers_062626_PublicView / OLAP Parking Alerts 062626** · 299 points · area field `` · type field `PointType`  
+  https://services1.arcgis.com/jRf8jjFwxedITdFe/arcgis/rest/services/OLAP_UpdatedLayers_062626_PublicView/FeatureServer/6
+- **RestAreaParking / Parking** · 32 points · area field `` · type field `FACILITY_TYPE`  
+  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/RestAreaParking/FeatureServer/0
+- **ADA_Compliance / Capitol Complex Parking Lots** · 18 points · area field `Facility` · type field `Type_Insp`  
+  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ADA_Compliance/FeatureServer/5
+
 ## OR (7 new)
 
 - **recreation/BLM_Natl_Recs_pts / Trail Head** · 1256 points · area field `UNIT_NAME` · type field `FET_SUBTYPE`  
@@ -53,19 +66,6 @@ From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, 
   https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/EVER_CUL_Campgrounds/FeatureServer/0
 - **HAFE_Climbing_Access_Points_Public / HAFE Climbing Access Points** · 2 points · area field `Name` · type field ``  
   https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/HAFE_Climbing_Access_Points_Public/FeatureServer/0
-
-## OK (5 new)
-
-- **ADA_Compliance / Ramps** · 26796 points · area field `` · type field `Ramp_Type`  
-  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ADA_Compliance/FeatureServer/0
-- **OLAP_UpdatedLayers_062626_OnX_View / OLAP Parking Alerts 062626** · 299 points · area field `` · type field `PointType`  
-  https://services1.arcgis.com/jRf8jjFwxedITdFe/arcgis/rest/services/OLAP_UpdatedLayers_062626_OnX_View/FeatureServer/6
-- **OLAP_UpdatedLayers_062626_PublicView / OLAP Parking Alerts 062626** · 299 points · area field `` · type field `PointType`  
-  https://services1.arcgis.com/jRf8jjFwxedITdFe/arcgis/rest/services/OLAP_UpdatedLayers_062626_PublicView/FeatureServer/6
-- **RestAreaParking / Parking** · 32 points · area field `` · type field `FACILITY_TYPE`  
-  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/RestAreaParking/FeatureServer/0
-- **ADA_Compliance / Capitol Complex Parking Lots** · 18 points · area field `Facility` · type field `Type_Insp`  
-  https://services6.arcgis.com/RBtoEUQ2lmN0K3GY/arcgis/rest/services/ADA_Compliance/FeatureServer/5
 
 ## SC (10 new)
 
@@ -155,3 +155,55 @@ From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, 
   https://services1.arcgis.com/WOPmQY9FJsLgGOzw/arcgis/rest/services/CG_DAYUSE_PARKING/FeatureServer/1
 - **CG_DAYUSE_PARKING / CG_WaterFacilities** · 22 points · area field `Facility` · type field `Type`  
   https://services1.arcgis.com/WOPmQY9FJsLgGOzw/arcgis/rest/services/CG_DAYUSE_PARKING/FeatureServer/2
+
+## UT (10 new)
+
+- **BlueRibbon_HighUintasBoulderMtn / Trailheads_HighUintas** · 19 points · area field `` · type field `Features`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/ArcGIS/rest/services/BlueRibbon_HighUintasBoulderMtn/FeatureServer/1
+- **BlueRibbon_HighUintasBoulderMtn / Trailheads_HighUintas** · 19 points · area field `` · type field `Features`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/BlueRibbon_HighUintasBoulderMtn/FeatureServer/1
+- **BLCMP_GIS_Viewer_FFSL / Improved Public Access Points** · 18 points · area field `` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/ArcGIS/rest/services/BLCMP_GIS_Viewer_FFSL/FeatureServer/54
+- **BLCMP_GIS_Viewer_FFSL / Improved Public Access Points** · 18 points · area field `` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/BLCMP_GIS_Viewer_FFSL/FeatureServer/54
+- **BLCMP_GIS_Viewer_FFSL / Boat Ramps** · 9 points · area field `Name` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/ArcGIS/rest/services/BLCMP_GIS_Viewer_FFSL/FeatureServer/51
+- **BLCMP_Infrastructure / Boat Ramps** · 9 points · area field `Name` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/ArcGIS/rest/services/BLCMP_Infrastructure/FeatureServer/1
+- **BLCMP_GIS_Viewer_FFSL / Boat Ramps** · 9 points · area field `Name` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/BLCMP_GIS_Viewer_FFSL/FeatureServer/51
+- **BLCMP_Infrastructure / Boat Ramps** · 9 points · area field `Name` · type field `TYPE`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/BLCMP_Infrastructure/FeatureServer/1
+- **BlueRibbon_HighUintasBoulderMtn / Trailheads_BoulderMtn** · 5 points · area field `` · type field `Features`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/ArcGIS/rest/services/BlueRibbon_HighUintasBoulderMtn/FeatureServer/0
+- **BlueRibbon_HighUintasBoulderMtn / Trailheads_BoulderMtn** · 5 points · area field `` · type field `Features`  
+  https://services.arcgis.com/ZzrwjTRez6FJiOq4/arcgis/rest/services/BlueRibbon_HighUintasBoulderMtn/FeatureServer/0
+
+## VA (13 new)
+
+- **LocalParks / Local Park Inventory** · 2551 points · area field `PARK_NAME` · type field `TRAIL_TYPE`  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/LocalParks/FeatureServer/0
+- **LocalParks / Local Park Inventory** · 2551 points · area field `PARK_NAME` · type field `TRAIL_TYPE`  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/LocalParks/FeatureServer/0
+- **Washington_Rivers___Management_Map_v1_1_WFL1 / Whitewater River Access Points (WA)** · 946 points · area field `NAME` · type field `FEATURETYP`  
+  https://services5.arcgis.com/lElo6Muu6AKbgOrY/ArcGIS/rest/services/Washington_Rivers___Management_Map_v1_1_WFL1/FeatureServer/2
+- **Washington_Rivers___Management_Map_v1_2_WFL1 / Whitewater River Access Points (WA)** · 946 points · area field `NAME` · type field `FEATURETYP`  
+  https://services5.arcgis.com/lElo6Muu6AKbgOrY/ArcGIS/rest/services/Washington_Rivers___Management_Map_v1_2_WFL1/FeatureServer/2
+- **boat_launch_sites / boat_launch_sites** · 584 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/boat_launch_sites/FeatureServer/0
+- **boat_launch_sites / boat_launch_sites** · 584 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/boat_launch_sites/FeatureServer/0
+- **Lolo_NF_Whitewater_WSR_Wildfire_Map_WFL1 / Whitewater Access Points** · 30 points · area field `name` · type field `descriptio`  
+  https://services5.arcgis.com/lElo6Muu6AKbgOrY/ArcGIS/rest/services/Lolo_NF_Whitewater_WSR_Wildfire_Map_WFL1/FeatureServer/0
+- **BCLSP_boat_launch / BCLSP_boat_launch** · 11 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/BCLSP_boat_launch/FeatureServer/0
+- **NEW_ALL_BCLSP_BOAT_LAUNCHES / NEW_ALL_BCLSP_BOAT_LAUNCHES** · 11 points · area field `SITE` · type field `DESCRIPTION`  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/NEW_ALL_BCLSP_BOAT_LAUNCHES/FeatureServer/0
+- **BCLSP_boat_launch / BCLSP_boat_launch** · 11 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/BCLSP_boat_launch/FeatureServer/0
+- **NEW_ALL_BCLSP_BOAT_LAUNCHES / NEW_ALL_BCLSP_BOAT_LAUNCHES** · 11 points · area field `SITE` · type field `DESCRIPTION`  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/NEW_ALL_BCLSP_BOAT_LAUNCHES/FeatureServer/0
+- **BCLSP_Most_boat_launch / BCLSP_Most_boat_launch** · 10 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/ArcGIS/rest/services/BCLSP_Most_boat_launch/FeatureServer/0
+- **BCLSP_Most_boat_launch / BCLSP_Most_boat_launch** · 10 points · area field `SITE` · type field ``  
+  https://services1.arcgis.com/PxUNqSbaWFvFgHnJ/arcgis/rest/services/BCLSP_Most_boat_launch/FeatureServer/0
