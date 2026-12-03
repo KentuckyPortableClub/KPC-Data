@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-03",
+ "checked": "2026-12-03",
  "leads": [
   {
    "agency": "",
@@ -468,6 +468,64 @@
    "url": "https://gis.blm.gov/arcgis/rest/services/recreation/BLM_Natl_Recs_pts/MapServer/1"
   },
   {
+   "agency": "BLM Colorado",
+   "area": "UNIT_NAME",
+   "count": 264,
+   "fields": [
+    "FET_SUBTYPE",
+    "FET_NAME",
+    "ADM_UNIT_CD",
+    "ADMIN_ST",
+    "FAMS_ID",
+    "FAMS_ASSET_ID",
+    "DESCRIPTION",
+    "WEB_LINK",
+    "UNIT_NAME",
+    "WEB_DISPLAY",
+    "PHOTO_LINK",
+    "PHOTO_THUMB",
+    "SEASON_RSTRCT",
+    "SEASON_OPEN",
+    "SEASON_CLOSE",
+    "NOTES",
+    "COORD_SRC_TYPE",
+    "ORIG_STATE_FET_TYPE"
+   ],
+   "known": false,
+   "layer": "Trail Head",
+   "sample": [
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COS07000",
+     "DESCRIPTION": "Trailhead",
+     "FAMS_ASSET_ID": "20151124",
+     "FET_NAME": "Sand Canyon and Rock Creek System Trailhead ",
+     "FET_SUBTYPE": "Trail Head",
+     "WEB_DISPLAY": "YES",
+     "WEB_LINK": "https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COG02000",
+     "DESCRIPTION": "Access to Rifle Arch and Grand Hogback bike trail system",
+     "FET_NAME": "Grand Hogback Trailhead",
+     "FET_SUBTYPE": "Trail Head",
+     "WEB_DISPLAY": "YES"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COG02000",
+     "DESCRIPTION": "Interpretive Trailhead",
+     "FET_NAME": "Storm King Trailhead",
+     "FET_SUBTYPE": "Trail Head",
+     "WEB_DISPLAY": "YES"
+    }
+   ],
+   "service": "recreation/BLM_CO_Recreation",
+   "typef": "FET_SUBTYPE",
+   "url": "https://gis.blm.gov/coarcgis/rest/services/recreation/BLM_CO_Recreation/FeatureServer/16"
+  },
+  {
    "agency": "",
    "area": "name",
    "count": 167,
@@ -644,6 +702,69 @@
    "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/NAMA_Parking_Meters/FeatureServer/0"
   },
   {
+   "agency": "BLM Colorado",
+   "area": "UNIT_NAME",
+   "count": 64,
+   "fields": [
+    "FET_SUBTYPE",
+    "FET_NAME",
+    "ADM_UNIT_CD",
+    "ADMIN_ST",
+    "FAMS_ID",
+    "FAMS_ASSET_ID",
+    "DESCRIPTION",
+    "WEB_LINK",
+    "UNIT_NAME",
+    "WEB_DISPLAY",
+    "PHOTO_LINK",
+    "PHOTO_THUMB",
+    "SEASON_RSTRCT",
+    "SEASON_OPEN",
+    "SEASON_CLOSE",
+    "NOTES",
+    "COORD_SRC_TYPE",
+    "ORIG_STATE_FET_TYPE"
+   ],
+   "known": false,
+   "layer": "Boat Ramp",
+   "sample": [
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COG02000",
+     "DESCRIPTION": "Boat Ramp- Concrete",
+     "FAMS_ASSET_ID": "L1842397",
+     "FAMS_ID": "L60675",
+     "FET_NAME": "Wingo Boat Ramp",
+     "FET_SUBTYPE": "Boat Ramp",
+     "WEB_DISPLAY": "YES"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COG02000",
+     "DESCRIPTION": "Boat Ramp- aggregate",
+     "FAMS_ASSET_ID": "L1181797",
+     "FAMS_ID": "L60708",
+     "FET_NAME": "Cottonwood Island Boat Ramp",
+     "FET_SUBTYPE": "Boat Ramp",
+     "UNIT_NAME": "Upper Colorado River SRMA",
+     "WEB_DISPLAY": "YES"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "COG02000",
+     "DESCRIPTION": "Boat Ramp- Natural",
+     "FAMS_ASSET_ID": "L1819824",
+     "FAMS_ID": "L60709",
+     "FET_NAME": "Community Boat Ramp",
+     "FET_SUBTYPE": "Boat Ramp",
+     "WEB_DISPLAY": "YES"
+    }
+   ],
+   "service": "recreation/BLM_CO_Recreation",
+   "typef": "FET_SUBTYPE",
+   "url": "https://gis.blm.gov/coarcgis/rest/services/recreation/BLM_CO_Recreation/FeatureServer/27"
+  },
+  {
    "agency": "",
    "area": "UNITNAME",
    "count": 35,
@@ -705,6 +826,65 @@
    "service": "GRTE_TRANS_Parking_1",
    "typef": "POITYPE",
    "url": "https://services1.arcgis.com/fBc8EJBxQRMcHlei/arcgis/rest/services/GRTE_TRANS_Parking_1/FeatureServer/0"
+  },
+  {
+   "agency": "BLM Colorado",
+   "area": "UNIT_NAME",
+   "count": 27,
+   "fields": [
+    "FET_SUBTYPE",
+    "FET_NAME",
+    "ADM_UNIT_CD",
+    "ADMIN_ST",
+    "FAMS_ID",
+    "FAMS_ASSET_ID",
+    "DESCRIPTION",
+    "WEB_LINK",
+    "UNIT_NAME",
+    "WEB_DISPLAY",
+    "PHOTO_LINK",
+    "PHOTO_THUMB",
+    "SEASON_RSTRCT",
+    "SEASON_OPEN",
+    "SEASON_CLOSE",
+    "NOTES",
+    "COORD_SRC_TYPE",
+    "ORIG_STATE_FET_TYPE"
+   ],
+   "known": false,
+   "layer": "Fishing Access",
+   "sample": [
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "CON02000",
+     "FAMS_ASSET_ID": "L60611",
+     "FAMS_ID": "L60611",
+     "FET_NAME": "Barger Gulch Fishing Access",
+     "FET_SUBTYPE": "Point of Interest",
+     "UNIT_NAME": "Upper Colorado River SRMA",
+     "WEB_DISPLAY": "YES"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "CON02000",
+     "FAMS_ID": "L60625",
+     "FET_NAME": "Highway 9 Fishing Access",
+     "FET_SUBTYPE": "Point of Interest",
+     "UNIT_NAME": "Upper Colorado River SRMA",
+     "WEB_DISPLAY": "YES"
+    },
+    {
+     "ADMIN_ST": "CO",
+     "ADM_UNIT_CD": "CON02000",
+     "FAMS_ID": "L60613",
+     "FET_NAME": "Wolford Dam Fishing Access",
+     "FET_SUBTYPE": "Point of Interest",
+     "WEB_DISPLAY": "YES"
+    }
+   ],
+   "service": "recreation/BLM_CO_Recreation",
+   "typef": "FET_SUBTYPE",
+   "url": "https://gis.blm.gov/coarcgis/rest/services/recreation/BLM_CO_Recreation/FeatureServer/6"
   },
   {
    "agency": "Maryland DNR & Virginia DGIF",
