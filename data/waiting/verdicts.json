@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T02:33Z",
+ "checked": "2026-12-04T11:25Z",
  "switched_on": false,
  "results": [
   {
@@ -257,6 +257,53 @@
    "net": false
   },
   {
+   "path": "data/trails/US-10660.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "ebddaab4a437a752",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-13174.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "a46085accf522cce",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-13176.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "59807e762b214cfe",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-13179.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "d1e16a87f8423fb9",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-13182.json",
+   "kind": "trails",
+   "why": [
+    "F-T3 length 12 -> 76 km (outside -25% / +50%)"
+   ],
+   "notes": [],
+   "verdict": "HOLD",
+   "fp": "c4c7679f50c3cc69",
+   "net": false
+  },
+  {
    "path": "data/trails/US-13626.json",
    "kind": "trails",
    "why": [
@@ -268,6 +315,71 @@
    "net": true
   },
   {
+   "path": "data/trails/US-2350.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "d4f2958fe3cac30f",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-5718.json",
+   "kind": "trails",
+   "why": [
+    "F-T3 length 107 -> 190 km (outside -25% / +50%)"
+   ],
+   "notes": [],
+   "verdict": "HOLD",
+   "fp": "d4819bfea462edc9",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-8394.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "9fc5c7ab19dbe655",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-8395.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "9bfa7f7a29fe76e7",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-8397.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "cd465f18dc796d64",
+   "net": false
+  },
+  {
+   "path": "data/trails/US-8398.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "6b150c2c81ffdf48",
+   "net": false
+  },
+  {
+   "path": "data/trails/index-state.json",
+   "kind": "trails",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "93ffc0e57b04bb9b",
+   "net": false
+  },
+  {
    "path": "data/trails/index.json",
    "kind": "trails",
    "why": [],
@@ -275,6 +387,17 @@
    "verdict": "PASS",
    "fp": "5f440a1a5ceb5a84",
    "net": true
+  },
+  {
+   "path": "data/trails/state-report.json",
+   "kind": "trails",
+   "why": [
+    "F-T1 the line has no points"
+   ],
+   "notes": [],
+   "verdict": "HOLD",
+   "fp": "0229f5e6feab942e",
+   "net": false
   },
   {
    "path": "data/truth/US-UT.json",

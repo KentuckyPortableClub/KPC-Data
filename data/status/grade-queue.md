@@ -1,4 +1,4 @@
-# Waiting for a grader (2026-12-04 02:33Z, written by the waiting room)
+# Waiting for a grader (2026-12-04 11:25Z, written by the waiting room)
 Rows the same as the live (already graded) copy keep their old YES: check only the NEW + CHANGED rows listed. Held = a check failed: fix first.
 
 - **data/campinfo/US-CO.json** (campinfo, PASS; grader chat 11): 154 new, 501 changed, 2 gone, 102 same (carried); check: CO-0068ac64ff, CO-0511b3728f, CO-0757f2fc8d, CO-09ac37a889, CO-0bcea7b416, CO-0c29ced837, CO-0e7cc0fe0f, CO-148ab21b82, CO-18b78e2d0d, CO-1dd9a7a093, CO-1fd8f69ef5, CO-23cf27e39a, CO-26a7d73e76, CO-280ffd6a5d, CO-285d7da9b5, CO-28f9330e93, CO-2fd063bcf1, CO-3430931b23, CO-3baf5babf4, CO-3d7279f592, CO-4098208f31, CO-42605599db, CO-45b34a6a39, CO-464c77c1bc, CO-46d010e0fe ...
@@ -27,6 +27,16 @@ Rows the same as the live (already graded) copy keep their old YES: check only t
 - **data/cell/US-KY.json** (cell, PASS; grader chat 11): 0 new, 193 changed, 0 gone, 0 same (carried); check: US-0019, US-0050, US-0295, US-0538, US-0608, US-0686, US-0703, US-0724, US-1251, US-1252, US-1253, US-1254, US-1255, US-1256, US-1257, US-1258, US-1259, US-1260, US-1261, US-1262, US-1263, US-1264, US-1265, US-1266, US-1267 ...
 - **data/cell/test-NV.json** (cell, PASS; grader chat 11): 0 new, 1 changed, 0 gone, 0 same (carried); check: US-7494
 - **data/cell/test-VA.json** (cell, PASS; grader chat 11): 0 new, 1 changed, 0 gone, 0 same (carried); check: US-0561
+- **data/trails/US-10660.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-13174.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-13176.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-13179.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-2350.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-8394.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-8395.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-8397.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/US-8398.json** (trails, PASS; grader chat 11): whole file changed, no rows to list: look at the whole file
+- **data/trails/index-state.json** (trails, PASS; grader chat 11): 0 new, 12 changed, 3 gone, 298 same (carried); check: |||US-10660, |||US-5718, |||US-2350, |||US-8394, |||US-8395, |||US-8397, |||US-8398, |||US-8437, |||US-13174, |||US-13176, |||US-13179, |||US-13182
 - **data/trails/index.json** (trails, PASS; grader chat 11): 0 new, 0 changed, 3 gone, 145 same (carried)
 - **data/us-key/index.json** (key, PASS; grader chat 11 (+ chat 2 G-4); held build US-44613348117): 0 new, 50 changed, 0 gone, 0 same (carried); check: AK, AL, AR, AZ, CA, CO, CT, DC, DE, FL, GA, HI, IA, ID, IL, IN, KS, LA, MA, MD, ME, MI, MN, MO, MS ...
 - **data/world-key/AU.json** (key, PASS; grader chat 11 (+ chat 2 G-4); held build NONE (no build stamp: a YES cannot name a build yet)): 0 new, 1 changed, 0 gone, 10738 same (carried); check: AU-8945
@@ -40,6 +50,9 @@ Rows the same as the live (already graded) copy keep their old YES: check only t
 - **data/wwff/VEFF.json** (wwff, PASS; grader chat 11): 0 new, 4 changed, 0 gone, 5260 same (carried); check: VEFF-2551, VEFF-2787, VEFF-2794, VEFF-2795
 - **data/wwff/VKFF.json** (wwff, PASS; grader chat 11): 493 new, 0 changed, 0 gone, 6356 same (carried); check: VKFF-6431, VKFF-6432, VKFF-6433, VKFF-6434, VKFF-6435, VKFF-6436, VKFF-6437, VKFF-6438, VKFF-6439, VKFF-6440, VKFF-6441, VKFF-6442, VKFF-6443, VKFF-6444, VKFF-6445, VKFF-6446, VKFF-6447, VKFF-6448, VKFF-6449, VKFF-6450, VKFF-6451, VKFF-6452, VKFF-6453, VKFF-6454, VKFF-6455 ...
 - **data/acres.json** (acres, HOLD; grader chat 11): new file (no live copy), no rows to list; why held: 1 rows without acres or a source (e.g. US-4564)
+- **data/trails/US-13182.json** (trails, HOLD; grader chat 11): whole file changed, no rows to list: look at the whole file; why held: F-T3 length 12 -> 76 km (outside -25% / +50%)
 - **data/trails/US-13626.json** (trails, HOLD; grader chat 11): whole file changed, no rows to list: look at the whole file; why held: F-T3 length 16 -> 114 km (outside -25% / +50%)
+- **data/trails/US-5718.json** (trails, HOLD; grader chat 11): whole file changed, no rows to list: look at the whole file; why held: F-T3 length 107 -> 190 km (outside -25% / +50%)
+- **data/trails/state-report.json** (trails, HOLD; grader chat 11): whole file changed, no rows to list: look at the whole file; why held: F-T1 the line has no points
 - **data/truth/US-UT.json** (truth, HOLD; grader chat 11): 692 new, 0 changed, 0 gone, 0 same (carried); check: US-0004, US-0009, US-0010, US-0011, US-0072, US-0557, US-0558, US-0559, US-0645, US-0828, US-0895, US-0914, US-0921, US-0943, US-0950, US-0959, US-0965, US-10061, US-10062, US-10066, US-10067, US-10068, US-10069, US-10560, US-10564 ...; why held: F-R2 6 OFF rows share the size 2,200,000.0 ac
 - **data/truth/US-WA.json** (truth, HOLD; grader chat 11): 299 new, 0 changed, 0 gone, 0 same (carried); check: US-0052, US-0054, US-0055, US-0056, US-0061, US-0120, US-0340, US-0378, US-0379, US-0575, US-0576, US-0578, US-0580, US-0582, US-0584, US-0585, US-0590, US-0591, US-0592, US-0593, US-0594, US-0595, US-0596, US-0597, US-0693 ...; why held: F-R2 5 OFF rows share the size 564.0 ac; F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
