@@ -86,12 +86,10 @@ From kpc_parking_explorer.py. New = not yet in data/access-layers.json. Review, 
 - **Bike_Parking / Bike_Parking** · 1 points · area field `` · type field `FeatureType`  
   https://services.arcgis.com/8df8p0NlLFEShl0r/ArcGIS/rest/services/Bike_Parking/FeatureServer/0
 
-## MO (2 new)
+## MO (1 new)
 
 - **Boundaries/MDC_Administrative_Boundaries / MRAP Parking Registration** · 46 points · area field `` · type field ``  
   https://gisblue.mdc.mo.gov/arcgis/rest/services/Boundaries/MDC_Administrative_Boundaries/FeatureServer/1
-- **Discover_Nature/MDC_Administrative_Areas / MRAP Parking Registration** · 46 points · area field `` · type field ``  
-  https://gisblue.mdc.mo.gov/arcgis/rest/services/Discover_Nature/MDC_Administrative_Areas/FeatureServer/0
 
 ## ND (3 new)
 
