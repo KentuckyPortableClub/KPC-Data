@@ -1,6 +1,6 @@
 # Closures super-bot: review (2026-12-04; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-04T13:38Z · requests 106 · pages 80 · PDFs 17 · sentences read 364 · unmatched 117 · look-alikes skipped 212 · sources failed 2
+Run: 2026-12-04T21:39Z · requests 106 · pages 80 · PDFs 17 · sentences read 364 · unmatched 117 · look-alikes skipped 212 · sources failed 2
 
 ## Kentucky gate: **FAIL** — 15 of 26 of Kentucky's own reader's items found here on the same park (57%); 51 only here
 
@@ -9,7 +9,7 @@ Run: 2026-12-04T13:38Z · requests 106 · pages 80 · PDFs 17 · sentences read 
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
 - US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-04T13:38)
+## US-KY (done, read 2026-12-04T21:39)
 whole 1 · part 0 · hunt 0 · seasonal 0 · note 62 · taken_down 8 · 0 banners
 
 Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
