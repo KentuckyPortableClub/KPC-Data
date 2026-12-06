@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T09:28Z",
+ "checked": "2026-12-06T10:46Z",
  "switched_on": false,
  "results": [
   {
@@ -465,6 +465,15 @@
    "net": true
   },
   {
+   "path": "data/wwff/HLFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "310febd25c2c816c",
+   "net": false
+  },
+  {
    "path": "data/wwff/LAFF.json",
    "kind": "wwff",
    "why": [],
@@ -481,6 +490,24 @@
    "verdict": "PASS",
    "fp": "3105e5f3810b6522",
    "net": true
+  },
+  {
+   "path": "data/wwff/OMFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "6b4ec6c2fdb37a5c",
+   "net": false
+  },
+  {
+   "path": "data/wwff/ONFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "34dc0653233be0f8",
+   "net": false
   },
   {
    "path": "data/wwff/PAFF.json",
