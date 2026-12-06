@@ -458,4 +458,4 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM WAITING ROOM (held since 2026-12-04, 2 days): trails data/trails/state-report.json held: F-T1 the line has no points
 - FROM WAITING ROOM (held since 2026-11-10, 26 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
 - FROM WAITING ROOM (held since 2026-11-10, 26 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
-- FROM WAITING ROOM HEALTH (2026-12-06): RED: 42 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)
+- FROM BOT kpc_us_access (2026-12-06): FAILED its gate: AK AL AR AZ CA CA-AB CA-BC CA-MB CA-NB CA-NL CA-NS CA-NT CA-NU CA-ON CA-PE CA-QC CA-SI CA-SK CA-YT CO CT DC DE FL GA HI IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA — KY 193 parks / 1370 pins; 46 states built, 0 reused; AZ 158->55 points (kept the saved copy) · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47640171531)
