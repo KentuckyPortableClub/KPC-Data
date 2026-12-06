@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05T19:16Z",
+ "checked": "2026-12-06T08:16Z",
  "switched_on": false,
  "results": [
   {
@@ -425,6 +425,17 @@
    "verdict": "HOLD",
    "fp": "01aa86bf9f24772e",
    "net": true
+  },
+  {
+   "path": "data/us-key/US-KY.json",
+   "kind": "key",
+   "why": [],
+   "notes": [
+    "no live copy: first time this file is published"
+   ],
+   "verdict": "PASS",
+   "fp": "82152b3373cddb61",
+   "net": false
   },
   {
    "path": "data/us-key/index.json",
