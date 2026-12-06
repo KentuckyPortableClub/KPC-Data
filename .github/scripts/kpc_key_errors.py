@@ -28,8 +28,6 @@ KEY = {
         'kpc-watchdog.yml': ('KPC-Links watchdog', 5),
     },
     'KPC-Data': {
-        'kpc-engine.yml': ('park-info engine', 30),
-        'kpc-map-audit.yml': ('map audit', 0),
         'kpc-closures.yml': ('closures super-bot', 0),
         'kpc-us-closures.yml': ('US closures', 0),   # OFF since Oct 29 (Kentucky only): by hand
         'kpc-eu-alerts.yml': ('Europe weather warnings', 14),
@@ -37,7 +35,6 @@ KEY = {
         'kpc-watchdog.yml': ('KPC-Data watchdog', 5),
         'kpc-waiting-room.yml': ('waiting room', 6),
         'kpc-copy-from-links.yml': ('copy from KPC-Links', 3),
-        'kpc-flow.yml': ('flow board', 26),
     },
 }
 # ::error notes that are DATA findings with their own board line (not a broken bot): not counted twice here

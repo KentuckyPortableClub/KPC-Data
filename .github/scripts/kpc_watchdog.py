@@ -18,8 +18,6 @@ WATCHDOG_INPUTS = {'kpc-new-refs.yml': {'dry_run': 'false'}}   # its dispatch de
 WATCHDOG_INPUTS.update({
     'kpc-waiting-room.yml': {'mode': 'check'},                        # Quality regrade: never restart waiting-room as release-approved
     'kpc-closures.yml': {'areas': '', 'test': 'no', 'chunks': '5'},  # default = a Kentucky-only TEST run
-    'kpc-discovery.yml': {'states': ''},                              # default 'OH' every time; scheduled = the week's 8 states
-    'kpc-helpers.yml': {'@37 5 * * 0': {'jobs': 'linkfix sitecheck'}, '@23 10 * * *': {'jobs': 'match'}},
     'kpc-world-key.yml': {'pin_join': ''},                            # default 'JP'; scheduled = no pin
     'kpc-approvals.yml': {'send_now': 'false'},                       # default true = an extra email at the wrong hour
     'kpc-discord-watch.yml': {'mode': 'watch', 'target': ''},         # default 'list' to admin

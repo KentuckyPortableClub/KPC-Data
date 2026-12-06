@@ -350,7 +350,6 @@ def main():
             sts = sorted({m.group(1) for k in keys for m in [re.search(r'/((?:US|CA)-[A-Z]{2})\.json', k)] if m})
             json.dump({'date': time.strftime('%Y-%m-%dT%H:%MZ', time.gmtime()), 'sha_before': sha, 'files': keys, 'states': sts,
                        'previous': 'data/waiting/previous/ (the live copies just replaced)'}, open(W.W / 'released-key.json', 'w', encoding='utf-8'), indent=1)
-            open('/tmp/kpc-key-released', 'w').write(' '.join(sts))
             print(f'::notice title=Release approved::key released for {len(sts)} areas: data/waiting/released-key.json written for the 2-fer rerun')
     if not DRY and any(l.get('item') == 'keyed-parking' for l in log):
         os.environ['WAITING_ON'] = '1'; os.environ['PROMOTE_KINDS'] = 'access'; W.mode_check(True)   # the keyed files pass the same checks as any bot file

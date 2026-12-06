@@ -62,8 +62,6 @@ jobs:
     if: ${{ needs.gate.outputs.work == '1' }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    outputs:
-      keys: ${{ steps.kept_green_1.outputs.keys }}
     steps:
       - uses: actions/checkout@v5
         with:
@@ -198,7 +196,6 @@ jobs:
           )
           echo "$KD" | grep '^::' || true   # ok: a pipeline (its exit status is the last command; follow-up: pipefail)
           KDIRS=$(echo "$KD" | grep '^DIRS=' | cut -d= -f2-)
-          echo "keys=$(echo $KDIRS)" >> "$GITHUB_OUTPUT"   # owner rule, 2026-11-10: the 2-fer chain starts only when a key really came over
           for k in data/us-key data/ca-key data/world-key; do case " $KDIRS " in *" $k "*) ;; *) (cd kpcdata && git checkout -q HEAD -- "$k" 2>/dev/null; git clean -qfd -- "$k" 2>/dev/null) ;; esac; done
           # a key build made before the stamp existed gets an id from its content fingerprint (same build = same id every hour)
           # Nov 2 review (Mapping #7): the fingerprint is now THIS key's own (kpc_key_id.py one), not one sha1 over all three keys,
@@ -240,25 +237,6 @@ jobs:
           (cd kpcdata && LINKS=../links python3 .github/scripts/kpc_hunter_trigger.py > /tmp/hunt.txt) || { kpc_rc=$?; echo "::error title=kpc_hunter_trigger.py::stopped with an error (exit $kpc_rc), see the log above"; echo "kpc_hunter_trigger.py - stopped with an error (exit $kpc_rc), see the log above" >> "$RUNNER_TEMP/kpc-hidden.txt"; }; cat /tmp/hunt.txt || true   # ok: nothing to do is fine
           echo "${{ needs.gate.outputs.fp }}" > kpcdata/data/waiting/key-seen.txt   # the key build this copy carried (the hourly look compares with it)
           bash links/.github/scripts/kpc_push_data.sh kpcdata "Site data copied from KPC-Links (Step B3)" data locations-pota.json locations-sota.json locations-wwff.json
-      - name: The picture-map branch (daily cleanup)
-        id: kept_green_3
-        continue-on-error: true
-        uses: actions/checkout@v5
-        with:
-          ref: picture-maps
-          path: pm
-      - name: A park with an OFFICIAL outline now loses its picture map (HQ Oct 30 8:45 AM (2); house rule Oct 29 11:10 PM)
-        id: kept_green_4
-        continue-on-error: true
-        run: |
-          cd pm
-          PIC_ROOT=. LINKS=../links python3 ../kpcdata/.github/scripts/kpc_lookup.py map-cleanup || { kpc_rc=$?; echo "::error title=kpc_lookup.py::stopped with an error (exit $kpc_rc), see the log above"; echo "kpc_lookup.py - stopped with an error (exit $kpc_rc), see the log above" >> "$RUNNER_TEMP/kpc-hidden.txt"; }
-          git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -A; python3 ../kpcdata/.github/scripts/kpc_stamp_only.py   # Nov 3 (Brandon YES 5:29 PM): a cleanup that only moved a time stamp saves nothing
-          git diff --cached --quiet && exit 0
-          git commit -qm 'picture maps: daily cleanup (parks now with an official outline)'
-          { saved=0; for i in 1 2 3; do git pull -q --rebase origin picture-maps && git push -q origin HEAD:picture-maps && { saved=1; break; }; sleep 5; done; [ "$saved" = 1 ] || { kpc_rc=$?; echo "::error title=Save::not saved after every try; the next run tries again"; echo "Save - not saved after every try; the next run tries again" >> "$RUNNER_TEMP/kpc-hidden.txt"; }; }
-          true
       - name: The look-up branch (the new-park pipeline files a page read there)
         id: kept_green_5
         continue-on-error: true
@@ -356,29 +334,3 @@ jobs:
           if bad and os.environ.get('GITHUB_STEP_SUMMARY'):
               open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write('**Steps that failed but were kept green:** ' + ', '.join(bad) + '\n')
           PY
-  # Nov 4 PM fix bundle item 3 (owner rule, Nov 4): the 2-fer chain must start right after each
-  # key copy. A scheduled run fires kpc-fers-chain.yml by workflow_run; a run a bot started (the watchdog's restart passes
-  # as_schedule, other dispatches) fires none, so this job starts the chain itself. No new cron. The chain's plan skips areas it
-  # already ran (data/status/fers-chain/seen.json), so a start with no new key build does nothing.
-  chain:
-    needs: copy
-    if: ${{ needs.copy.result == 'success' && needs.copy.outputs.keys != '' }}
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    env:
-      GH_TOKEN: ${{ github.token }}
-    steps:
-      - uses: actions/checkout@v5
-        with:
-          sparse-checkout: |
-            .github/scripts/kpc_start_fers_chain.py
-          sparse-checkout-cone-mode: false
-      - name: Start the 2-fer chain after this copy
-        run: |
-          # Nov 20: a disabled chain (the owner's stop) is a notice, not a failed copy. The script never re-enables it.
-          if python3 .github/scripts/kpc_start_fers_chain.py --repo "${{ github.repository }}" --ref main; then
-            true
-          else
-            echo "**Step B3:** the 2-fer chain could NOT be started after this copy; start kpc-fers-chain.yml by hand" >> "$GITHUB_STEP_SUMMARY"
-            exit 1
-          fi
