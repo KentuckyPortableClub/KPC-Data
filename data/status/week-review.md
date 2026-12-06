@@ -1,4 +1,4 @@
-# The week in numbers (2026-11-28 -> 2026-12-05)
+# The week in numbers (2026-11-29 -> 2026-12-06)
 
 For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snapshots in week-numbers.json.
 
@@ -6,7 +6,7 @@ For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snaps
 
 | key | official | approximate | pin | official change this week |
 |---|---|---|---|---|
-| US | 11,297 | 288 | 1,533 | +0 |
+| US | 11,492 | 288 | 1,533 | +195 |
 | Canada | 4,348 | 39 | 1,513 | +0 |
 | World | 28,666 | 0 | 17,333 | +0 |
 
@@ -37,8 +37,8 @@ For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snaps
 
 ## Coverage
 
-- world countries done: 227
-- world countries started: 233
-- world candidates: 1673
+- world countries done: 0
+- world countries started: 0
+- world candidates: 0
 - hunter areas: 63
 - hunter last pass: auto-202611031355

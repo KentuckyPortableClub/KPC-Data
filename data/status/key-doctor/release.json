@@ -2,6 +2,166 @@
  "switch_per_park_release": true,
  "latest_verdict": "KEY YES US-43056604383 (rules 46ef34a04ab0), Quality RELEASE-READY YES 11:18 AM CST Nov 11; standing OK to release any key once Quality signs off. Florida is complete: sgflf 79689 of 79689, sgfld 1573",
  "refs_in_key_no": [],
- "files": [],
+ "files": [
+  {
+   "file": "US-KY.json",
+   "parks": 195,
+   "pass": 0,
+   "held": 195,
+   "verdict": "LIVE-FILTERED",
+   "held_parks": {
+    "US-0019": [
+     "missing field c"
+    ],
+    "US-0050": [
+     "missing field c"
+    ],
+    "US-0295": [
+     "missing field c"
+    ],
+    "US-0538": [
+     "missing field c"
+    ],
+    "US-0608": [
+     "missing field c"
+    ],
+    "US-0686": [
+     "missing field c"
+    ],
+    "US-0703": [
+     "missing field c"
+    ],
+    "US-0724": [
+     "missing field c"
+    ],
+    "US-10098": [
+     "missing field c"
+    ],
+    "US-10099": [
+     "missing field c"
+    ],
+    "US-10102": [
+     "missing field c"
+    ],
+    "US-10103": [
+     "missing field c"
+    ],
+    "US-10104": [
+     "missing field c"
+    ],
+    "US-10105": [
+     "missing field c"
+    ],
+    "US-10106": [
+     "missing field c"
+    ],
+    "US-10107": [
+     "missing field c"
+    ],
+    "US-10111": [
+     "missing field c"
+    ],
+    "US-10112": [
+     "missing field c"
+    ],
+    "US-10121": [
+     "missing field c"
+    ],
+    "US-10124": [
+     "missing field c"
+    ],
+    "US-10128": [
+     "missing field c"
+    ],
+    "US-10131": [
+     "missing field c"
+    ],
+    "US-10137": [
+     "missing field c"
+    ],
+    "US-10138": [
+     "missing field c"
+    ],
+    "US-10139": [
+     "missing field c"
+    ],
+    "US-10140": [
+     "missing field c"
+    ],
+    "US-10141": [
+     "missing field c"
+    ],
+    "US-10145": [
+     "missing field c"
+    ],
+    "US-10146": [
+     "missing field c"
+    ],
+    "US-10148": [
+     "missing field c"
+    ],
+    "US-10153": [
+     "missing field c"
+    ],
+    "US-10155": [
+     "missing field c"
+    ],
+    "US-10157": [
+     "missing field c"
+    ],
+    "US-10158": [
+     "missing field c"
+    ],
+    "US-10159": [
+     "missing field c"
+    ],
+    "US-10160": [
+     "missing field c"
+    ],
+    "US-10161": [
+     "missing field c"
+    ],
+    "US-10162": [
+     "missing field c"
+    ],
+    "US-10164": [
+     "missing field c"
+    ],
+    "US-10166": [
+     "missing field c"
+    ],
+    "US-10167": [
+     "missing field c"
+    ],
+    "US-10168": [
+     "missing field c"
+    ],
+    "US-10170": [
+     "missing field c"
+    ],
+    "US-10171": [
+     "missing field c"
+    ],
+    "US-10172": [
+     "missing field c"
+    ],
+    "US-10173": [
+     "missing field c"
+    ],
+    "US-11181": [
+     "missing field c"
+    ],
+    "US-11274": [
+     "missing field c"
+    ],
+    "US-12079": [
+     "missing field c"
+    ],
+    "US-12083": [
+     "missing field c"
+    ]
+   }
+  }
+ ],
  "note": "filtered files written to key-doctor/release/ (copy them into the release only after a test build)"
 }
