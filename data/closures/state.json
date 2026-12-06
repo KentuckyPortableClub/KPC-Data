@@ -8,17 +8,17 @@
     "part": 0,
     "seasonal": 0,
     "taken_down": 8,
-    "whole": 1
+    "whole": 2
    },
    "failed": 2,
-   "items": 71,
-   "read": "2026-12-06T09:27Z",
+   "items": 72,
+   "read": "2026-12-06T16:26Z",
    "sources": 73,
    "status": "done"
   }
  },
  "hosts": {
-  "www.fs.usda.gov": 1796550410.0460172
+  "www.fs.usda.gov": 1796660885.5108027
  },
  "last": {
   "areas": [
@@ -43,31 +43,31 @@
    }
   ],
   "manners": {
-   "errors": 0,
+   "errors": 3,
    "for_person_urls": [],
    "host_rule": 0,
    "keyed_api": 1,
-   "requests": 109,
-   "rested": 2,
+   "requests": 113,
+   "rested": 1,
    "robots": 0,
-   "strikes": 0
+   "strikes": 3
   },
   "stat": {
    "items": 0,
    "pages": 80,
    "pdfs": 17,
    "requests": 106,
-   "sentences": 364,
+   "sentences": 366,
    "sources_failed": 2,
    "unmatched": 117,
-   "unreadable": 212
+   "unreadable": 213
   },
-  "when": "2026-12-06T09:27Z"
+  "when": "2026-12-06T16:26Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
   "matched": 15,
-  "only_here": 51,
+  "only_here": 52,
   "only_there": [
    "hc-US-4687-2026-11-07",
    "hc-US-3834-2026-11-07",
@@ -84,6 +84,6 @@
   "own": 26,
   "result": "FAIL",
   "when": "2026-12-06",
-  "why": "15 of 26 of Kentucky's own reader's items found here on the same park (57%); 51 only here"
+  "why": "15 of 26 of Kentucky's own reader's items found here on the same park (57%); 52 only here"
  }
 }

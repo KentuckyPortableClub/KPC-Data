@@ -1,16 +1,16 @@
 # Closures super-bot: review (2026-12-06; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-06T09:27Z · requests 106 · pages 80 · PDFs 17 · sentences read 364 · unmatched 117 · look-alikes skipped 212 · sources failed 2
+Run: 2026-12-06T16:26Z · requests 106 · pages 80 · PDFs 17 · sentences read 366 · unmatched 117 · look-alikes skipped 213 · sources failed 2
 
-## Kentucky gate: **FAIL** — 15 of 26 of Kentucky's own reader's items found here on the same park (57%); 51 only here
+## Kentucky gate: **FAIL** — 15 of 26 of Kentucky's own reader's items found here on the same park (57%); 52 only here
 
 ## Sources that failed this run
 
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
 - US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-06T09:27)
-whole 1 · part 0 · hunt 0 · seasonal 0 · note 62 · taken_down 8 · 0 banners
+## US-KY (done, read 2026-12-06T16:26)
+whole 2 · part 0 · hunt 0 · seasonal 0 · note 62 · taken_down 8 · 0 banners
 
 Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
 
@@ -48,7 +48,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 - Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 51 · only there 11
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 52 · only there 11
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
@@ -62,6 +62,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY THERE: US-3793 hc-US-3793-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-1255 hc-US-1255-2026-11-21: Kentucky Fish & Wildlife: Nov 21–22: closed to everyone except drawn hunters (and one helper each) f
 - ONLY HERE: US-0019 [note] "The Pinnacle restrooms are closed, but portable restrooms are available for use instead"
+- ONLY HERE: US-0019 [whole] "Pinnacle Road closed — Due to the incoming storm and anticipated weather conditions, Pinnacle Road 
 - ONLY HERE: US-0050 [note] "Elevator for Accessible Tour Out of Service."
 - ONLY HERE: US-0050 [note] "The Green River Ferry has temporarily suspended operation due to low water levels."
 - ONLY HERE: US-0538 [note] "Due to lack of staffing, there may be times that the Visitor Center will be temporarily closed."
@@ -85,9 +86,9 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-1280 [note] "Parts of the park may be closed during the quota hunt Dec. 17-20."
 - ONLY HERE: US-1281 [note] "Jenny Wiley State Resort Park lodge is closed for critical structural integrity renovations."
 - ONLY HERE: US-1282 [note] "Parts of the park may be closed during the quota hunt Dec. 3-6."
-- ONLY HERE: US-1284 [note] "Parts of the park may be closed during the quota hunt Jan. 5-6."
 
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
+- US-0019 · ⚠ CLOSED: "Pinnacle Road closed — Due to the incoming storm and anticipated weather conditions, Pinnacle Road at Cumberland Gap National Historical Park will close at 12:00 PM (noon) on Sunday Decembe
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)
 - US-0050 · ℹ️ Note: "The Green River Ferry has temporarily suspended operation due to low water levels." (National Park Service)
 - US-0538 · ℹ️ Note: "Due to lack of staffing, there may be times that the Visitor Center will be temporarily closed." (US Fish and Wildlife Service)
@@ -98,5 +99,4 @@ Unmatched (two parks or none; for chat 11 to judge):
 - US-10124 · ℹ️ Note: "This WMA is closed to the public during quota fox hunting field trials." (Kentucky Fish and Wildlife)
 - US-10153 · ℹ️ Part closed (easternmost tract): "The easternmost tract is currently closed to public use" (Kentucky Fish and Wildlife)
 - US-10159 · ℹ️ Part closed (Sugar Creek Trailhead and Redbird Crest Trail Sections 4, 5 and 6 will also be closed duri): "Sugar Creek Trailhead and Redbird Crest Trail Sections 4, 5 and 6 will also be closed duri
-- US-10159 · ⚠ CLOSED: "A portion of the Redbird Wildlife Management Area in Leslie County will be closed during planned prescribed burn operations on Tuesday, November 10, 2026." (Daniel Boone National Forest, 20
 
