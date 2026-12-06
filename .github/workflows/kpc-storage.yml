@@ -1,7 +1,7 @@
 name: KPC storage keeper (Sundays; measures all, cleans this repo)
 # Oct 30 2026 (chat 10; HQ 8:50 AM, Brandon 8:45 AM 'a bot to keep storage size down?'). Script: kpc_storage_keeper.py.
-# Measures KPC-Links / KPC-Data / kpc-app + the lookup and picture-maps branches; cleans KPC-Data's old artifacts, caches and stale
-# bot branches; squashes lookup past 150 MB and picture-maps past 300 MB (one fresh commit, same files). Never touches main's history.
+# Measures KPC-Links / KPC-Data / kpc-app + the lookup branch; cleans KPC-Data's old artifacts, caches and stale
+# bot branches; squashes lookup past 150 MB (one fresh commit, same files). Never touches main's history.
 # Ends red ONLY when a repo is over its line (KPC-Links 650 MB, KPC-Data 400 MB) = the one email that matters.
 on:
   schedule:   # Nov 2: schedule re-registered after the history restart (GitHub ran no Data schedule since 8:26 AM CST)
@@ -19,13 +19,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - name: The orphan branches (measure, squash when over)
+      - name: The orphan branch (measure, squash when over)
         id: kept_green_1
         continue-on-error: true
         run: |
           git config --global user.name 'github-actions[bot]'; git config --global user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          for b in lookup picture-maps; do
-            LIM=150; [ $b = picture-maps ] && LIM=300
+          for b in lookup; do
+            LIM=150
             rm -rf /tmp/$b && git clone -q --single-branch -b $b "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" /tmp/$b || continue
             (cd /tmp/$b && git gc -q --prune=now 2>/dev/null; KB=$(git count-objects -v | awk '/size-pack|^size:/{s+=$2} END{print s}'); MB=$((KB/1024))
              V=$(echo $b | tr 'a-z-' 'A-Z_'); echo "BRANCH_MB_$V=$MB" >> "$GITHUB_ENV"

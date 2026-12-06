@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 """STORAGE KEEPER (chat 10, Oct 30 2026; HQ 8:50 AM, Brandon 8:45 AM 'a bot to keep storage size down?').
 Runs in BOTH repos (each cleans only itself: a repo's own token can't touch the other):
-  KPC-Data   kpc-storage.yml   Sunday 9:07 UTC + by hand: MEASURES all (KPC-Links, KPC-Data, kpc-app sizes; lookup + picture-maps
-                               branches; own artifacts + caches), cleans KPC-Data, writes the status board line + data/status/storage.json
+  KPC-Data   kpc-storage.yml   Sunday 9:07 UTC + by hand: MEASURES all (KPC-Links, KPC-Data, kpc-app sizes; lookup
+                               branch; own artifacts + caches), cleans KPC-Data, writes the status board line + data/status/storage.json
   KPC-Links  kpc-research-helpers.yml (Sundays): cleans KPC-Links, and writes the STORAGE WARNING line into HQ's inbox (chat-7.md)
 Cleans by itself (safe things only): Actions artifacts older than 1 day, caches older than 7 days, bot branches older than 14 days
-with no open PR and not named in any workflow file (never main, test-build, stage-*, lookup, picture-maps, a branch a bot uses);
-squashes the orphan branches lookup past 150 MB and picture-maps past 300 MB (one fresh commit, same files: done by the workflow).
+with no open PR and not named in any workflow file (never main, test-build, stage-*, lookup, a branch a bot uses);
+squashes the orphan branch lookup past 150 MB (one fresh commit, same files: done by the workflow).
 NEVER rewrites main's history or deletes a data file. Over the line (KPC-Links 650 MB, KPC-Data 400 MB) = a STORAGE WARNING; the
 workflow then ends red ONCE that day (= the only email). Everything else ends `|| true`.
   python3 kpc_storage_keeper.py measure|clean|warn      env REPO (owner/name of this repo), GH_TOKEN"""
@@ -15,7 +15,7 @@ import datetime as dt, glob, json, os, pathlib, re, subprocess, sys, time
 REPO = os.environ.get('REPO') or 'KentuckyPortableClub/KPC-Data'
 OWNER = REPO.split('/')[0]
 LINES = {'KPC-Links': 650, 'KPC-Data': 400}
-KEEP = re.compile(r'^(main|master|test-build|stage-.*|lookup|picture-maps|gh-pages|.*(storage|state|data|archive|backup|keep).*)$')   # a branch that HOLDS data is never 'stale'
+KEEP = re.compile(r'^(main|master|test-build|stage-.*|lookup|gh-pages|.*(storage|state|data|archive|backup|keep).*)$')   # a branch that HOLDS data is never 'stale'
 NOW = dt.datetime.now(dt.timezone.utc)
 
 
@@ -45,7 +45,7 @@ def measure():
     for r in ('KPC-Links', 'KPC-Data', 'kpc-app', 'KPC-App'):
         s = size_mb(f'{OWNER}/{r}')
         if s is not None: row[r] = s
-    for b in ('lookup', 'picture-maps'):
+    for b in ('lookup',):
         v = os.environ.get(f'BRANCH_MB_{b.replace("-", "_").upper()}')
         if v: row[f'branch {b}'] = int(v)
     arts = api(f'repos/{REPO}/actions/artifacts?per_page=100') or {}
