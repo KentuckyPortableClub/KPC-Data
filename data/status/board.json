@@ -1,0 +1,1332 @@
+{
+ "about": "KPC bot status board: per bot the last run, green / red, what it made, what is waiting on whom. Written by kpc_status.py from each workflow; a members-only page reads it later.",
+ "bots": {
+  "2-fer checker": {
+   "areas": "",
+   "last_run": "2026-11-08",
+   "made": "weekly re-test of live 2-fers",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/42478444414",
+   "waiting_on": "chat 2 rechecks + chat 11 grades 857 SHRUNK / GONE / MOVED rows (data/fers-check/alerts.md)"
+  },
+  "2-fer gate (areas ready / waiting)": {
+   "areas": "",
+   "last_run": "2026-12-06",
+   "made": "1068 audit rows not clean in 43 areas; waiting for audit 66",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47614602294",
+   "waiting_on": "chat 11 / 12 (audit answers), chat 2 (fixes)"
+  },
+  "Cell coverage (FCC)": {
+   "areas": "",
+   "last_run": "2026-12-04",
+   "made": "test read 2026-12-04 by hand: carrier fields still being fixed, results not trusted",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47285504688",
+   "waiting_on": "fix kpc_cell_bot.py carrier fields (PR1)"
+  },
+  "Engine crawler": {
+   "areas": "",
+   "last_run": "2026-11-03",
+   "made": "16 areas, 425 layers 2026-11-03",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41604454111",
+   "waiting_on": "the park-info engine uses them; chat 11 grades what it finds"
+  },
+  "GIS hunter": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "chunk 1: data/gis-hunter + questions",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41749936951",
+   "waiting_on": "chat 11 answers data/waiting/questions/gis-hunter.json"
+  },
+  "GPS packs": {
+   "areas": "",
+   "last_run": "2026-11-24",
+   "made": "51 state packs built 2026-11-24 (4 MB, branch gps-packs)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45488967412",
+   "waiting_on": "chat 3 links them on the site after Brandon GO"
+  },
+  "Hard look reader": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": " 2026-11-26; left 0; done 0; waiting on a host 0; blocked ",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45788870950",
+   "waiting_on": "chat 11 answers data/waiting/questions/hardlook.json"
+  },
+  "Intake: acres-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the acres bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: acres-us-ca-oct31.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the acres bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: acres-usfs-lar-fy2025.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the acres bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: camping-ca-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the camping bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: camping-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the camping bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: camping-mapping-bundle-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the camping bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: camping-us-oct31.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the camping bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: docs-found-carib-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the docs bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41402549814",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: docs-found-linkfix.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the docs bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: docs-pagefix-ca-engine.csv": {
+   "areas": "",
+   "last_run": "2026-11-18",
+   "made": "read by the docs bot (2026-11-18)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/44262436969",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: docs-pagefix-us-engine.csv": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the docs bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-carib-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378875258",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the layers bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-eu-haul5-trails.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-haul-nov1f.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378875258",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-mapping-bundle-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-trails-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: external-sources-trails-nov1b.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-AT-wien-landschutzgebogd-wien-landschutzgebogd.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "read by the files bot (2026-11-04)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41915091992",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-AT-wien-oeffgruenflogd-wien-oeffgruenflogd.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "read by the files bot (2026-11-04)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41870001820",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-BG-zpo-register-zpo-all.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-BR-br-cnuc-2025-08-cnuc-2025-08.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-BR-br-sp-pi-br-sp-pi.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-BR-br-sp-us-br-sp-us.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-DE-de-fauna-flora-habitat-gebiet-de-fauna-flora-habitat-gebiet.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-DE-de-naturpark-de-naturpark.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-DE-de-naturschutzgebiet-de-naturschutzgebiet.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-DE-de-vogelschutzgebiet-de-vogelschutzgebiet.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-ES-enp2025-enp2025-c.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-ES-enp2025-enp2025-p.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FI-fi--protectedsitesspecialareaofconservation-fi-protectedsitesspecialareaofconservation.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FI-fi-edsitesvaltionomistamaluonnonsuojelualue-fi-edsitesvaltionomistamaluonnonsuojelualue.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "read by the files bot (2026-11-04)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41870001820",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FI-fi-ps-protectedsiteseramaaalue-fi-ps-protectedsiteseramaaalue.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FI-fi-ps-protectedsitesspecialprotectionarea-fi-ps-protectedsitesspecialprotectionarea.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FI-fi-yksityistenmaillaolevaluonnonsuojelualue-fi-yksityistenmaillaolevaluonnonsuojelualue.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "read by the files bot (2026-11-04)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41870001820",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-apb-fr-apb.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-bios-fr-bios.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-cdl-fr-cdl.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-cen-fr-cen.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-pnr-fr-pnr.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-ramsar-fr-ramsar.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-rb-fr-rb.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-rnn-fr-rnn.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-rnr-fr-rnr.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-sic-fr-sic.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-zpf-fr-zpf.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-FR-fr-zps-fr-zps.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-GE-apa-protected-areas.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-nha2019-nha-itm-2019-06.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-pnha2015-pnha-itm-2015-11.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-sac2026-sac-itm-2026-01.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-sac2026-sac-offshore-wgs84-2022-11.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-spa2026-spa-itm-2026-02-marine.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IE-spa2026-spa-itm-2026-02.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IT-regione-aree-naturali-protette1-regione-aree-naturali-protette1.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "read by the files bot (2026-11-04)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41870001820",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IT-regione-art142-parchi-ris-naz-reg-indic-regione-art142-parchi-ris-naz-reg-indic.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IT-regione-c1101121-natura-2000-regione-c1101121-natura-2000.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IT-regione-parchiareeprotettenazlqn394-91-regione-parchiareeprotettenazlqn394-91.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-IT-regione-rete-natura200000-regione-rete-natura200000.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-a10-round5.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-haul4-outlines.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-haul6-cityplan-outlines.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-0b1ab9.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-3d61be.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-3f6417.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-45d26e.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-66cc6e.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-6a8861.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-8f96c3.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-b538fc.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-c50d64.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-c75b27.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-d26669.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-e79c51.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-JP-tokyo-parks-fb1cbc.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-natura-oso-obszaryspecjalnejochronypolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-natura-soo-specjalneobszaryochronypolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-ochk-obszarychronionegokrajobrazupolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-parki-krajobrazowe-parkikrajobrazowepolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-parki-narodowe-parkinarodowepolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-rezerwaty-rezerwatypolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-uzytki-uzytkiekologicznepolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-PL-zpk-zespolyprzyrodniczokrajobrazowepolygon.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-TT-ima-northern-range.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-TW-tw-nature-reserves-1152.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-US-MI-dnr-trails.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-US-MS-mdwfp-wma.geojson.gz": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: file-VU-conservation-areas-vanris.geojson": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the files bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41378467365",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-ca-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-ca-oct31.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41276718872",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-engine.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the hardlook bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45780445704",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-mapping-bundle-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-mapping-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-mapping-nov1b.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-mapping-nov1c.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-mapping-nov1d.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-trails-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hardlook-us-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the hardlook bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41296737193",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hours-fees-blocked-ca-nov1.csv": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the hours bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41483081227",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hours-fees-blocked-us-nov1.csv": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the hours bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41483081227",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hours-fees-ca-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the hours bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41483081227",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: hours-fees-us-nov1.xlsx": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the hours bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41483081227",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: parking-hunt-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the parking bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41346222503",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: parking-hunt-mapping-bundle-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the parking bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41346222503",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: parking-hunt-oct31.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the parking bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41346222503",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: parking-hunt-uscamp-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-06",
+   "made": "read by the parking bot (2026-11-06)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/42164441290",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: portals-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the portals bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: portals-mapping-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the portals bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: portals-us-ca-oct31.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the portals bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-engine.json": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "read by the layers bot (2026-11-26)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-eu-haul23-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-eu-haul5-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-mapping-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-mapping-nov1b.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-mapping-nov1c.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-mapping-nov1d.json": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "read by the layers bot (2026-11-01)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41328258875",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-mapping-nov1e.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-otherweak-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-otherweak-nov1b.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-uscamp-acres-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Intake: world-sources-world2-nov1.json": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "read by the layers bot (2026-11-02)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41452441619",
+   "waiting_on": "the bot sends what it finds through the waiting room"
+  },
+  "Key bots: errors and silence": {
+   "areas": "",
+   "last_run": "2026-12-06",
+   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 440 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 11 h (expected every 6 h or less))",
+   "result": "red",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47614602294",
+   "waiting_on": "HQ: open the watchdog run summary for the run links"
+  },
+  "Layer collector": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": "LAYER lines + crawler layers pin-tested",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41817237908",
+   "waiting_on": "chat 11 answers data/waiting/questions/layers.json"
+  },
+  "Map audit": {
+   "areas": "",
+   "last_run": "2026-11-02",
+   "made": "exit 3 2026-11-02: time is up after 50.1 min: run again with --resume",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41524396953",
+   "waiting_on": "chat 2 (worst rows = fixes) + chat 11 / 12 (questions)"
+  },
+  "NO rechecker": {
+   "areas": "",
+   "last_run": "2026-11-01",
+   "made": "NO answers re-tested (tools-out no-recheck/summary.md)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41333518192",
+   "waiting_on": "chat 11 looks at 13 flagged rows (data/waiting/questions/no-recheck.json)"
+  },
+  "Park-info engine": {
+   "areas": "",
+   "last_run": "2026-11-26",
+   "made": "exit 3 2026-11-26 (US-KY,US-AK,US-AL,US-AR,US-AZ,US-CA,US-CO,US-CT,US-DC,US-DE,US-FL,US-GA,US-HI,US-IA,US-ID,US-IL,US-IN,US-KS,US-LA,US-MA,US-MD,US-ME,US-MI,US-MN,US-MO,US-MS,US-MT,US-NC,US-ND,US-NE,US-NH,US-NJ,US-NM,US-NV,US-NY,US-OH,US-OK,US-OR,US-PA,US-RI,US-SC,US-SD,US-TN,US-TX,US-UT,US-VA,US-VT",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45769330985",
+   "waiting_on": "chat 11 grades tools-out engine/ per kind"
+  },
+  "Picture-map tracer (draft)": {
+   "areas": "",
+   "last_run": "2026-11-15",
+   "made": "2026-11-15: 152 maps: {'NO LINE': 44, 'NO FIT': 88, 'DRAWN': 16, 'NEEDS A PERSON': 4}",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/43693733286",
+   "waiting_on": "chat 11 grades tools-out picture-trace/ (approximate only, R-G9)"
+  },
+  "Repo size (daily)": {
+   "areas": "",
+   "last_run": "2026-11-28",
+   "made": "KPC-Data is 1021 MB (fresh copy), -33.0 MB a day over the last week -> TOO FAST / TOO BIG: find the bot that rewrites a big file (git log --stat on main)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46125478577",
+   "waiting_on": "HQ (alarm: >600 MB or >25 MB a day)"
+  },
+  "Retry list (GitHub try)": {
+   "areas": "",
+   "last_run": "2026-11-03",
+   "made": "14 of 42 answered; 24 layers to the list 2026-11-03",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41681646850",
+   "waiting_on": "the engine tests the new layers; a person follows the pages that answered"
+  },
+  "Skipped-run watchdog": {
+   "areas": "",
+   "last_run": "2026-12-06",
+   "made": "2026-12-06 05:45 UTC: 3 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 06 05:11 UTC); kpc-pota-activity.yml (missed Dec 06 05:10 UTC); kpc-youtube-comments.yml (missed Dec 05 13:36 UTC, NOT restarted: its next scheduled run catches up)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47614602294",
+   "waiting_on": "nobody (it restarts them itself)"
+  },
+  "Storage keeper (weekly)": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "STORAGE WARNING: KPC-Links 731 MB (line 650); KPC-Data 821 MB (line 400) / KPC-Links 731 MB, KPC-Data 821 MB, branch lookup 0 MB, branch picture-maps 89 MB, artifacts MB (this repo) 1361 MB",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46291224774",
+   "waiting_on": "HQ: over the line = decide (squash / move files); the keeper never rewrites main"
+  },
+  "T1 map-match": {
+   "areas": "",
+   "last_run": "2026-11-20",
+   "made": "open questions scored (STRONG = bot YES, 1 in 10 sampled)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/44733678093",
+   "waiting_on": "chat 11 answers WEAK / CONFLICT (band + reason on each row)"
+  },
+  "T5 site checker": {
+   "areas": "",
+   "last_run": "2026-11-15",
+   "made": "80 checks failed (tools-out site-check/summary.md)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/43693729018",
+   "waiting_on": "chat 3 fixes the site"
+  },
+  "Tool trial: acres": {
+   "areas": "",
+   "last_run": "2026-11-24",
+   "made": "exit 0 2026-11-24: [234/279] None U.S. Fish and Wildlife Service (refuges): read OK (pdf table \"Table 3. National Wildlife Refuges\": 21 pages, 513 rows read, 2",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45444158293",
+   "waiting_on": "chat 11 grades tools-out/acres/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: audit": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: done in 23.7 min: ../out/audit/summary.md, worst.csv, questions.json",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
+   "waiting_on": "chat 11 grades tools-out/audit/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: inspire": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: ",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "waiting_on": "chat 11 grades tools-out/inspire/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: missedfers": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: 2026-11-29T14:37:59 exit 0",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
+   "waiting_on": "chat 11 grades tools-out/missedfers/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: parcels": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: ",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "waiting_on": "chat 11 grades tools-out/parcels/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: pulloffs": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 3 2026-11-29: US-0295: photo cell 146/149",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46240765314",
+   "waiting_on": "chat 11 grades tools-out/pulloffs/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: sameland": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: Done. See ../out/sameland/summary.md and ../out/sameland/questions.json",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "waiting_on": "chat 11 grades tools-out/sameland/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: sitemaps": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29:   api.pota.app/robots.txt answered 403: treated as Disallow: / (STOP); nothing is read from this host",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "waiting_on": "chat 11 grades tools-out/sitemaps/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: trace": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: done in 1 s; 0 requests; 0 left",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46273165314",
+   "waiting_on": "chat 11 grades tools-out/trace/ against the spec pass mark; open files only when red"
+  },
+  "Tool trial: watch": {
+   "areas": "",
+   "last_run": "2026-11-29",
+   "made": "exit 0 2026-11-29: Done: 1 changed park(s), 396 could not be checked. See ../out/watch/summary.md",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/46232818663",
+   "waiting_on": "chat 11 grades tools-out/watch/ against the spec pass mark; open files only when red"
+  },
+  "WDPA phone book": {
+   "areas": "",
+   "last_run": "2026-11-04",
+   "made": " 2026-11-04",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41825673946",
+   "waiting_on": "the park-info engine searches by these agencies"
+  },
+  "Website copy (site branch)": {
+   "areas": "",
+   "last_run": "2026-12-06",
+   "made": "site = main: the website has the newest data",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47614602294",
+   "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
+  },
+  "answer-sheet-check": {
+   "areas": "",
+   "last_run": "2026-11-20",
+   "made": "CA.json: {} unread YES 0; US.json: {} unread YES 0; world.json: {} unread YES 0",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/44714432955",
+   "waiting_on": "proposals: answer YES / NO / NOT SURE in an inbox batch"
+  },
+  "campground info bot": {
+   "areas": "left: 28",
+   "last_run": "2026-11-22",
+   "made": "US-CO: partial; {\"camps\": 757, \"kept_after_failed_read\": 13, \"needs_browser\": 0, \"needs_key\": 337, \"no_page\": 93, \"not_official\": 1, \"ok\": 275, \"other\": 38, \"resting\": 13, \"robots\": 0, \"with_booking\": 319, \"with_elev",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45038319666",
+   "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
+  },
+  "closures super-bot": {
+   "areas": "1 done, 0 left",
+   "last_run": "2026-12-06",
+   "made": "1 areas read, 1 saved; see data/closures/review.md",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47600701907",
+   "waiting_on": "chat 11 grades the Kentucky side-by-side; Brandon GO before any merge (CL-5)"
+  },
+  "hours fees permits bot": {
+   "areas": "left: 51",
+   "last_run": "2026-10-30",
+   "made": "US-KY: done; {\"fees\": 8, \"hours\": 41, \"hours_lines\": 77, \"no_page\": 0, \"nothing\": 144, \"parks\": 193, \"permits\": 2, \"season\": 24, \"season_lines\": 27}",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/40982873929",
+   "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
+  },
+  "key-doctor": {
+   "areas": "",
+   "last_run": "2026-12-05",
+   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 0 held, 0 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-05.md ",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47522840826",
+   "waiting_on": "chat 10 (came-back NOs / stuck areas); per-park release in release-approved"
+  },
+  "layer intake": {
+   "areas": "377 rows left",
+   "last_run": "2026-11-12",
+   "made": "data/intake/ready.json + review.md",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/43213782238",
+   "waiting_on": "chat 9 (approve READY rows)"
+  },
+  "official documents bot": {
+   "areas": "",
+   "last_run": "2026-11-17",
+   "made": "chunk 1 saved",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/44170920773",
+   "waiting_on": "chat 8 grades review.md samples"
+  },
+  "outside-KY trial (hours / closures, saved only)": {
+   "areas": "",
+   "last_run": "2026-11-08",
+   "made": "9126 parks read, 2096 with hours or fees; 186 closure items (branch trial-outside-ky)",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/42460788147",
+   "waiting_on": "Sat Nov 7: short report -> chat 11 grades 12 rows -> Brandon decides"
+  },
+  "park detective": {
+   "areas": "left: 63",
+   "last_run": "2026-11-05",
+   "made": "answers in data/detective/answers.md, outline leads in data/detective/review.md, intake rows in data/intake/queue.json",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/42024290039",
+   "waiting_on": "chat 8 grades the sample; chat 2 reads the name-mismatch list; nothing goes in a key by itself"
+  },
+  "park truth checker": {
+   "areas": "left: 19",
+   "last_run": "2026-11-23",
+   "made": "US-WA: partial; {\"agree\": 46, \"handover_hints\": 9, \"no_page\": 0, \"no_size\": 46, \"not_read\": 10, \"off\": 69, \"ours_unknown\": 10, \"parks\": 299, \"retired\": 0, \"unsure\": 93, \"weak\": 12, \"with_outline\": 274}",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/45047915571",
+   "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
+  },
+  "scoreboard": {
+   "areas": "",
+   "last_run": "2026-11-20",
+   "made": "scoreboard.json + scoreboard-parks.json + scoreboard-check.md",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/44705199595",
+   "waiting_on": "nothing (facts only)"
+  },
+  "waiting room": {
+   "last_run": "2026-12-06",
+   "made": "heartbeat 8 h old, 55 files waiting",
+   "result": "green",
+   "waiting_on": "nothing"
+  },
+  "world finder v2": {
+   "areas": "",
+   "last_run": "2026-11-05",
+   "made": "chunk 5: data/world-finder + questions",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/41923244614",
+   "waiting_on": "chat 11 answers data/waiting/questions/world-finder.json"
+  },
+  "world harvester": {
+   "areas": "",
+   "last_run": "2026-11-06",
+   "made": "chunk 5 saved",
+   "result": "green",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/42257623662",
+   "waiting_on": "chat 8 grades the leads"
+  }
+ },
+ "updated": "2026-12-06"
+}
