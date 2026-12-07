@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-07",
-   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 480 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 7 h (expected every 6 h or less))",
+   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 482 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 10 h (expected every 6 h or less))",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47919823487",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47946627946",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,9 +1092,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-12-07",
-   "made": "2026-12-07 21:10 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 07 20:11 UTC)",
+   "made": "2026-12-07 23:40 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 07 23:11 UTC)",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47919823487",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47946627946",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1212,9 +1212,9 @@
   "Website copy (site branch)": {
    "areas": "",
    "last_run": "2026-12-07",
-   "made": "site is under 60 min behind main: the copy bot will catch up",
+   "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47919823487",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47946627946",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
