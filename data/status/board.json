@@ -11,10 +11,10 @@
   },
   "2-fer gate (areas ready / waiting)": {
    "areas": "",
-   "last_run": "2026-12-06",
+   "last_run": "2026-12-07",
    "made": "1068 audit rows not clean in 43 areas; waiting for audit 65, waiting for key 1",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47707504270",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47724509408",
    "waiting_on": "chat 11 / 12 (audit answers), chat 2 (fixes)"
   },
   "Cell coverage (FCC)": {
@@ -1027,10 +1027,10 @@
   },
   "Key bots: errors and silence": {
    "areas": "",
-   "last_run": "2026-12-06",
-   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 457 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (kpc_engine.py)",
+   "last_run": "2026-12-07",
+   "made": "4 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 459 h (expected every 14 h or les); activation / CW boards (silent: no finished run in 3 h (expected every 3 h or less)); band alerts (NOAA) (silent: no finished run in 3 h (expected every 3 h or less)); cop",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47707504270",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47724509408",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1091,10 +1091,10 @@
   },
   "Skipped-run watchdog": {
    "areas": "",
-   "last_run": "2026-12-06",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47707504270",
+   "last_run": "2026-12-07",
+   "made": "2026-12-07 00:45 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 07 00:11 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47724509408",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1211,10 +1211,10 @@
   },
   "Website copy (site branch)": {
    "areas": "",
-   "last_run": "2026-12-06",
-   "made": "site is under 60 min behind main: the copy bot will catch up",
+   "last_run": "2026-12-07",
+   "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47707504270",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47724509408",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
@@ -1306,8 +1306,8 @@
    "waiting_on": "nothing (facts only)"
   },
   "waiting room": {
-   "last_run": "2026-12-06",
-   "made": "heartbeat 2 h old, 59 files waiting",
+   "last_run": "2026-12-07",
+   "made": "heartbeat 5 h old, 59 files waiting",
    "result": "green",
    "waiting_on": "nothing"
   },
@@ -1328,5 +1328,5 @@
    "waiting_on": "chat 8 grades the leads"
   }
  },
- "updated": "2026-12-06"
+ "updated": "2026-12-07"
 }
