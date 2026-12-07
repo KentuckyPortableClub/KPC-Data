@@ -21,10 +21,15 @@
   "kpc-copy-from-links.yml|2026-12-07T08:11:00+00:00": "2026-12-07T08:50+00:00 started",
   "kpc-tile-index.yml|2026-12-07T07:46:00+00:00": "2026-12-07T08:50+00:00 started",
   "kpc-us-trails.yml|2026-12-07T07:12:00+00:00": "2026-12-07T08:50+00:00 started",
-  "kpc-gps-packs.yml|2026-12-07T08:29:00+00:00": "2026-12-07T11:21+00:00 started"
+  "kpc-gps-packs.yml|2026-12-07T08:29:00+00:00": "2026-12-07T11:21+00:00 started",
+  "kpc-closures.yml|2026-12-07T13:38:00+00:00": "2026-12-07T14:50+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-07T14:11:00+00:00": "2026-12-07T14:50+00:00 started",
+  "kpc-youtube-comments.yml|2026-12-07T13:36:00+00:00": "2026-12-07T14:50+00:00 skipped (not restarted)"
  },
- "last": "2026-12-07T11:21+00:00",
+ "last": "2026-12-07T14:50+00:00",
  "last_restarted": [
-  "kpc-gps-packs.yml (missed Dec 07 08:29 UTC)"
+  "kpc-closures.yml (missed Dec 07 13:38 UTC)",
+  "kpc-copy-from-links.yml (missed Dec 07 14:11 UTC)",
+  "kpc-youtube-comments.yml (missed Dec 07 13:36 UTC, NOT restarted: its next scheduled run catches up)"
  ]
 }
