@@ -1,0 +1,27 @@
+{
+ "about": "KPC-Data key copy vs KPC-Links under the same build stamp (kpc_key_reconcile.py check; fails closed)",
+ "keys": {
+  "world-key": {
+   "links_build": "W-44085508762",
+   "data_build": "W-43526401038",
+   "same_stamp": false,
+   "files": {},
+   "unexplained": 0
+  },
+  "ca-key": {
+   "links_build": "CA-44729612014",
+   "data_build": "CA-43049790907",
+   "same_stamp": false,
+   "files": {},
+   "unexplained": 0
+  },
+  "us-key": {
+   "links_build": "US-44613348117",
+   "data_build": "US-43056604383",
+   "same_stamp": false,
+   "files": {},
+   "unexplained": 0
+  }
+ },
+ "failed": []
+}

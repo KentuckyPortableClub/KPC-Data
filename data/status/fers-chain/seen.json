@@ -1,0 +1,98 @@
+{
+ "us-key": {
+  "build": "US-43293787778",
+  "first_seen": "2026-11-13 10:21 UTC",
+  "areas": {
+   "southcentral": {
+    "fp": "ecc47844f6dcf8ee",
+    "planned": "2026-11-11 21:08 UTC",
+    "tries": 1
+   },
+   "mountain": {
+    "fp": "42e9a0c0e19c9b8c",
+    "planned": "2026-11-11 21:08 UTC",
+    "tries": 1
+   },
+   "southeast": {
+    "fp": "24d60cbdda0d5282",
+    "planned": "2026-11-13 22:01 UTC",
+    "tries": 1
+   },
+   "pacific": {
+    "fp": "a2d1c727fc20f77f",
+    "planned": "2026-11-11 21:08 UTC",
+    "tries": 1
+   },
+   "midatlantic": {
+    "fp": "6c54f018aee08dd6",
+    "planned": "2026-11-13 22:01 UTC",
+    "tries": 1
+   },
+   "newyork": {
+    "fp": "80f0208c7b0fe06e",
+    "planned": "2026-11-13 22:01 UTC",
+    "tries": 1
+   },
+   "newengland": {
+    "fp": "239b1b4b49db6d5b",
+    "planned": "2026-11-13 14:18 UTC",
+    "tries": 1
+   },
+   "greatlakes": {
+    "fp": "46126cdec196eec0",
+    "planned": "2026-11-13 14:18 UTC",
+    "tries": 1
+   },
+   "plains": {
+    "fp": "782ddd804bee4ef2",
+    "planned": "2026-11-13 14:18 UTC",
+    "tries": 1
+   }
+  },
+  "waiting": {
+   "newengland": "next start (at most 3 areas at a time)",
+   "greatlakes": "next start (at most 3 areas at a time)",
+   "plains": "next start (at most 3 areas at a time)",
+   "southcentral": "next start (at most 3 areas at a time)",
+   "mountain": "next start (at most 3 areas at a time)",
+   "southwest": "next start (at most 3 areas at a time)",
+   "pacific": "next start (at most 3 areas at a time)",
+   "southinland": "next start (at most 3 areas at a time)",
+   "appalachia": "next start (at most 3 areas at a time)",
+   "lakeswest": "next start (at most 3 areas at a time)"
+  },
+  "ran": [
+   "southeast",
+   "midatlantic",
+   "newyork"
+  ]
+ },
+ "ca-key": {
+  "build": "CA-43311979456",
+  "first_seen": "2026-11-12 23:53 UTC",
+  "areas": {
+   "canadabc": {
+    "fp": "050fc500c14fb358",
+    "planned": "2026-11-12 23:53 UTC",
+    "tries": 1
+   },
+   "canadawest": {
+    "fp": "51e58089d7cbb925",
+    "planned": "2026-11-12 23:53 UTC",
+    "tries": 1
+   },
+   "canadaon": {
+    "fp": "366c53b49b9925a2",
+    "planned": "2026-11-12 23:53 UTC",
+    "tries": 1
+   }
+  },
+  "waiting": {
+   "canadabc": "next start (at most 3 areas at a time)",
+   "canadawest": "next start (at most 3 areas at a time)",
+   "canadaon": "next start (at most 3 areas at a time)",
+   "canadaeast": "next start (at most 3 areas at a time)"
+  },
+  "ran": []
+ }
+}

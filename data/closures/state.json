@@ -1,0 +1,93 @@
+{
+ "about": "Closures super-bot state. 'proven' is set BY A PERSON (chat 11 / Brandon) after the Kentucky side-by-side is graded; the 6-hour schedule runs only then.",
+ "areas": {
+  "US-KY": {
+   "counts": {
+    "hunt": 0,
+    "note": 58,
+    "part": 0,
+    "seasonal": 0,
+    "taken_down": 12,
+    "whole": 1
+   },
+   "failed": 2,
+   "items": 71,
+   "read": "2026-12-08T15:28Z",
+   "sources": 73,
+   "status": "done"
+  }
+ },
+ "hosts": {
+  "www.fs.usda.gov": 1796782420.249409
+ },
+ "last": {
+  "areas": [
+   "US-KY"
+  ],
+  "browser": [],
+  "done": [
+   "US-KY"
+  ],
+  "failed": [
+   {
+    "area": "US-KY",
+    "src": "fs-gwj",
+    "url": "https://www.fs.usda.gov/alerts/gwj/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   },
+   {
+    "area": "US-KY",
+    "src": "ky-fs-dbnf",
+    "url": "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   }
+  ],
+  "manners": {
+   "errors": 0,
+   "for_person_urls": [],
+   "host_rule": 0,
+   "keyed_api": 1,
+   "requests": 109,
+   "rested": 2,
+   "robots": 0,
+   "strikes": 0
+  },
+  "stat": {
+   "items": 0,
+   "pages": 80,
+   "pdfs": 17,
+   "requests": 106,
+   "sentences": 365,
+   "sources_failed": 2,
+   "unmatched": 117,
+   "unreadable": 212
+  },
+  "when": "2026-12-08T15:28Z"
+ },
+ "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
+ "test": {
+  "matched": 12,
+  "only_here": 48,
+  "only_there": [
+   "hc-US-4687-2026-11-07",
+   "hc-US-3834-2026-11-07",
+   "hc-US-3831-2026-11-15",
+   "hc-US-3820-2026-11-07",
+   "hc-US-3816-2026-12-05",
+   "hc-US-3816-2026-11-07",
+   "hc-US-3815-2026-11-07",
+   "hc-US-3809-2026-12-05",
+   "hc-US-3809-2026-11-07",
+   "hc-US-3806-2026-11-07",
+   "hc-US-3805-2026-11-14",
+   "hc-US-3796-2026-11-07",
+   "hc-US-3794-2026-11-07",
+   "hc-US-3793-2026-11-07",
+   "hc-US-1255-2026-11-21"
+  ],
+  "own": 27,
+  "result": "FAIL",
+  "when": "2026-12-08",
+  "why": "12 of 27 of Kentucky's own reader's items found here on the same park (44%); 48 only here"
+ }
+}

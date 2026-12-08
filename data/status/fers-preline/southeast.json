@@ -1,0 +1,83 @@
+{
+ "tag": "southeast",
+ "states": [
+  "US-NC",
+  "US-SC",
+  "US-GA",
+  "US-FL"
+ ],
+ "key_source": "build",
+ "checked": "2026-11-13 22:03 UTC",
+ "areas": {
+  "US-NC": {
+   "hold": [],
+   "warn": [
+    "1 review-pile HOLD row(s) still outlines: US-12717 (their 2-fers are 'not sure')",
+    "1 bad POTA pin(s) (0,0, impossible or 'pin may be wrong'; listed, never moved): US-12717"
+   ],
+   "key_file": "data/us-key/US-NC.json",
+   "build": "US-43293787778",
+   "built": "2026-11-12 21:36 UTC",
+   "rules": "d4ebfafce438",
+   "parks": 253,
+   "outlines": 227,
+   "held_key": "HELD KEY: build US-43293787778 has no person's sign-off yet; the 2-fers measured on it are held with it",
+   "postcheck": "us-US-43293787778.json",
+   "bad_pins": 1,
+   "overrides_no_still": 0
+  },
+  "US-SC": {
+   "hold": [],
+   "warn": [],
+   "key_file": "data/us-key/US-SC.json",
+   "build": "US-43293787778",
+   "built": "2026-11-12 21:36 UTC",
+   "rules": "d4ebfafce438",
+   "parks": 167,
+   "outlines": 162,
+   "held_key": "HELD KEY: build US-43293787778 has no person's sign-off yet; the 2-fers measured on it are held with it",
+   "postcheck": "us-US-43293787778.json",
+   "bad_pins": 0,
+   "overrides_no_still": 0
+  },
+  "US-GA": {
+   "hold": [],
+   "warn": [
+    "5 rule 18 row(s): US-7906 US-7907 US-7914 US-9795 US-9797 (a person decides)"
+   ],
+   "key_file": "data/us-key/US-GA.json",
+   "build": "US-43293787778",
+   "built": "2026-11-12 21:36 UTC",
+   "rules": "d4ebfafce438",
+   "parks": 238,
+   "outlines": 227,
+   "held_key": "HELD KEY: build US-43293787778 has no person's sign-off yet; the 2-fers measured on it are held with it",
+   "postcheck": "us-US-43293787778.json",
+   "bad_pins": 0,
+   "overrides_no_still": 0
+  },
+  "US-FL": {
+   "hold": [],
+   "warn": [
+    "1 review-pile HOLD row(s) still outlines: US-3660 (their 2-fers are 'not sure')",
+    "3 rule 18 row(s): US-10565 US-10566 US-10615 (a person decides)",
+    "1 bad POTA pin(s) (0,0, impossible or 'pin may be wrong'; listed, never moved): US-3660"
+   ],
+   "key_file": "data/us-key/US-FL.json",
+   "build": "US-43293787778",
+   "built": "2026-11-12 21:36 UTC",
+   "rules": "d4ebfafce438",
+   "parks": 460,
+   "outlines": 437,
+   "held_key": "HELD KEY: build US-43293787778 has no person's sign-off yet; the 2-fers measured on it are held with it",
+   "postcheck": "us-US-43293787778.json",
+   "bad_pins": 1,
+   "overrides_no_still": 0
+  }
+ },
+ "about": "2-fer pre-line check (Brandon, directly (Mapping chat), 4:52 AM CST Nov 4). HOLD = the line does not build. Read-only; nothing is moved or released.",
+ "fers_rules": "cef323de4c9a",
+ "verdict": "GO",
+ "holds": [],
+ "held_key": true
+}

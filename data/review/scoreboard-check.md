@@ -1,0 +1,41 @@
+# Scoreboard check (2026-11-20)
+
+Bot counts (data/us-key, data/ca-key tonight) next to chat 8's hand counts (KPC_Scoreboard_NA.csv, Oct 27 night).
+A difference is not an error by itself: the keys move nightly, retired parks are left out here, and chat 8 sorted BLM areas by name.
+
+| Area | Column | Bot | Chat 8 | Diff |
+|---|---|---|---|---|
+| US-UT | total | 692 | 692 | 0 |
+| US-UT | with_outline | 423 | 359 | +64 |
+| US-UT | missing | 151 | 194 | -43 |
+| US-UT | pin_only | 110 | 118 | -8 |
+| US-UT | line | 8 | 21 | -13 |
+| CA-ON | total | 1179 | 1158 | +21 |
+| CA-ON | with_outline | 953 | 903 | +50 |
+| CA-ON | missing | 125 | 145 | -20 |
+| CA-ON | pin_only | 99 | 106 | -7 |
+| CA-ON | line | 2 | 4 | -2 |
+| US-ID | total | 362 | 361 | +1 |
+| US-ID | with_outline | 232 | 206 | +26 |
+| US-ID | missing | 58 | 65 | -7 |
+| US-ID | pin_only | 69 | 77 | -8 |
+| US-ID | line | 3 | 13 | -10 |
+| US-MS | total | 155 | 155 | 0 |
+| US-MS | with_outline | 99 | 89 | +10 |
+| US-MS | missing | 53 | 63 | -10 |
+| US-MS | pin_only | 3 | 3 | 0 |
+| US-MS | line | 0 | 0 | 0 |
+| US-OH | total | 276 | 276 | 0 |
+| US-OH | with_outline | 275 | 273 | +2 |
+| US-OH | missing | 0 | 0 | 0 |
+| US-OH | pin_only | 1 | 1 | 0 |
+| US-OH | line | 0 | 2 | -2 |
+| US-TN | total | 277 | 277 | 0 |
+| US-TN | with_outline | 263 | 252 | +11 |
+| US-TN | missing | 13 | 17 | -4 |
+| US-TN | pin_only | 1 | 2 | -1 |
+| US-TN | line | 0 | 6 | -6 |
+
+Columns that differ: 22.
+
+Known reasons for a small difference elsewhere: parks POTA retired since Oct 27 (links data/retired-refs.json) are left out of the bot counts (Oct 28: WY -4, QC -1); the keys are rebuilt nightly.
