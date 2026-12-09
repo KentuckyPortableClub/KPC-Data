@@ -1,8 +1,9 @@
 """Polite reading for every plug-in (spec PART 3.1). A thin layer over the club's kpc_manners (imported, never copied):
 
-- the club's host rules first (kpc_host_rules.py through kpc_manners, Nov 10): never-contact hosts, every services*.arcgis.com host
-  and the saved-copy-only list get no request of any kind, robots.txt included ('blocked (host rule ...)');
-- robots.txt obeyed with NO exemption (Nov 10: the old ArcGIS REST exemption is gone); a 401 / 403 robots.txt is a Disallow;
+- the club's host check first (kpc_host_rules.py through kpc_manners): plain http(s) only. 9 Dec 2026 (owner): RFC 9309 is the
+  only robots rule: no never-contact / services*.arcgis.com / saved-copy-only host lists any more;
+- robots.txt obeyed with NO exemption (Nov 10: the old ArcGIS REST exemption is gone); any 4xx robots.txt (401 / 403 / 429 too) is
+  no rules (RFC 9309), a 5xx or no answer = not this run;
 - a time budget (Nov 10): past Polite.deadline no request is made (the read is 'not read: time budget used up', never 'dead'),
   so a run ends inside its budget instead of being killed half way;
 - 1 request / 2 s per host (kpc_manners) + a per-host lock, so this process never has 2 requests on one host at once;

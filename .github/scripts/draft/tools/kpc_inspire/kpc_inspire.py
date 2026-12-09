@@ -32,13 +32,13 @@ BANNED_HOSTS = re.compile(
     r'maps\.google\.[a-z.]+|maps\.googleapis\.com|mt\d?\.google\.com|khms?\d?\.google\.com|mymaps\.google\.com|'
     r'tile\.googleapis\.com|alltrails\.com|gaiagps\.com|strava\.com|tripadvisor\.[a-z.]+|yelp\.[a-z.]+|'
     r'wikipedia\.org|wikimedia\.org|wikidata\.org|protectedplanet\.net|unep-wcmc\.org|wdpa\.[a-z.]+|'
-    r'ncnhde\.natureserve\.org)$', re.I)    # Nov 7: NC NHDE disallows AI bots: no requests at all, robots.txt included
-# Nov 7: services.arcgis.com/33TOOklri9xpic7U (Grant County, NM) is never used (standing rule)
+    r'x(?!x)x)$', re.I)    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (ncnhde.natureserve.org removed: its robots.txt decides)
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule (the Nov 7 Grant County, NM never-used entry is gone)
 BANNED_URL = re.compile(r'google\.[a-z.]+/maps|/maps/d/|protectedplanet|wdpa|'
-                        r'services\.arcgis\.com/33TOOklri9xpic7U(/|$|\?)', re.I)
-# Nov 10 (owner rule, 2026-11-10): every services*.arcgis.com host and apps.fs.usda.gov are saved-copy only: no request of any
-# kind, robots.txt and redirect hops included. KPC_SAVED_ONLY_HOSTS adds hosts; it never drops these.
-NEVER_LIVE = re.compile(r'^(services(\d+|-[a-z0-9]+)?\.arcgis\.com|apps\.fs\.usda\.gov|ncnhde\.natureserve\.org)$', re.I)
+                        r'x(?!x)x', re.I)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (the old Grant County server removed)
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the Nov 10 saved-copy-only rule (services*.arcgis.com, apps.fs.usda.gov,
+# KPC_SAVED_ONLY_HOSTS) is gone; NEVER_LIVE matches nothing.
+NEVER_LIVE = re.compile(r'(?!x)x')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (matches no host; was services*.arcgis.com, apps.fs.usda.gov, ncnhde)
 from urllib.parse import urljoin as _polite_urljoin
 from urllib.parse import unquote as _polite_unquote
 
@@ -58,7 +58,7 @@ def banned(url):
         return True
     if p.scheme.lower() not in ('http', 'https') or not h:
         return True
-    extra = {x.strip().lower().rstrip('.') for x in (os.environ.get('KPC_SAVED_ONLY_HOSTS') or '').split(',') if x.strip()}
+    extra = set()   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (KPC_SAVED_ONLY_HOSTS is no longer read)
     if NEVER_LIVE.match(h) or h in extra:
         return True
     if h == 'storage.googleapis.com':          # a government's own file on cloud storage is allowed
@@ -140,9 +140,8 @@ class Polite:
     is dropped).
     robots.txt (standing rule, Nov 7; replaces the Oct 31 'robots 403 = no rules' decision):
       200 = its rules are obeyed for every path, ArcGIS REST included (there is no API/REST exemption any more);
-      401 / 403 = STOP: the whole host is treated as 'Disallow: /' and nothing is read from it;
-      5xx / 429 / no answer = STOP for this run too (fail closed);
-      404 / 410 / other 4xx = no robots file, read normally.
+      9 Dec 2026 (owner): RFC 9309 is the only robots rule: any 4xx (401 / 403 / 404 / 410 / 429 ...) = no robots rules, read normally;
+      5xx / no answer = STOP for this run (fail closed).
     Redirects are followed one hop at a time; every hop is checked against the banned list and that host's robots.
     ArcGIS Hub portals get at least 60 s between requests; a robots Crawl-delay is always honoured in full."""
     MIN_GAP = 2.0       # club decision (Oct 31): at least 2 seconds between two requests to one host, every tool
@@ -272,7 +271,7 @@ class Polite:
             st, hd, body, _ = self._cached(f'{p.scheme or "https"}://{p.netloc}/robots.txt', robots=False)
             if st == 200 and b'<html' not in body[:500].lower():
                 self.robots[host] = Robots(body.decode('utf-8', 'replace'))
-            elif st == 200 or (isinstance(st, int) and 400 <= st < 500 and st not in (401, 403, 429)):
+            elif st == 200 or (isinstance(st, int) and 400 <= st < 500):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (401 / 403 / 429 too)
                 self.robots[host] = Robots('')   # no robots file (404 / 410 / an HTML page) = no rules
             else:
                 # Nov 7 standing rule: a robots 401/403 is a STOP (disallow), never permission; 5xx / 429 /

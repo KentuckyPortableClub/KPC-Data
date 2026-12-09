@@ -41,8 +41,8 @@ lake-surface layer, the Kentucky answer key over the ky-*.geojson files, and off
 $KPC_OFFICIAL_DIR, else the KPC-Data data/ folder when this file sits in KPC-Data). Excluded parcel ids and the other
 park's ref are in the why, report.csv excluded_by_other_park and the feature property excluded_other_park. When every
 agency parcel within 500 m is excluded the park is NEEDS A PERSON. When no official data covers an area, the why says so.
-403s (standing rule, Nov 7): a robots.txt 401/403 (or 5xx / no answer) is a STOP: nothing is read from that host
-and the park is an ERROR "robots: ..."; robots Disallow is obeyed on ArcGIS REST paths too. A 403 on the data
+403s: 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a robots.txt 4xx (401 / 403 / 429 too) = no rules; a 5xx / no
+answer is a STOP: nothing is read from that host and the park is an ERROR "robots: ..."; robots Disallow is obeyed on ArcGIS REST paths too. A 403 on the data
 request itself marks the host blocked (no retry), and that park is an ERROR "blocked: ...".  Exit: 0 done, 3 time ran out (run again with
 --resume), 2 bad input.
 """
@@ -158,12 +158,12 @@ PID_FIRST = [re.compile(r'^(parno|span|map_par_id|cleanparcelid|parcel_?id|parce
 
 class Blocked(Exception):
     """The DATA request itself was refused (403): accepted, never retried, the host is marked blocked (club decision 3).
-    A 403 on robots.txt is a robots STOP instead (robots_msg): nothing is read from that host (Nov 7 rule)."""
+    A 403 on robots.txt is no rules (9 Dec 2026 (owner): RFC 9309 is the only robots rule)."""
 
 
 def robots_msg(u):
-    return (f'robots: robots.txt does not allow reading {u} (a robots 401/403, 5xx or no answer is a STOP under the '
-            'club rule of Nov 7; no other user-agent or API path is tried)')
+    return (f'robots: robots.txt does not allow reading {u} (a robots 5xx or no answer is a STOP; a robots 4xx is no rules: '
+            '9 Dec 2026 (owner): RFC 9309 is the only robots rule; no other user-agent or API path is tried)')
 
 
 def blocked_msg(u):

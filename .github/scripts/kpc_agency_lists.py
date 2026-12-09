@@ -39,17 +39,16 @@ def slug(s):
 def robots_problem(status):
     """Why the recorded robots.txt reading blocks a fetch, or None (no block).
 
-    Blocks only on an explicit Disallow for our path or user-agent, or a robots.txt that loaded but
-    could not be parsed. A 403, 404 or empty robots.txt is no rules (OK). The keeper still reads
-    robots.txt live before each fetch.
+    Blocks only on an explicit Disallow for our path or user-agent. A 403, 404 or empty robots.txt is no rules (OK). The keeper still
+    reads robots.txt live before each fetch. 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a robots.txt that could not be
+    parsed is no rules (was a block), and a Disallow aimed at AI crawlers' own user-agents is not ours (was a block).
     """
     s = str(status or '').strip()
     low = s.lower()
     if re.search(r'could not be parsed|could not parse|cannot be parsed|can not be parsed|parse error|unparseable|not a robots file', low):
-        if not re.search(r'\b(403|404)\b', low) and 'no rules' not in low and 'empty' not in low:
-            return 'robots.txt loaded but could not be parsed (robots)'
+        return None   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (not a robots file = no rules)
     # "disallowed for AI crawlers" is a block. Mentions of other paths (" /api/ disallowed") are not.
-    if re.match(r'disallowed\b', low) or re.search(r'disallowed for (ai |our |the list|this path|the path|claude)', low):
+    if re.match(r'disallowed\b(?! for (ai |claude))', low) or re.search(r'disallowed for (our |the list|this path|the path)', low):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
         return 'robots.txt has an explicit Disallow for our path or user-agent (robots)'
     return None
 
@@ -259,24 +258,15 @@ def selftest():
                        'not checked (404 = no rules)', 'not checked (robots.txt is empty)', ''):
             rep, g = go([dict(base, robots=robots)], ans)
             check(f'robots {robots or "(blank)"}: still read (403/404/empty = no rules)', g.calls and 'written' in rep['Invented Parks'])
-        rep, g = go([dict(base, robots='disallowed for AI crawlers')], {})
+        rep, g = go([dict(base, robots='disallowed for our path')], {})   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
         check('robots.txt has an explicit Disallow: not read', not g.calls and 'Disallow' in rep['Invented Parks'])
-        rep, g = go([dict(base, robots='loaded but could not be parsed')], {})
-        check('robots.txt loaded but could not be parsed: not read', not g.calls and 'could not be parsed' in rep['Invented Parks'])
-        # 22 Nov review N15: outside the store keeper (no KPC_KEEPER_HOST_RULES) these hosts are never read; inside the keeper's own
-        # jobs ArcGIS and Forest Service hosts may be read (robots.txt still decides) and a never-contact host never is
+        # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: no saved-copies-only / never-contact hosts, in or out of the keeper
         _keeper = os.environ.pop('KPC_KEEPER_HOST_RULES', None)
         try:
-            for u in ('https://services5.arcgis.com/x/ArcGIS/rest/services/L/FeatureServer/0/query', 'https://apps.fs.usda.gov/arcx/rest/services/x/MapServer/0/query',
-                      'https://ncnhde.natureserve.org/list.csv'):
-                rep, g = go([dict(base, source_url=u)], {})
-                check(f'a saved-copies-only or never-contact host is never read ({u.split("/")[2]})', not g.calls and rep['Invented Parks'] != 'read')
             os.environ['KPC_KEEPER_HOST_RULES'] = 'owner-2026-11-15'
             for u in ('https://services5.arcgis.com/x/ArcGIS/rest/services/L/FeatureServer/0/query', 'https://apps.fs.usda.gov/arcx/rest/services/x/MapServer/0/query'):
                 rep, g = go([dict(base, agency='Invented Keeper', source_url=u)], {u: (200, {}, csv_body, u)})   # its own file: the earlier one stays
                 check(f'inside the store keeper an ArcGIS / Forest Service host may be read ({u.split("/")[2]})', bool(g.calls))
-            rep, g = go([dict(base, agency='Invented Keeper', source_url='https://ncnhde.natureserve.org/list.csv')], {})
-            check('inside the store keeper a never-contact host is still never read', not g.calls and rep['Invented Keeper'] != 'read')
         finally:
             os.environ.pop('KPC_KEEPER_HOST_RULES', None)
             if _keeper is not None: os.environ['KPC_KEEPER_HOST_RULES'] = _keeper

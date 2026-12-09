@@ -124,13 +124,12 @@ class Web:
                         try: delay = float(rp.crawl_delay(self.ua) or 0)
                         except Exception: delay = 0
                 except urllib.error.HTTPError as e:
-                    if e.code == 403: self.block(f'{p.scheme}://{host}/robots.txt')
-                    rp = None
+                    rp = None if 400 <= e.code < 500 else False   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: any 4xx = no rules (no block); 5xx = not this run
                 except Exception:
-                    rp = None   # no robots file = no rules
+                    rp = False   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: no answer = not this run
             self.robots[host] = (rp, min(delay, 30))
         rp = self.robots[host][0]
-        return True if rp is None else rp.can_fetch(self.ua, url)
+        return True if rp is None else (False if rp is False else rp.can_fetch(self.ua, url))
 
     def key(self, url, params):
         return hashlib.sha1((url + '?' + urllib.parse.urlencode(sorted((params or {}).items()))).encode()).hexdigest()

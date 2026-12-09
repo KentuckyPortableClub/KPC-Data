@@ -188,7 +188,8 @@ def _robots_allowed(rules: list, url: str) -> bool:
 class PoliteHttp:
     """One request at a time, minimum interval, retries with exponential back-off.
     Nov 7 standing rule: robots.txt is read once per host and obeyed on every path (ArcGIS REST included);
-    a robots 401/403, 5xx, 429 or no answer is a STOP for that host (nothing is read); 404/410 = no robots file.
+    9 Dec 2026 (owner): RFC 9309 is the only robots rule: any robots 4xx (401 / 403 / 404 / 410 / 429) = no robots rules; a 5xx or no
+    answer is a STOP for that host (nothing is read).
     Redirects are never followed (all allowed basemap hosts answer directly)."""
     STOP = [(False, "/")]
 
@@ -238,7 +239,7 @@ class PoliteHttp:
             break
         if st == 200:
             rules = _robots_rules(text, self.token) if "<html" not in text[:500].lower() else []
-        elif isinstance(st, int) and 400 <= st < 500 and st not in (401, 403, 429):
+        elif isinstance(st, int) and 400 <= st < 500:   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (401 / 403 / 429 too = no rules)
             rules = []                                    # no robots file
         else:
             rules = self.STOP                             # 401/403/5xx/429/redirect/no answer = STOP (fail closed)

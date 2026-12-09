@@ -158,8 +158,7 @@ class Polite:
         """robots.txt is obeyed for web pages (APIs are not web pages)."""
         if not _hr.host_ok(url)[0]:   # saved-copy-only / never-contact host: no robots.txt request either
             return False
-        if self.is_api(url):
-            return True
+        # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: robots.txt decides for API addresses too (the is_api shortcut is gone)
         parts = urllib.parse.urlsplit(url)
         base = f"{parts.scheme}://{parts.netloc}"
         if base not in self.robots:
@@ -167,9 +166,9 @@ class Polite:
             try:
                 self._wait_turn(parts.netloc)
                 r = self.session.get(base + "/robots.txt", timeout=self.timeout)
-                rp.parse(r.text.splitlines() if r.status_code == 200 else [])
+                rp.parse(r.text.splitlines() if r.status_code == 200 else (['User-agent: *', 'Disallow: /'] if r.status_code >= 500 else []))   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 4xx = no rules, 5xx = not this run
             except requests.RequestException:
-                rp.parse([])
+                rp.parse(['User-agent: *', 'Disallow: /'])   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: no answer = not this run
             self.robots[base] = rp
         return self.robots[base].can_fetch(self.ua, url)
 

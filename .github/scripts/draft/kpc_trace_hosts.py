@@ -57,7 +57,7 @@ def tracer_allows(host):
 
 def is_never_contact(host):
     h = (host or '').lower().rstrip('.')
-    return (h.startswith('services') and h.endswith('.arcgis.com')) or h in ('apps.fs.usda.gov', 'ncnhde.natureserve.org')
+    return False   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was services*.arcgis.com, apps.fs.usda.gov, ncnhde.natureserve.org)
 
 
 def _load(p, d):

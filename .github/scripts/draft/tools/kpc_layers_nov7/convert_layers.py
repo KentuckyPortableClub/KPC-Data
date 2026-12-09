@@ -66,7 +66,8 @@ def _blocked(url):
 
 def _robots_for(url):
     """Nov 7 review (RFC 9309 as kpc_manners.py reads it, and the club rule 'a services*.arcgis.com robots 403 counts as a
-    disallow'): 200 = its rules; 404/410 = no rules (allowed); 401/403/5xx/unreachable = the whole host is refused."""
+    disallow'). 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 200 = its rules; any 4xx (401 / 403 / 429 too) = no rules (allowed); 5xx / unreachable = the
+    whole host is refused this run."""
     p = urlparse(url)
     host = f"{p.scheme}://{p.netloc}"
     if host not in _robots:
@@ -75,10 +76,10 @@ def _robots_for(url):
             r = requests.get(host + "/robots.txt", headers={"User-Agent": UA}, timeout=30, allow_redirects=True)
             if r.status_code == 200:
                 rp.parse(r.text.splitlines())
-            elif r.status_code in (404, 410):
-                rp.parse([])                                  # no rules published: allowed
+            elif 400 <= r.status_code < 500:
+                rp.parse([])                                  # no rules published: allowed (9 Dec 2026 (owner): RFC 9309 is the only robots rule)
             else:
-                rp.parse(["User-agent: *", "Disallow: /"])    # 401 / 403 / 5xx: refused
+                rp.parse(["User-agent: *", "Disallow: /"])    # 5xx: refused this run
         except requests.RequestException:
             rp.parse(["User-agent: *", "Disallow: /"])        # unreachable: refused (try again another day)
         _robots[host] = rp
@@ -101,7 +102,7 @@ def polite_get(url, stream=False, token_host=None, _depth=0):
         raise RuntimeError(f"BLOCKED host, saved copy only, not asked: {hwhy}" if not hok else "URL is on the blocked list")
     rp = _robots_for(url)
     if not rp.can_fetch(UA, url):
-        raise RuntimeError("robots.txt disallows this URL (or robots.txt answered 401/403/5xx)")
+        raise RuntimeError("robots.txt disallows this URL (or robots.txt answered 5xx / no answer)")
     host = urlparse(url).netloc
     delay = _host_delay(url, rp)
     headers = {"User-Agent": UA}
