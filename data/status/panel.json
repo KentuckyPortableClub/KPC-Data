@@ -1,7 +1,7 @@
 {
- "made": "2026-12-08 12:47 UTC",
+ "made": "2026-12-09 11:52 UTC",
  "snap": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "outlines": {
    "US": {
     "official": 11492,
@@ -144,7 +144,7 @@
   }
  },
  "first": {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "outlines": {
    "US": {
     "official": 11297,
@@ -1520,11 +1520,11 @@
    "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
   },
   "closures super-bot": {
-   "areas": "0 done, 0 left",
-   "last_run": "2026-12-08",
-   "made": "0 areas read, 0 saved; see data/closures/review.md",
+   "areas": "1 done, 0 left",
+   "last_run": "2026-12-09",
+   "made": "1 areas read, 1 saved; see data/closures/review.md",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47976548679",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48227778985",
    "waiting_on": "chat 11 grades the Kentucky side-by-side; Brandon GO before any merge (CL-5)"
   },
   "hours fees permits bot": {
@@ -1537,10 +1537,10 @@
   },
   "key-doctor": {
    "areas": "",
-   "last_run": "2026-12-08",
-   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 195 held, 1 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-08.md ",
+   "last_run": "2026-12-09",
+   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 195 held, 1 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-09.md ",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/47954543466",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48295537450",
    "waiting_on": "chat 10 (came-back NOs / stuck areas); per-park release in release-approved"
   },
   "layer intake": {
@@ -1592,10 +1592,10 @@
    "waiting_on": "nothing (facts only)"
   },
   "waiting room": {
-   "last_run": "2026-12-08",
-   "made": "54 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
-   "result": "red",
-   "waiting_on": "chat 11 (look at the waiting room run)"
+   "last_run": "2026-12-09",
+   "made": "heartbeat 16 h old, 59 files waiting",
+   "result": "green",
+   "waiting_on": "nothing"
   },
   "world finder v2": {
    "areas": "",
