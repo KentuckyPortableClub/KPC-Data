@@ -1,15 +1,15 @@
-# Closures super-bot: review (2026-12-09; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-10; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-09T13:35Z · requests 106 · pages 80 · PDFs 17 · sentences read 365 · unmatched 117 · look-alikes skipped 212 · sources failed 2
+Run: 2026-12-10T03:52Z · requests 106 · pages 80 · PDFs 17 · sentences read 361 · unmatched 117 · look-alikes skipped 212 · sources failed 2
 
-## Kentucky gate: **FAIL** — 12 of 27 of Kentucky's own reader's items found here on the same park (44%); 48 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here
 
 ## Sources that failed this run
 
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
 - US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-09T13:35)
+## US-KY (done, read 2026-12-10T03:52)
 whole 1 · part 0 · hunt 0 · seasonal 0 · note 58 · taken_down 9 · 0 banners
 
 Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
@@ -48,7 +48,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 - Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 12 · only here 48 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 46 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
