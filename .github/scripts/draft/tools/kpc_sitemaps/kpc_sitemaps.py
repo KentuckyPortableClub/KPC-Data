@@ -343,10 +343,11 @@ class Polite:
 
 def polite_selftest():
     """No network: one honest User-Agent, >= 2 s per host, a 403 on data is accepted (no retry) and the host marked
-    blocked. Nov 7 standing rules: a robots.txt 401/403 (or 5xx / no answer) is a STOP with no data request; robots
-    Disallow is obeyed on ArcGIS REST paths too (rest_exempt does nothing); the banned list holds NC NHDE and the
-    Grant County ArcGIS org; redirects to a banned or robots-blocked address are not followed (nor reused from the
-    cache); ArcGIS Hub portals get >= 60 s between requests."""
+    blocked. 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a robots.txt 4xx (401 / 403 / 429 too) = no rules, a 5xx /
+    no answer is a STOP with no data request; robots Disallow is obeyed on ArcGIS REST paths too (rest_exempt does nothing);
+    NC NHDE, the Grant County ArcGIS org, services*.arcgis.com and apps.fs.usda.gov are ordinary hosts now; redirects to a
+    banned (not plain http(s)) or robots-blocked address are not followed (nor reused from the cache); ArcGIS Hub portals get
+    >= 60 s between requests."""
     problems, calls = [], []
     w = Polite(cache=None, gap=1.0)
     if w.gap < 2.0:
@@ -374,8 +375,8 @@ def polite_selftest():
     if len(calls) == n2:
         problems.append('on a shared ArcGIS host only the one refused address may be dropped')
 
-    # robots.txt 404 / 410 = no robots file: the data is read
-    for code in (404, 410):
+    # robots.txt 404 / 410 = no robots file: the data is read. 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 401 / 403 / 429 too
+    for code in (404, 410, 401, 403, 429):
         w2, calls2 = Polite(cache=None, gap=1.0), []
         w2.gap = 0
 
@@ -387,8 +388,8 @@ def polite_selftest():
         if st != 200 or w2.blocked or len(calls2) != 2:
             problems.append(f'a {code} on robots.txt means no robots file: the data must be read ({st}, {calls2})')
 
-    # robots.txt 401 / 403 (any host), 5xx, 429 or no answer = STOP, no data request
-    for code in (401, 403, 500, 503, 429, 'err:ConnectionError'):
+    # robots.txt 5xx or no answer = STOP, no data request (9 Dec 2026 (owner): RFC 9309 is the only robots rule: 401 / 403 / 429 moved to the no-rules case)
+    for code in (500, 503, 'err:ConnectionError'):
         for host in ('tiles.arcgis.com', 'www.arcgis.com', 'gis.example.gov'):
             w2, calls2 = Polite(cache=None, gap=1.0), []
             w2.gap = 0
@@ -416,8 +417,9 @@ def polite_selftest():
     if w4.get('https://gis.example.gov/arcgis/rest/services/P/MapServer/0?f=json')[0] != 'robots' or len(calls4) != 1:
         problems.append(f'a robots Disallow on an ArcGIS REST path must be obeyed (no REST exemption): {calls4}')
 
-    # banned: NC NHDE, the Grant County, NM ArcGIS org, every services*.arcgis.com host and apps.fs.usda.gov (any port /
-    # user@ / trailing-dot form), not even robots.txt; an address with no plain http(s) host fails closed
+    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: NC NHDE, the Grant County, NM ArcGIS org, every services*.arcgis.com host and
+    # apps.fs.usda.gov (any port / user@ / trailing-dot form) are now ordinary hosts (robots.txt decides). An address with no
+    # plain http(s) host still fails closed: banned, not even robots.txt
     w5, calls5 = Polite(cache=None, gap=1.0), []
     w5.gap = 0
     w5._raw = lambda url, method='GET', data=None, headers=None: (calls5.append(url), (200, {}, b'', url))[1]
@@ -427,12 +429,15 @@ def polite_selftest():
               'https://services.arcgis.com/33TOOklri9xpic7U?f=json',
               'https://services.arcgis.com/OtherOrg/arcgis/rest/services/P/FeatureServer/0',
               'https://services1.arcgis.com:443/x/arcgis/rest/services/P/FeatureServer/0',
-              'https://u@services9.arcgis.com/x', 'https://services-eu1.arcgis.com./x', 'https://apps.fs.usda.gov./arcx/rest/services',
-              '//services2.arcgis.com/x', 'ftp://gis.example.gov/x'):
+              'https://u@services9.arcgis.com/x', 'https://services-eu1.arcgis.com./x', 'https://apps.fs.usda.gov./arcx/rest/services'):
+        if w5.get(u)[0] == 'banned' or banned(u):
+            problems.append(f'{u} is now an ordinary host and must not be banned')
+    n5 = len(calls5)
+    for u in ('//services2.arcgis.com/x', 'ftp://gis.example.gov/x'):
         if w5.get(u)[0] != 'banned':
             problems.append(f'{u} must be banned')
-    if calls5:
-        problems.append(f'a banned source must get no request at all, robots.txt included: {calls5}')
+    if len(calls5) != n5:
+        problems.append(f'a banned source must get no request at all, robots.txt included: {calls5[n5:]}')
     if banned('https://www.arcgis.com/sharing/rest/content/items/x') or banned('https://hub.arcgis.com/datasets/x'):
         problems.append('www.arcgis.com / hub.arcgis.com are not saved-copy-only hosts')
 
@@ -453,10 +458,13 @@ def polite_selftest():
             return 302, {'Location': hops[url]}, b'', url
         return 200, {}, b'ok', url
     w6._one = fake6
-    for src, want in (('https://a.example.gov/x', 'banned'), ('https://a.example.gov/y', 'robots')):
+    for src, want in (('https://a.example.gov/y', 'robots'),):
         st, _, _, fin = w6.get(src)
         if st != want or fin != hops[src] or hops[src] in calls6:
             problems.append(f'a redirect {src} -> {hops[src]} must stop as {want} with no request ({st}, {calls6})')
+    st, _, body, fin = w6.get('https://a.example.gov/x')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: services3.arcgis.com is an ordinary hop now
+    if st != 200 or fin != hops['https://a.example.gov/x'] or 'https://services3.arcgis.com:443/robots.txt' not in calls6:
+        problems.append(f'a redirect to services3.arcgis.com is now ordinary: its robots.txt then the hop ({st}, {fin}, {calls6})')
     st, _, body, fin = w6.get('https://a.example.gov/z')
     if st != 200 or fin != 'https://c.example.gov/z' or body != b'ok':
         problems.append(f'an allowed redirect must still be followed ({st}, {fin})')
@@ -470,7 +478,7 @@ def polite_selftest():
         cp = w7._cache_path(u)
         os.makedirs(os.path.dirname(cp), exist_ok=True)
         open(cp, 'wb').write(b'{"old": 1}')
-        json.dump({'url': u, 't': time.time(), 'status': 200, 'headers': {}, 'final': 'https://ncnhde.natureserve.org/q'},
+        json.dump({'url': u, 't': time.time(), 'status': 200, 'headers': {}, 'final': 'ftp://ncnhde.natureserve.org/q'},   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (a banned target is now a non-http(s) one)
                   open(cp + '.json', 'w'))
         w7._raw = lambda url, method='GET', data=None, headers=None: (404, {}, b'', url)
         if w7.get(u)[0] != 'banned':
@@ -521,8 +529,8 @@ def polite_selftest():
     finally:
         if old is None: os.environ.pop('KPC_NO_NET', None)
         else: os.environ['KPC_NO_NET'] = old
-    # Nov 11 (owner rule, 2026-11-11): services*.arcgis.com and apps.fs.usda.gov get NO request of any kind - not the data, not robots.txt,
-    # not a redirect hop - even from a caller that skips get() (robots_for, _cached, _raw, _one called directly).
+    # Nov 11 (owner rule, 2026-11-11): services*.arcgis.com and apps.fs.usda.gov got NO request of any kind. 9 Dec 2026 (owner): RFC 9309 is the only robots rule:
+    # they are now ordinary hosts: get() asks robots.txt and then the data; a redirect hop onto them is followed.
     sent = []
 
     class _R:
@@ -539,13 +547,12 @@ def polite_selftest():
     never = ['https://services1.arcgis.com/a/arcgis/rest/services/P/FeatureServer/0/query?f=json', 'https://services.arcgis.com/b/x',
              'https://SERVICES9.arcgis.com./c/x', 'https://services-eu1.arcgis.com/d/x', 'https://apps.fs.usda.gov/arcx/rest/services/x']
     for u in never:
-        if wn.get(u)[0] != 'banned': problems.append(f'get() must refuse {u} before any request')
-        wn.robots_for(u); wn._cached(u); wn._raw(u); wn._one(u)
+        if wn.get(u)[0] == 'banned': problems.append(f'get() must treat {u} as an ordinary host now')
     wn.get('https://hop.example.invalid/layer')
     if [x for x in sent if banned(x)]:
-        problems.append(f'a never-live host was contacted (robots.txt / data / redirect hop): {[x for x in sent if banned(x)]}')
-    if any('arcgis.com' in x or 'fs.usda.gov' in x for x in sent):
-        problems.append(f'no request may reach services*.arcgis.com / apps.fs.usda.gov: {sent}')
+        problems.append(f'a banned address was contacted (robots.txt / data / redirect hop): {[x for x in sent if banned(x)]}')
+    if not any(x.startswith('https://services2.arcgis.com/') for x in sent) or not any('fs.usda.gov' in x for x in sent):
+        problems.append(f'services*.arcgis.com / apps.fs.usda.gov are ordinary now: requests must reach them (stubbed): {sent}')
     return problems
 # ---------------------------------------------------------------- end of polite web reader
 

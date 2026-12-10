@@ -40,8 +40,7 @@ check('an agency with no official list has no source', all(a['source_url'] == ''
 check('no entry names a WDPA source', not AL.WDPA.search(json.dumps(ags)))
 import kpc_host_rules as HR  # noqa: E402
 blocked = [a for a in ags if a['source_url'] and not HR.host_ok(a['source_url'])[0]]
-check('every source on a saved-copies-only host says so in its reason, or is an owner-switched-on list read by the keeper only',
-      blocked and all('saved copies only' in a['status'] or (a.get('enabled') and a['status'].startswith('on (owner, ') and 'store keeper only' in a['status']) for a in blocked))
+check('no source is on a refused host now (the saved-copies-only hosts are ordinary)', not blocked)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was: each says saved copies only)
 
 good = {'enabled': True, 'agency': 'Invented', 'link_kind': 'ZZ page number', 'source_url': 'https://lists.invented.example/l.csv',
         'licence': 'public domain (invented)', 'licence_ok': True, 'robots': 'allowed (read 2026-11-21)',
@@ -50,10 +49,12 @@ check('a fully checked invented agency may be read', AL.problems(good) == [])
 check('licence not checked as allowing our use: still allowed (licence is not a gate)', not any('licence' in w.lower() for w in AL.problems(dict(good, licence_ok=False))))
 check('no licence_ok at all: still allowed (licence is not a gate)', not any('licence' in w.lower() for w in AL.problems({k: v for k, v in good.items() if k != 'licence_ok'})))
 check('robots.txt 403 unreadable = no rules: still allowed', AL.problems(dict(good, robots='unreadable (403) = no rules')) == [])
-check('robots.txt disallows AI crawlers: refused', any('Disallow' in w or 'robots' in w for w in AL.problems(dict(good, robots='disallowed for AI crawlers'))))
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a Disallow aimed at AI crawlers' own user-agents is not ours (was: refused); a Disallow for our path still is
+check('robots.txt disallows AI crawlers (not our user-agent): still allowed', AL.problems(dict(good, robots='disallowed for AI crawlers')) == [])
+check('robots.txt disallows our path: refused', any('Disallow' in w or 'robots' in w for w in AL.problems(dict(good, robots='disallowed for our path'))))
 for u in ('https://services5.arcgis.com/x/ArcGIS/rest/services/L/FeatureServer/0', 'https://services.arcgis.com/x/arcgis/rest/services/L/FeatureServer/0',
           'https://apps.fs.usda.gov/arcx/rest/services/EDW/x/MapServer/0', 'https://ncnhde.natureserve.org/l.csv'):
-    check(f'host {u.split("/")[2]} is never read', AL.problems(dict(good, source_url=u)) != [])
+    check(f'host {u.split("/")[2]} is now ordinary (may be read; robots.txt decides)', AL.problems(dict(good, source_url=u)) == [])
 r = subprocess.run([sys.executable, '-B', str(ROOT / '.github/scripts/kpc_agency_lists.py'), '--selftest'], capture_output=True, text=True)
 check('the agency lists self-test passes', r.returncode == 0 and 'SELF-TEST PASSED' in r.stdout)
 

@@ -1,7 +1,10 @@
 """Nov 10 (owner rule, 2026-11-10): no KPC-Data fetch contacts services*.arcgis.com, apps.fs.usda.gov or ncnhde.natureserve.org:
 not data, not robots.txt, not a redirect hop. The host check sees the host really dialled (port / user@ / trailing dot / %-escape),
 an address with no plain http(s) host fails closed, KPC_SAVED_ONLY_HOSTS only adds hosts, and an https -> http hop is refused.
-convert_layers: a robots.txt 401/403/5xx or no answer = disallow. Offline: a 127.0.0.1 stand-in server, every other dial is trapped."""
+convert_layers: a robots.txt 401/403/5xx or no answer = disallow. Offline: a 127.0.0.1 stand-in server, every other dial is trapped.
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: services*.arcgis.com and apps.fs.usda.gov are ordinary hosts now and
+KPC_SAVED_ONLY_HOSTS is not read: those forms moved from BAD to NOW_ORDINARY; a hop onto them is followed (its robots.txt asked: the
+dial is trapped, so it is recorded, never made). Still refused: an address with no plain http(s) host, and an https -> http hop."""
 import http.server, importlib, importlib.util, os, pathlib, socket, sys, threading, types, urllib.error, urllib.request
 
 import pytest
@@ -11,9 +14,10 @@ S = ROOT / '.github/scripts'
 sys.path.insert(0, str(S))
 import kpc_host_rules as HR  # noqa: E402
 
-BAD = ['https://services1.arcgis.com:443/x', 'https://u@services1.arcgis.com/x', 'https://services1.arcgis.com./x',
-       'https://apps.fs.usda.gov:443/x', 'https://u:p@apps.fs.usda.gov./robots.txt', 'https://services1%2earcgis.com/x',
-       '//services2.arcgis.com/x', 'https:///x', '', 'ftp://gis.example.gov/x', 'file:///etc/hosts']
+NOW_ORDINARY = ['https://services1.arcgis.com:443/x', 'https://u@services1.arcgis.com/x', 'https://services1.arcgis.com./x',   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+                'https://apps.fs.usda.gov:443/x', 'https://u:p@apps.fs.usda.gov./robots.txt', 'https://services1%2earcgis.com/x',
+                '//services2.arcgis.com/x']
+BAD = ['https:///x', '', 'ftp://gis.example.gov/x', 'file:///etc/hosts']
 GOOD = ['https://api.pota.app/park/US-0001', 'https://www.sciencebase.gov/x', 'https://kygisserver.ky.gov/arcgis/rest/services/x/MapServer/0',
         'https://hub.arcgis.com/api/x', 'https://www.arcgis.com/sharing/rest/x']
 
@@ -58,14 +62,18 @@ def server():
 def test_host_rules_refuse_every_form(u): assert not HR.host_ok(u)[0]
 
 
+@pytest.mark.parametrize('u', NOW_ORDINARY)
+def test_host_rules_old_forms_now_ordinary(u): assert HR.host_ok(u)[0]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+
+
 @pytest.mark.parametrize('u', GOOD)
 def test_host_rules_allow(u): assert HR.host_ok(u)[0]
 
 
-def test_saved_only_env_adds_never_drops(monkeypatch):
+def test_saved_only_env_is_not_read(monkeypatch):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was test_saved_only_env_adds_never_drops)
     monkeypatch.setenv('KPC_SAVED_ONLY_HOSTS', 'gis.example.net')
-    assert not HR.host_ok('https://apps.fs.usda.gov/x')[0] and not HR.host_ok('https://services1.arcgis.com/x')[0]
-    assert not HR.host_ok('https://gis.example.net/x')[0] and HR.host_ok('https://gis.example.org/x')[0]
+    assert HR.host_ok('https://apps.fs.usda.gov/x')[0] and HR.host_ok('https://services1.arcgis.com/x')[0]
+    assert HR.host_ok('https://gis.example.net/x')[0] and HR.host_ok('https://gis.example.org/x')[0]
 
 
 def test_vendor_copies_identical():
@@ -81,17 +89,20 @@ def _manners():
     return K, M
 
 
+HOP_HOST = {'/to-services': 'services1.arcgis.com', '/to-fs': 'apps.fs.usda.gov', '/to-rel': 'services9.arcgis.com'}
+
+
 @pytest.mark.parametrize('path', ['/to-services', '/to-fs', '/to-rel'])
-def test_manners_redirect_hop_refused_before_any_dial(server, offline, path):
+def test_manners_redirect_hop_now_ordinary(server, offline, path):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was ..._refused_before_any_dial)
     base, H = server
     K, M = _manners()
     st = M.get(base + path)[0]
-    assert st == 'host-rule' and not offline and M.stat['strikes'] == 0, (st, offline)
+    assert st != 'host-rule' and HOP_HOST[path] in {h.rstrip('.') for h in offline}, (st, offline)   # followed: the trapped dial is recorded
 
 
-def test_manners_direct_forbidden_host_no_robots_read(offline):
+def test_manners_old_forbidden_host_now_ordinary(offline):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was ..._no_robots_read)
     K, M = _manners()
-    assert M.get('https://services1.arcgis.com./x/arcgis/rest/services/A/FeatureServer/0')[0] == 'host-rule' and not offline and not M.robots
+    assert M.get('https://services1.arcgis.com./x/arcgis/rest/services/A/FeatureServer/0')[0] != 'host-rule' and offline
 
 
 def test_manners_https_to_http_hop_refused():
@@ -116,8 +127,12 @@ def _polite():
     return ns
 
 
-@pytest.mark.parametrize('u', BAD + ['https://services.arcgis.com/OtherOrg/arcgis/rest/services/P/FeatureServer/0', 'https://services-eu1.arcgis.com/x'])
+@pytest.mark.parametrize('u', BAD)
 def test_polite_banned_forms(u): assert _polite()['banned'](u)
+
+
+@pytest.mark.parametrize('u', NOW_ORDINARY + ['https://services.arcgis.com/OtherOrg/arcgis/rest/services/P/FeatureServer/0', 'https://services-eu1.arcgis.com/x'])
+def test_polite_old_forms_now_ordinary(u): assert not _polite()['banned'](('https:' + u) if u.startswith('//') else u)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
 
 
 def test_polite_allowed_and_selftest():
@@ -126,10 +141,10 @@ def test_polite_allowed_and_selftest():
     assert P['polite_selftest']() == []
 
 
-def test_polite_no_robots_read_for_saved_only_host():
+def test_polite_old_saved_only_host_now_ordinary():   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was test_polite_no_robots_read_for_saved_only_host)
     P = _polite(); w = P['Polite'](cache=None, gap=1.0); w.gap = 0; calls = []
     w._one = lambda url, method='GET', data=None, headers=None: (calls.append(url), (200, {}, b'', url))[1]
-    assert w.get('https://services7.arcgis.com/x/arcgis/rest/services/P/FeatureServer/0')[0] == 'banned' and not calls
+    assert w.get('https://services7.arcgis.com/x/arcgis/rest/services/P/FeatureServer/0')[0] != 'banned' and calls[0] == 'https://services7.arcgis.com/robots.txt'
 
 
 # ---- kpc_convert_layers (the geo libraries are stubbed when missing: only the polite HTTP part is tested)
@@ -145,21 +160,20 @@ def _convert(monkeypatch):
     return m
 
 
-def test_convert_refused_host_gets_no_request_not_even_robots(monkeypatch, offline):
-    C = _convert(monkeypatch); P = C.PoliteSession(); asked = []
-    monkeypatch.setattr(P.s, 'get', lambda u, **k: asked.append(u))
+def test_convert_old_refused_hosts_now_ordinary(monkeypatch, offline):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was ..._refused_host_gets_no_request_not_even_robots)
+    C = _convert(monkeypatch)
     for u in ('https://services1.arcgis.com./x/FeatureServer/0', 'https://u@apps.fs.usda.gov:443/x', '//services3.arcgis.com/x'):
-        with pytest.raises(C.Refused): P.get(u)
-        assert not P.allowed_by_robots(u)
-    assert not asked and not offline
+        assert not C.refusal(u), u   # no host rule refuses them (checked without a request)
+    assert not offline
 
 
 @pytest.mark.parametrize('path', ['/to-services', '/to-fs', '/to-rel'])
-def test_convert_redirect_hop_refused_before_any_dial(monkeypatch, server, offline, path):
+def test_convert_redirect_hop_now_ordinary(monkeypatch, server, offline, path):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was ..._refused_before_any_dial)
     base, H = server
     C = _convert(monkeypatch); P = C.PoliteSession()
-    with pytest.raises(C.Refused): P.get(base + path)
-    assert not offline
+    try: P.get(base + path); why = ''
+    except Exception as e: why = str(e)  # noqa: BLE001  (the hop host's robots.txt gets no answer here: the dial is trapped)
+    assert 'host rule' not in why and HOP_HOST[path] in {h.rstrip('.') for h in offline}, (why, offline)
 
 
 def test_convert_robots_5xx_and_no_answer_disallow(monkeypatch, server):

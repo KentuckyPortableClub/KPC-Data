@@ -11,11 +11,13 @@
 4. The picture tracer's --offline replay: kpc_trace_limits.cached_basemap_ok decides as before for a normal run (a partial basemap is
    asked again) and lets an --offline run use the saved basemap as it is.
 5. The hosts list (kpc_trace_hosts.py, kpc_trace_picture.py --list-hosts): every host a run on a fixtures folder can contact, made
-   with no network connection; never-contact hosts are named and refused.
+   with no network connection; never-contact hosts are named and refused (9 Dec 2026: none is left).
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: in 2, 3 and 5 services*.arcgis.com, apps.fs.usda.gov and ncnhde are now
+   ordinary hosts (asked like any other, robots.txt first; a search hit there counts as a try); the stub still answers every request.
 6. The matcher-input switches (band-road junctions, box masks, dark boundary rings): on by default, each can be turned off alone, and
    kpc_trace_marks.py's synthetic selftest passes (the end-to-end match checks are dev/marks_match_test.py, run by the workflow).
 Prints PASS / FAIL lines, ends ALL PASS / SOME FAILED."""
-import importlib.util, json, os, pathlib, subprocess, sys, types
+import importlib.util, json, os, pathlib, subprocess, sys, types, urllib.parse
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 D = ROOT / '.github/scripts/draft'
@@ -64,8 +66,8 @@ r = subprocess.run([sys.executable, '-B', str(T / '_common/build.py'), '--check'
 check('every built tool matches its source + _common/polite.py (a rebuild cannot drop the #63 guard): ' + r.stdout.strip().replace('\n', '; '),
       r.returncode == 0 and 'DIFFERS' not in r.stdout)
 pol = (T / '_common/polite.py').read_text(encoding='utf-8')
-check('the never-contact guard sits in the shared polite.py: _one() and robots_for() refuse first',
-      pol.count('if banned(url):') >= 3 and 'saved-copy only host (never contacted)' in pol)
+check('the banned-address guard sits in the shared polite.py: _one() and robots_for() refuse first',
+      pol.count('if banned(url):') >= 3 and 'saved-copy only host (never contacted)' in pol)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (banned() now holds no host list)
 
 # ---- 2. zero requests to never-contact hosts, every door, every loadable built tool
 try:
@@ -92,13 +94,13 @@ if HAVE_REQ:
         w = m.Polite(cache=None, log=lambda *a: None)
         w.s.request = rec
         w._wait = lambda *a, **k: None
-        refused = all(w.get(u)[0] == 'banned' for u in NEVER)
-        for u in NEVER:
-            w.robots_for(u); w._cached(u); w._raw(u); w._one(u)
+        refused = [u for u in NEVER if w.get(u)[0] == 'banned']   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: none is refused now
         w.get('https://hop.example.invalid/layer')
-        bad = [u for u in sent if is_never(u)]
-        check(f'{t}: get() refuses every never-contact form, and get / robots_for / _cached / _raw / _one / a redirect hop send '
-              f'zero requests to them ({len(sent)} other request(s))', refused and not bad)
+        reached = {urllib.parse.urlparse(u).hostname.lower().rstrip('.') for u in sent if is_never(u)}
+        check(f'{t}: the old never-contact hosts are now ordinary: get() asks them (robots.txt first) and a redirect hop onto '
+              f'services2 is followed ({len(sent)} request(s) to the stub)',
+              not refused and {'services1.arcgis.com', 'apps.fs.usda.gov', 'ncnhde.natureserve.org', 'services2.arcgis.com'} <= reached
+              and 'https://services2.arcgis.com/robots.txt' in sent)
         check(f'{t}: its own polite_selftest passes', m.polite_selftest() == [])
 
 # ---- 3. kpc_parcels: a whole park run on a fake web
@@ -152,12 +154,14 @@ if HAVE_REQ and 'kpc_parcels' in tools:
         return row, sent
 
     row, sent = run_park(1, known={'21059': 'https://services3.arcgis.com/Zz9/arcgis/rest/services/Old/FeatureServer/0'})
-    check('kpc_parcels park run: zero requests to never-contact hosts (a --known services3 layer, a services5 search hit; robots.txt '
-          f'included); {len(sent)} other request(s)', not [u for u in sent if is_never(u)])
+    check('kpc_parcels park run: the --known services3 layer and the services5 search hit are now ordinary: asked, robots.txt first '   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+          f'({len(sent)} request(s))', 'https://services3.arcgis.com/robots.txt' in sent and any(u.startswith('https://services5.arcgis.com/AbC123/') for u in sent))
     check('kpc_parcels park run: the other state\'s statewide layer (Indiana, for a Kentucky county) is never asked',
           not [u for u in sent if 'gisdata.in.gov' in u])
-    check('kpc_parcels park run with --max-tries 1: the county\'s own government layer is still found (the never-contact and '
-          'other-state hits no longer use up the try)', (row or {}).get('layer_url') == HITS[2]['url'] and row.get('parcel_id') == 'P-1')
+    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the services5 hit is an ordinary candidate now, so with --max-tries 1 it uses the one try (it answers 404
+    # here) and the county's layer is not reached; the other-state hit still does not use a try (--max-tries 2 finds the county's layer)
+    check('kpc_parcels park run with --max-tries 1: the services5 hit (now ordinary) uses the try; no layer, both services hits named',
+          row and row.get('layer_url') is None and 'services5.arcgis.com' in row['why'] and 'of another state skipped' in row['why'])
     # (the order matters: the Indiana hit scores 4 (.gov host + a State office), the services5 copy and the county's own layer 3 each, in
     # that order; before this change those two hits used up --max-tries 1 and 2 and the county's layer was never reached)
     row1, _ = run_park(2)
@@ -167,10 +171,10 @@ if HAVE_REQ and 'kpc_parcels' in tools:
     # the acceptance rules did not move: a wrong-state layer under which the pin has no parcel is still refused, and so is a zoning layer
     HITS[2] = dict(HITS[2], title='Daviess County Zoning', url='https://gis.daviesspva.org/server/rest/services/PVA/Zoning/MapServer/0')
     row2, sent2 = run_park(6)
-    check('kpc_parcels: with only a zoning layer and never-contact / other-state hits left, the park is "no layer" (nothing weaker)',
-          row2 and row2.get('layer_url') is None and 'zoning' in row2['why'] and not [u for u in sent2 if is_never(u)])
-    check('kpc_parcels: the no-layer reason counts the skipped hits (never-contact hosts, another state)',
-          row2 and 'saved-copy-only hosts not contacted' in row2['why'] and 'of another state skipped' in row2['why'])
+    check('kpc_parcels: with only a zoning layer, a services5 hit that does not open and an other-state hit left, the park is "no layer" (nothing weaker)',
+          row2 and row2.get('layer_url') is None and 'zoning' in row2['why'])
+    check('kpc_parcels: the no-layer reason counts the skipped hits (another state) and names no saved-copy-only host now',   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+          row2 and 'saved-copy-only' not in row2['why'] and 'of another state skipped' in row2['why'])
     CASES = (('Parcel_Boundaries_of_Indiana_Current', 'Kentucky', True), ('Ohio County KY Parcels', 'Kentucky', False),
              ('Washington County Parcels', 'Kentucky', False), ('West Virginia parcels', 'Virginia', True),
              ('Virginia Parcels', 'West Virginia', True), ('Kansas City parcels', 'Missouri', False),
@@ -231,11 +235,11 @@ with tempfile.TemporaryDirectory() as td:
           p['geopdf'] == 1 and 'US-0003' not in hosts['tigerweb.geo.census.gov']['refs'] and 'US-0005' in hosts['tigerweb.geo.census.gov']['refs'])
     check('hosts list: every basemap host is on the tracer allow list and none is a never-contact host',
           all(e['tracer_allow_list'] and not e['never_contact'] for e in hosts.values() if e['kind'] == 'basemap'))
-    check('hosts list: map-file hosts on services*.arcgis.com / apps.fs.usda.gov are named never-contact and refused by kpc_host_rules',
-          hosts['services1.arcgis.com']['never_contact'] and hosts['services1.arcgis.com']['host_rules'].startswith('REFUSED')
-          and hosts['apps.fs.usda.gov']['never_contact'] and hosts['apps.fs.usda.gov']['host_rules'].startswith('REFUSED')
+    check('hosts list: map-file hosts on services*.arcgis.com / apps.fs.usda.gov are now ordinary (not never-contact, allowed by kpc_host_rules)',   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+          not hosts['services1.arcgis.com']['never_contact'] and hosts['services1.arcgis.com']['host_rules'] == 'allowed'
+          and not hosts['apps.fs.usda.gov']['never_contact'] and hosts['apps.fs.usda.gov']['host_rules'] == 'allowed'
           and not hosts['www.fs.usda.gov']['never_contact'])
-    check('hosts list: the printout names them on its last line', 'services1.arcgis.com' in txt.splitlines()[-1] and 'apps.fs.usda.gov' in txt.splitlines()[-1])
+    check('hosts list: the printout\'s last line names none of them now', txt.splitlines()[-1].endswith(': none'))
     _t, po = TH.report(str(base), offline=True)
     check('hosts list --offline: no basemap host at all', not [h for h, e in po['hosts'].items() if e['kind'] == 'basemap'])
 socket.socket.connect = _real_connect

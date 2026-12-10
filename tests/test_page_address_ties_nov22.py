@@ -84,7 +84,7 @@ try:
     del os.environ['KPC_KEEPER_HOST_RULES']
     importlib.reload(HR); importlib.reload(AL)
     arc = [x for x in on if 'arcgis.com' in x['source_url']]
-    check('outside the keeper\'s jobs the ArcGIS-hosted ones are refused (saved copies only)', arc and all(AL.problems(x) for x in arc))
+    check('outside the keeper\'s jobs the ArcGIS-hosted ones pass too (services*.arcgis.com is an ordinary host now)', arc and all(AL.problems(x) == [] for x in arc))   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was: refused, saved copies only)
 finally:
     if old is not None: os.environ['KPC_KEEPER_HOST_RULES'] = old
 

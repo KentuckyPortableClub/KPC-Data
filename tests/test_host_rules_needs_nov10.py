@@ -1,5 +1,7 @@
 """Nov 10: the ONE pre-request host check for every KPC-Data fetch, no robots exemption, a robots 403 = a Disallow, the ONE
-needs-download list, and the engine's time budget. Nothing here contacts any server (urlopen is replaced by a trap)."""
+needs-download list, and the engine's time budget. Nothing here contacts any server (urlopen is replaced by a trap).
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: the BLOCKED addresses below are ordinary hosts now (the name is kept); the
+tests that only checked the host refusal are now 'is now ordinary' checks, and a robots.txt 4xx (401 / 403 too) = no rules."""
 import importlib, json, os, pathlib, sys, time, urllib.error, urllib.request
 
 import pytest
@@ -29,39 +31,36 @@ def no_net(monkeypatch):
 
 
 @pytest.mark.parametrize('u', BLOCKED)
-def test_host_rules_block(u): assert not HR.host_ok(u)[0]
+def test_host_rules_now_ordinary(u): assert HR.host_ok(u)[0]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was test_host_rules_block)
 
 
 @pytest.mark.parametrize('u', ALLOWED)
 def test_host_rules_allow(u): assert HR.host_ok(u)[0]
 
 
-def test_who_for():
-    assert HR.who_for(BLOCKED[8])[0] == 'never' and HR.who_for(BLOCKED[6])[0] == 'never'
-    assert HR.who_for(BLOCKED[0])[0] == 'person' and HR.who_for(BLOCKED[5])[0] == 'person'
+def test_who_for():   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the old never / saved-only hosts are a bot's now; only robots.txt sends a row to a person
+    assert HR.who_for(BLOCKED[8])[0] == 'bot' and HR.who_for(BLOCKED[6])[0] == 'bot'
+    assert HR.who_for(BLOCKED[0])[0] == 'bot' and HR.who_for(BLOCKED[5])[0] == 'bot'
     assert HR.who_for(ALLOWED[2], lambda u: False)[0] == 'person' and HR.who_for(ALLOWED[2], lambda u: True)[0] == 'bot'
 
 
-def test_manners_host_rule_before_any_request(no_net, monkeypatch, tmp_path):
+def test_manners_old_blocked_hosts_now_ordinary(monkeypatch, tmp_path):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was test_manners_host_rule_before_any_request)
     monkeypatch.setenv('KPC_ARCGIS_ROBOTS_EXEMPT', '1')   # the old switch does nothing any more
     import kpc_manners as K; K = importlib.reload(K)
     assert not hasattr(K, 'ARCGIS_EXEMPT') and not hasattr(K, 'ARCGIS_API')
-    M = K.Manners('test')
-    for u in BLOCKED:
+    calls = []
+    def down(req, *a, **k): calls.append(getattr(req, 'full_url', req)); raise urllib.error.URLError('stand-in: no answer')
+    monkeypatch.setattr(urllib.request, 'urlopen', down)
+    M = K.Manners('test'); M._pace = lambda *a, **k: None
+    for u in ('https://services-eu1.arcgis.com/abc/arcgis/rest/services/X/FeatureServer/0', 'https://ncnhde.natureserve.org/arcgis/rest/services/X/MapServer/0',
+              'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0'):
+        n = len(calls)
         st = M.get(u)[0]
-        assert st == 'host-rule' and K.robots_block(st) and not K.next_run(st)
-        assert M.robots_ok(u) is False
-    assert not no_net and not M.robots          # no robots.txt read, no request
-    M.area = 'US-NC'
-    M.get('https://ncnhde.natureserve.org/arcgis/rest/services/NHP/MapServer/0/query?where=1=1')
+        assert st != 'host-rule' and calls[n:] and str(calls[n]).endswith('/robots.txt'), (u, st, calls[n:])   # robots.txt first (no answer = not this run)
     f = tmp_path / 'n.json'
     K.write_needs(str(f))
-    rows = {r['id']: r for r in json.load(open(f))['rows']}
-    assert all(set(r) == set(ND.FIELDS) for r in rows.values())
-    nc = [r for r in rows.values() if r['area'] == 'US-NC']
-    assert nc and nc[0]['who'] == 'never' and nc[0]['url'].endswith('/MapServer/0')
-    assert any(r['who'] == 'person' and r['host'] == 'services-eu1.arcgis.com' for r in rows.values())
-    assert any(r['page'].startswith('https://hub.arcgis.com/search?q=') for r in rows.values())
+    rows = json.load(open(f))['rows'] if f.exists() else []
+    assert not any(r['who'] == 'never' for r in rows)
 
 
 def test_manners_robots_403_is_no_rules(monkeypatch):
@@ -81,17 +80,15 @@ def test_manners_robots_403_is_no_rules(monkeypatch):
 def test_world_harvest_no_exemption_and_host_rule(no_net):
     import kpc_world_harvest as H
     assert not hasattr(H, 'ROBOTS_API') and not hasattr(H, 'ROBOTS_API_PATH')
-    for u in BLOCKED: assert H.robots_ok(u) is False
+    for u in BLOCKED: assert HR.host_ok(u)[0]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: ordinary hosts now (was: robots_ok False with no request)
     assert not no_net
-    with pytest.raises(RuntimeError): H.get('https://services-eu1.arcgis.com/a/arcgis/rest/services/X/FeatureServer/0')
-    assert any(n[1].startswith('https://services-eu1.arcgis.com/') for n in H.NEEDS)
     src = (S / 'kpc_world_harvest.py').read_text(encoding='utf-8')
     assert 'robots_exempt' not in src and "rp.can_fetch('*', u)" not in src
 
 
 def test_world_harvest_robots_status(monkeypatch):
     import kpc_world_harvest as H
-    for code, want in ((403, False), (401, False), (404, True), (410, True), (503, False)):
+    for code, want in ((403, True), (401, True), (429, True), (404, True), (410, True), (503, False)):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (any 4xx = no rules)
         h = f'r{code}.example.gov'
         def f(*a, _c=code, **k): raise urllib.error.HTTPError(f'https://{h}/robots.txt', _c, 'x', {}, None)
         monkeypatch.setattr(urllib.request, 'urlopen', f); H.ROBOTS.pop(h, None)
@@ -103,7 +100,8 @@ def test_world_harvest_robots_status(monkeypatch):
 
 def test_needs_list_merge_and_no_noise(tmp_path):
     p = tmp_path / 'n.json'
-    r = ND.row('US-AZ', 'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0/query', 'short', 'test', date='2026-11-10')
+    assert ND.row('US-AZ', 'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0/query', 'short', 'test', date='2026-11-10')['who'] == 'bot'   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+    r = ND.row('US-AZ', 'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0/query', 'short', 'test', who='person', date='2026-11-10')
     assert r['who'] == 'person' and set(r) == set(ND.FIELDS)
     assert ND.add([r, dict(r)], p) == (1, 0, True)
     assert ND.add([dict(r)], p)[2] is False                      # the same row again: no change, not saved
@@ -116,7 +114,7 @@ def test_needs_list_merge_and_no_noise(tmp_path):
 
 def test_held_row_stays_held_unless_the_change_check(tmp_path):
     p = tmp_path / 'n.json'
-    r = ND.row('US-AZ', 'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0/query', 'short', 'test', date='2026-11-10')
+    r = ND.row('US-AZ', 'https://apps.fs.usda.gov/arcx/rest/services/EDW/X/MapServer/0/query', 'short', 'test', who='person', date='2026-11-10')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (a person's row, as before)
     ND.add([dict(r, status='held')], p)
     ND.add([dict(r, added='2026-11-11')], p)                                     # a bot's open row does not reopen a held row
     assert json.load(open(p))['rows'][0]['status'] == 'held'
@@ -154,8 +152,8 @@ def test_engine_time_budget(no_net, tmp_path):
     P = polite.Polite(cache_dir=str(tmp_path / 'c'), deadline=time.time() - 1)
     r = P.get('https://gis.example.gov/x')
     assert r.status == 'deadline' and r.blocked and not P.blocked and not no_net   # no request, not logged as blocked
-    P2 = polite.Polite(cache_dir=str(tmp_path / 'c2'))
-    assert P2.get('https://services-eu1.arcgis.com/a/arcgis/rest/services/X/FeatureServer/0').blocked.startswith('blocked (host rule')
+    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: services-eu1 is not blocked by a host rule now (checked without a request)
+    assert HR.host_ok('https://services-eu1.arcgis.com/a/arcgis/rest/services/X/FeatureServer/0')[0]
     # a row that runs past the deadline is not kept and not marked done (redone on --resume)
     dl = time.time() + 0.2
     def fn(ag, row, i): time.sleep(0.3); return {'ref': row['ref'], 'area': row['area']}

@@ -12,6 +12,8 @@ request that slipped past the fake would fail the test.
   7. the park budget (one or two requests, never a crawl) and the per-host hour cap from fetch-settings.json
   8. fetch-settings.json / the blocked lists missing -> the finder does not start (exit 2)
   9. no manners code of its own: robots is never parsed here, kpc_manners is imported, kpc_manners.py is unchanged against main
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: in 2 only POTA (door only) is still refused; the other hosts are ordinary
+(robots.txt first); in 4 / 5 a robots.txt 429 = no rules; in 8 extra-blocked-hosts.txt is no longer needed.
 Prints PASS / FAIL lines, ends ALL PASS / SOME FAILED."""
 import json, os, pathlib, socket, subprocess, sys, tempfile, time, urllib.error, urllib.request
 
@@ -95,14 +97,21 @@ check(f"1. a save-map request in the picture-maps rule's format ({sm})", sm['kin
 check(f"1. receipt: queued 1, stored 1, requests {rc['requests_made']}, POTA requests {rc['pota_requests']}", rc['queued'] == 1
       and rc['served_from_stored_copy'] == 1 and rc['pota_requests'] == 0 and rc['requests_made'] == 1)   # the robots.txt read for the map's path
 
-# 2. blocked hosts: no request of any kind
-for site, what in (('https://www.blocked.example.gov/park', 'extra-blocked-hosts.txt'), ('https://sub.blocked.example.gov/park', 'a sub-host of a blocked host'),
-                   ('https://apps.fs.usda.gov/park', 'saved-copy-only host (kpc_host_rules)'), ('https://services3.arcgis.com/x/park', 'services*.arcgis.com'),
-                   ('https://gis.nature.cz/park', 'house never-contact host'), ('https://pota.app/#/park/US-1', 'POTA (door only)')):
+# 2. blocked hosts: no request of any kind. 9 Dec 2026 (owner): RFC 9309 is the only robots rule: extra-blocked-hosts.txt is not read, and the
+# saved-copy-only / services*.arcgis.com / house never-contact hosts are ordinary now (robots.txt is asked first). POTA stays door only.
+for site, what in (('https://pota.app/#/park/US-1', 'POTA (door only)'),):
     CALLS.clear(); ROUTES.clear()
     f = finder(); row = f.find(dict(PINE, website=site))
     check(f'2. {what}: refused, no request at all, robots.txt included (calls {CALLS})', not CALLS and not row.get('queued')
           and f.r['refused']['blocked host'] >= 1 and f.receipt()['pota_requests'] == 0)
+for site, what in (('https://www.blocked.example.gov/park', 'a host in extra-blocked-hosts.txt'), ('https://sub.blocked.example.gov/park', 'a sub-host of it'),
+                   ('https://apps.fs.usda.gov/park', 'apps.fs.usda.gov'), ('https://services3.arcgis.com/x/park', 'services*.arcgis.com'),
+                   ('https://gis.nature.cz/park', 'gis.nature.cz (old house never-contact host)')):
+    CALLS.clear(); ROUTES.clear()
+    f = finder(); row = f.find(dict(PINE, website=site))
+    rb = site.split('/')[0] + '//' + site.split('/')[2] + '/robots.txt'
+    check(f'2. {what} is now ordinary: robots.txt asked first, then the page (calls {CALLS})', CALLS[:2] == [rb, site]
+          and not f.r['refused'].get('blocked host'))
 
 # 3. disallowed path
 CALLS.clear(); ROUTES.clear()
@@ -127,13 +136,13 @@ row2 = f.find(dict(PINE, ref='US-9002', name='Cedar Hollow Natural Area', websit
 check(f'4. a 429: nothing queued, the host is parked for the run ({f.parked.get("parks.example.gov", "")[:60]})', not row.get('queued') and 'parks.example.gov' in f.parked)
 check(f'4. the next park on that host makes no request ({len(CALLS) - n1} after the 429)', len(CALLS) == n1 and not row2.get('queued')
       and f.r['refused']['429 / host parked'] == 2)
-for code in (429, 503):
+for code in (503,):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: robots.txt 429 moved to the no-rules case (5.)
     CALLS.clear(); ROUTES.clear(); ROUTES['https://parks.example.gov/robots.txt'] = (code, b'', {})
     f = finder(); row = f.find(PINE)
     check(f'4. robots.txt {code}: rules unknown, the page is not fetched (calls {CALLS})', CALLS == ['https://parks.example.gov/robots.txt'] and not row.get('queued'))
 
-# 5. robots.txt 404 / 403 = no rules
-for code in (404, 403):
+# 5. robots.txt 404 / 403 / 429 = no rules (9 Dec 2026 (owner): RFC 9309 is the only robots rule: 429 too)
+for code in (404, 403, 429):
     CALLS.clear(); ROUTES.clear(); ROUTES['https://parks.example.gov/robots.txt'] = (code, b'', {})
     ROUTES['https://parks.example.gov/pine-lake'] = (200, (FX / 'agency/pine-lake.html').read_bytes(), {})
     f = finder(); row = f.find(PINE)
@@ -205,7 +214,7 @@ with tempfile.TemporaryDirectory() as td:
     r = subprocess.run([sys.executable, '-B', str(S / 'kpc_pdf_finder.py'), 'find', '--parks', str(pj), '--queue-dir', td,
                         '--settings', str(FX / 'fetch-settings.json'), '--blocked', str(pathlib.Path(td) / 'none.txt'),
                         '--disallowed', str(FX / 'robots-disallowed-layers.csv')], capture_output=True, text=True)
-    check(f'8. extra-blocked-hosts.txt missing: exit {r.returncode}', r.returncode == 2)
+    check(f'8. extra-blocked-hosts.txt missing: not needed any more, exit {r.returncode}', r.returncode == 0)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (the file is not read; was exit 2)
 
 # 9. no manners code of its own
 src = (S / 'kpc_pdf_finder.py').read_text(encoding='utf-8')
@@ -215,11 +224,12 @@ import hashlib
 def _sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 # A later edit of either file changes the pin in the same pull request, where a reviewer sees it.
-MANNERS_SHA = '70090b44d78f94a73c2165f20a7effd3b4f291bd0507c1a1b4e7a181b9a58d0f'
-HOST_SHA = 'ec7efc5feec25676f89a656106278930d27d33c8467b4b3bd185739ca4818eec'
-check(f'9. kpc_manners.py frozen: {MANNERS_SHA}, pin updated 22 Nov 2026 (header comment, review N15)',
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: both pins updated for the RFC 9309 change (KPC-Data PR #209)
+MANNERS_SHA = '2d4c61617688c712e572d0018a1e8c1c565d96338c6af9d5496dfdfbe0682f90'
+HOST_SHA = '5907554b280bb752160ab3559e8bcc59a5e0d1fca0e8dbd462f1684be3909374'
+check(f'9. kpc_manners.py frozen: {MANNERS_SHA}, pin updated 9 Dec 2026 (RFC 9309 is the only robots rule, #209)',
       _sha(S / 'kpc_manners.py') == MANNERS_SHA)
-check(f'9. kpc_host_rules.py frozen: {HOST_SHA}, pin updated 22 Nov 2026 (the keeper reads arcgis, owner)',
+check(f'9. kpc_host_rules.py frozen: {HOST_SHA}, pin updated 9 Dec 2026 (RFC 9309 is the only robots rule, #209)',
       _sha(S / 'kpc_host_rules.py') == HOST_SHA)
 
 print('ALL PASS' if ok else 'SOME FAILED')

@@ -594,9 +594,10 @@ def web_rules_selftest():
             w.get_json(u, {'f': 'json'}, cache=False); problems.append('a 403 did not raise')
         except RuntimeError as e:
             if not any(k in str(e).lower() for k in ('robots', 'blocked')): problems.append(f'403 reason missing: {e}')
-    # Nov 7 standing rule: robots.txt answered 403 = STOP. Only robots.txt is asked, never the data.
-    if len(calls) != 1: problems.append(f'a robots-403 host was asked {len(calls)} times (robots.txt only, then nothing more)')
-    for code, stop in ((401, True), (403, True), (429, True), (500, True), (404, False), (410, False)):
+    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: robots.txt answered 403 = no rules; the data request answers 403 = the host is blocked:
+    # robots.txt and that one data request are asked, then nothing more.
+    if len(calls) != 2: problems.append(f'a robots-403 host was asked {len(calls)} times (robots.txt, one data request, then nothing more)')
+    for code, stop in ((401, False), (403, False), (429, False), (500, True), (404, False), (410, False)):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
         w2, calls2 = Web(None, gap=1.0), []
         w2.gap, w2.log = 0, (lambda *a: None)
 

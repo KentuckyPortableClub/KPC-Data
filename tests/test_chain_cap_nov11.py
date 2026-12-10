@@ -6,7 +6,8 @@
      a backlog larger than one run's budget is drained across capped continuations; cap reached = stop with the note, the next
      day's cron goes on; rows that only wait on a host (robots.txt unreadable) = no progress = no next run;
      a row on a never-contact host gets ZERO requests (robots.txt included), is recorded 'blocked host: needs a saved copy', is
-     not retried, does not hold the queue, and is read again only when its layer address changes;
+     not retried, does not hold the queue, and is read again only when its layer address changes (9 Dec 2026 (owner): RFC 9309 is
+     the only robots rule: those hosts are ordinary now: their rows are asked like any other, robots.txt first);
      a run stopped part way (Ctrl-C, or the stop signal's SystemExit) keeps every row it read; no pin is ever moved.
   3. the workflows' own shell (the Read / Next run steps, run with bash -e -o pipefail) with stand-in scripts
      (stricter than GitHub's default bash -e) chunks stop on no progress, progress is saved after each chunk, the continuation passes chain+1, the cap / an unreadable
@@ -167,7 +168,7 @@ with tempfile.TemporaryDirectory() as t:
     check([u for u in CALLS if not u.endswith('/robots.txt')] == [] and 'WAITING=20' in log, 'no layer request to a host whose robots.txt could not be read; WAITING=20')
     shutil.rmtree(td / 'data')
 
-    # c) never-contact hosts: zero requests (robots.txt included), visible record, not retried, does not hold the queue
+    # c) 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the old never-contact hosts are ordinary now: asked like any other row (robots.txt first)
     R0 = {f'CA-{i:04d}': row(i, u, st='AA') for i, u in enumerate(BLOCKED_URLS, 1)}
     R0.update({f'US-{i:04d}': row(i) for i in range(100, 110)})
     rows_file(td, R0)
@@ -175,34 +176,27 @@ with tempfile.TemporaryDirectory() as t:
     left, done, log = run_once()
     Q = questions(td)
     hit = sorted({urllib.parse.urlsplit(u).hostname for u in CALLS} & BLOCKED_HOSTS)
-    check(hit == [], f'zero requests of any kind (robots.txt included) to the never-contact hosts: {hit}')
+    check(hit == sorted(BLOCKED_HOSTS) and all(f'https://{h}/robots.txt' in CALLS for h in BLOCKED_HOSTS), f'the old never-contact hosts are now ordinary: each asked, robots.txt first: {hit}')
     blk = [Q[f'CA-{i:04d}'] for i in range(1, len(BLOCKED_URLS) + 1)]
-    check(all(str(q.get('result')).startswith('blocked host: needs a saved copy') and q.get('read') and q.get('blocked_host') for q in blk),
-          'each blocked row is recorded "blocked host: needs a saved copy (...)", read, with its host')
+    check(all(q.get('result') == 'record found' and q.get('read') and not q.get('blocked_host') for q in blk),
+          'each of their rows is read like any other (record found), none is recorded as a blocked host')
     check(all(Q[f'US-{i:04d}'].get('result') == 'record found' for i in range(100, 110)) and left == 0,
           f'the rows after them are read in the same run (the queue is not held): LEFT {left}')
-    check('blocked host: needs a saved copy 5' in log, 'the run\'s notice counts the blocked rows')
+    check('blocked host: needs a saved copy' not in log, 'the run\'s notice counts no blocked rows now')
     CALLS.clear()
     left, done, _ = run_once()
-    check(CALLS == [] and done == 0 and left == 0, 'next run: a blocked row is not retried (no request, no progress, nothing left)')
-    R0['CA-0001'] = row(1, OKURL, st='AA')   # research sends a usable layer for that park
-    rows_file(td, R0)
-    CALLS.clear()
-    left, done, _ = run_once()
-    q1 = questions(td)['CA-0001']
-    check(done == 1 and q1.get('result') == 'record found' and not q1.get('blocked_host') and len(CALLS) >= 1,
-          'a blocked row whose layer address changes is read again (once)')
-    check(not ({urllib.parse.urlsplit(u).hostname for u in CALLS} & BLOCKED_HOSTS), 'still no request to a blocked host')
+    check(CALLS == [] and done == 0 and left == 0, 'next run: a row already read is not asked again (no request, no progress, nothing left)')
+    # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the 'a blocked row whose layer address changes is read again' checks are removed (no row is blocked now)
     shutil.rmtree(td / 'data')
-    # an older row (read before Nov 10) waiting to be asked again by place + name, on a host that is now blocked
+    # an older row (read before Nov 10) waiting to be asked again by place + name, on an old never-contact host (ordinary now)
     rows_file(td, {'CA-0042': row(42, BLOCKED_URLS[0])})
     qf = td / 'data/waiting/questions/hardlook.json.gz'; qf.parent.mkdir(parents=True, exist_ok=True)
     with gzip.open(qf, 'wt') as f: json.dump({'rows': {'CA-0042': dict(row(42, BLOCKED_URLS[0]), read='2026-11-01', reread='2026-11-02', result='record not found with that id / name', answer='')}}, f)
     CALLS.clear()
     left, done, _ = run_once()
     q = questions(td)['CA-0042']
-    check(CALLS == [] and str(q.get('reask_result', '')).startswith('not asked again: blocked host: needs a saved copy') and left == 0 and done == 1,
-          f'the place + name re-ask makes no request to a blocked host either and says so ({q.get("reask_result")})')
+    check(CALLS and not str(q.get('reask_result', '')).startswith('not asked again: blocked host') and left == 0 and done == 1,   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+          f'the place + name re-ask on an old never-contact host is now asked like any other ({q.get("reask_result")})')
     shutil.rmtree(td / 'data')
 
     # d) a run stopped part way keeps what it read (Ctrl-C, and the SystemExit the stop signal raises)

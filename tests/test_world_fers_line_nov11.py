@@ -5,7 +5,8 @@
   * the planner skips world while no country is on the ready list; with a fixture ready file it plans the world areas, but only when
     the US and Canada 2-fers are OK on the current rules (READY line, same key files, report fers_rules == current hash); unknown = wait
   * the chain's area list has ONE home (the planner); fers-areas.json (older bot) holds no W-* area; US / CA are planned before world
-  * the line's world path never asks a saved-copy-only host (the host check refuses it; see also KPC-Links tests)"""
+  * the line's world path never asks a saved-copy-only host (the host check refuses it; see also KPC-Links tests)
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: those hosts are ordinary now (the host check lets them through)."""
 import importlib.util, json, os, pathlib, re, shutil, subprocess, sys, tempfile, time
 
 HERE = pathlib.Path(__file__).resolve().parent.parent
@@ -226,9 +227,9 @@ layers = {}
 if REAL and (REAL / 'data/world-key/layers.json').exists(): layers = json.load(open(REAL / 'data/world-key/layers.json'))
 hosts = {u for u in layers.values() if isinstance(u, str) and re.match(r'https?://', u)}
 blocked = [u for u in hosts if not H.host_ok(u)[0]] if hosts else []
-check(not hosts or len(blocked) > 0, f'world key layers on saved-copy-only hosts are refused by the host check ({len(blocked)} of {len(hosts)} layer addresses)' if hosts else 'SKIP no world layers file here')
+check(not blocked, f'no world key layer is refused by the host check now ({len(blocked)} of {len(hosts)} layer addresses)' if hosts else 'SKIP no world layers file here')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
 for u in ('https://services7.arcgis.com/x/ArcGIS/rest/services/a/FeatureServer/0/query', 'https://apps.fs.usda.gov/arcx/rest/services/x/MapServer/0/query', 'https://services.arcgis.com/33TOOklri9xpic7U/x'):
-    check(not H.host_ok(u)[0], f'saved-only host refused: {u.split("/")[2]}')
+    check(H.host_ok(u)[0], f'old saved-only host is now ordinary: {u.split("/")[2]}')
 # the world line path reads only saved copies: it must not call urlopen at all while planning
 import urllib.request
 calls = []; real_open = urllib.request.OpenerDirector.open

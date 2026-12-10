@@ -1823,7 +1823,11 @@ def _http_selftest() -> list:
         return h
 
     url = TIGER + "/8/query"
-    for ans in (_R(401), _R(403), _R(500), _R(429), requests.ConnectionError("x")):
+    for ans in (_R(401), _R(403), _R(429)):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a robots.txt 4xx = no rules, the read goes ahead
+        h = make(ans)
+        if h.get_json(url, {}) != {"features": []} or len(h.calls) != 2:
+            problems.append(f"robots {ans.status_code} = no rules, the read must go ahead: {h.calls}")
+    for ans in (_R(500), requests.ConnectionError("x")):   # 5xx / no answer = STOP for this run
         h = make(ans)
         try:
             h.get_json(url, {})

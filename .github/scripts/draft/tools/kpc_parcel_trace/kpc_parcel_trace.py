@@ -1463,15 +1463,15 @@ def selftest():
                                      'property_number'), {}, 'X', time.time() + 60)
         if stt != 'NO PARCEL' or 'federal property (DFRP)' not in why:
             problems.append(f'no DFRP property near the pin must be NO PARCEL: {stt} {why}')
-        # 403s (Nov 7 rule): robots.txt 403 = STOP, the layer is never asked; a refused data request = blocked, ERROR
+        # 403s: 9 Dec 2026 (owner): RFC 9309 is the only robots rule: robots.txt 403 = no rules, the layer is read as usual; a refused data request = blocked, ERROR
         w403 = _FakeServer(owners, robots403=True)
         try:
             stt, why = trace(dict(parks[0], ref='K4TEST-09'), w403, {}, 'X', time.time() + 60)[:2]
         except Blocked as e:
             stt, why = 'ERROR', str(e)
         asked = [u for u in w403.urls if not u.split('?')[0].endswith('/robots.txt')]
-        if stt != 'ERROR' or not why.startswith('robots:') or asked or 'fake.example.gov' not in w403.robots_stop:
-            problems.append(f'a 403 on robots.txt must STOP with no layer request: {stt} {why} {asked}')
+        if stt != 'DRAWN' or not asked or 'fake.example.gov' in w403.robots_stop:   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was: STOP, no layer request)
+            problems.append(f'a 403 on robots.txt means no rules: the layer must be read: {stt} {why} {asked}')
         # ... and a robots Disallow on the REST path is obeyed (no REST exemption any more)
         wdis = _FakeServer(owners)
         wdis.robots['fake.example.gov'] = kp.Robots('User-agent: *\nDisallow: /arcgis/rest/\n')

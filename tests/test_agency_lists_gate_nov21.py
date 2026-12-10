@@ -2,6 +2,8 @@
 """Agency-list gate, 21 Nov 2026: licence is not a gate for private matching-only use;
 robots.txt blocks only on an explicit Disallow or a file that loaded but could not be parsed.
 A 403, 404 or empty robots.txt is no rules (OK). Offline, invented agencies.
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: a file that could not be parsed is no rules, and a Disallow aimed at AI
+crawlers' own user-agents is not ours; only an explicit Disallow for our path or user-agent blocks.
 Prints PASS / FAIL lines and ends ALL PASS or SOME FAILED.
 """
 import json, pathlib, subprocess, sys
@@ -49,12 +51,15 @@ for robots, label in (
 ):
     check(f'robots {label}: may be read', callable(getattr(AL, 'robots_problem', None)) and AL.robots_problem(robots) is None and AL.problems(dict(good, robots=robots)) == [])
 
-check('explicit Disallow for AI crawlers: refused',
-      callable(getattr(AL, 'robots_problem', None)) and AL.robots_problem('disallowed for AI crawlers (owner read it in the browser, 2026-11-21)')
-      and any('Disallow' in w for w in AL.problems(dict(good, robots='disallowed for AI crawlers'))))
-check('robots.txt loaded but could not be parsed: refused',
-      callable(getattr(AL, 'robots_problem', None)) and AL.robots_problem('loaded but could not be parsed')
-      and any('could not be parsed' in w for w in AL.problems(dict(good, robots='loaded but could not be parsed'))))
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule (both were: refused)
+check('Disallow for AI crawlers (not our user-agent): may be read',
+      callable(getattr(AL, 'robots_problem', None)) and AL.robots_problem('disallowed for AI crawlers (owner read it in the browser, 2026-11-21)') is None
+      and AL.problems(dict(good, robots='disallowed for AI crawlers')) == [])
+check('explicit Disallow for our path: refused',
+      AL.robots_problem('disallowed for our path') and any('Disallow' in w for w in AL.problems(dict(good, robots='disallowed for our path'))))
+check('robots.txt loaded but could not be parsed = no rules: may be read',
+      callable(getattr(AL, 'robots_problem', None)) and AL.robots_problem('loaded but could not be parsed') is None
+      and AL.problems(dict(good, robots='loaded but could not be parsed')) == [])
 
 cfg = json.load(open(ROOT / '.github/agency-lists.json', encoding='utf-8'))
 ags = cfg['agencies']
