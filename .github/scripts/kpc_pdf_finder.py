@@ -14,8 +14,9 @@ WHERE IT LOOKS, in this order, stopping at the first step that queues a PDF:
 
 MANNERS: every request goes through kpc_manners.Manners (robots.txt per URL path, the host rules, pacing, back-off, three strikes)
 with the gap and strike count read from the store's fetch-settings.json. No manners code of its own. Before a request it also
-applies, from the same settings: requests per host per hour / per day, a host's own longer gap, and never-contact lists
-(extra-blocked-hosts.txt, robots-disallowed-layers.csv, kpc_host_rules saved-copy-only hosts: no request, not even robots.txt).
+applies, from the same settings: requests per host per hour / per day, a host's own longer gap, and the
+robots-disallowed-layers.csv list (no request, not even robots.txt). 9 Dec 2026 (owner): RFC 9309 is the only robots rule:
+extra-blocked-hosts.txt and the saved-copy-only / never-contact hosts are no longer used.
 A 429, or a host parked after three failures, stops every later request to that host this run; nothing is queued from it.
 A park needs one or two requests; one that would need more than --park-max (default 6, robots.txt reads included; robots.txt is
 read once per host per run) stops and is listed for a person.
@@ -35,8 +36,9 @@ HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 PORTALS_FILE = HERE.parent / 'kpc-pdf-finder-portals.json'
 
-# House never-contact list (KPC owner rules; kpc_host_rules.py already holds the Grant County NM server and ncnhde.natureserve.org)
-HOUSE_NEVER = ('gis.nature.cz', 'gis-hub.bremen.de', 'ncnhde.natureserve.org', 'protectedplanet.net')
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the house never-contact hosts (gis.nature.cz, gis-hub.bremen.de,
+# ncnhde.natureserve.org) are gone; Protected Planet stays (WDPA licence rule, not a robots rule).
+HOUSE_NEVER = ('protectedplanet.net',)
 WDPA_RX = re.compile(r'protectedplanet|\bwdpa\b|wdpa[_-]', re.I)
 CROWD_RX = re.compile(r'openstreetmap|(?:^|\.)google\.|alltrails|gaiagps|strava|ioverlander|wikipedia|wikimedia|wikiloc|komoot|outdooractive|'
                       r'trailforks|caltopo|onxmaps|tripadvisor|yelp', re.I)
@@ -89,12 +91,7 @@ def load_settings(path):
 
 def load_blocked_hosts(path):
     """extra-blocked-hosts.txt: one host per line ('#' comments). A listed host and all its sub-hosts get no request."""
-    if not path or not os.path.exists(path): raise SettingsError(f'extra-blocked-hosts.txt not found ({path}): the finder does not start')
-    out = set()
-    for line in open(path, encoding='utf-8'):
-        h = line.split('#')[0].strip().lower().rstrip('.')
-        if h: out.add(urllib.parse.urlsplit(h if '://' in h else 'https://' + h).hostname or h)
-    return out
+    return set()   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (extra-blocked-hosts.txt is no longer read or required)
 
 
 def load_disallowed_layers(path):
@@ -440,8 +437,8 @@ def _selftest():
     f = Finder(S, {'bad.example.gov'}, ['https://gis.example.gov/arcgis/rest/services/Secret'], dry_run=True, portals={})
     chk(not f.check_url('https://x.bad.example.gov/a.pdf')[0], 'a sub-host of a blocked host is refused')
     chk(not f.check_url('https://gis.example.gov/arcgis/rest/services/Secret/MapServer/0')[0], 'a disallowed layer prefix is refused')
-    chk(not f.check_url('https://services2.arcgis.com/x/a.pdf')[0], 'a saved-copy-only host is refused (kpc_host_rules)')
-    chk(not f.check_url('https://gis.nature.cz/a.pdf')[0] and not f.check_url('https://www.protectedplanet.net/a.pdf')[0], 'house never-contact hosts and WDPA refused')
+    chk(f.check_url('https://services2.arcgis.com/x/a.pdf')[0], 'services*.arcgis.com is an ordinary host (9 Dec 2026 (owner): RFC 9309 is the only robots rule)')
+    chk(f.check_url('https://gis.nature.cz/a.pdf')[0] and not f.check_url('https://www.protectedplanet.net/a.pdf')[0], 'no house never-contact hosts (9 Dec 2026); WDPA still refused')
     chk(not f.check_url('https://pota.app/#/park/US-0001')[0] and not f.check_url('https://www.pota.app/x')[0], 'POTA refused (the POTA door only)')
     links = Finder.pdf_links('<a href="/maps/pine-lake-map.pdf">Park Map</a><script>var m={"file":"https:\\/\\/parks.example.gov\\/docs\\/pine-lake-brochure.pdf"}</script>', 'https://parks.example.gov/pine-lake')
     chk(len(links) == 2 and links[0][0] == 'https://parks.example.gov/maps/pine-lake-map.pdf', 'PDF links from anchors and from script JSON')

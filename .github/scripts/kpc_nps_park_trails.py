@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """NPS PARK TRAILS (Nov 8 2026; Brandon: 'NPS offers trails'). Pulls trail LINES for NPS units from the NPS's own public service
   mapservices.nps.gov/arcgis/rest/services/NationalDatasets/NPS_Public_Trails_Geographic/FeatureServer/0
-(no key; robots.txt answers 404 = nothing disallowed; checked again at start, a 401/403/5xx robots answer = refused, stop).
+(no key; robots.txt answers 404 = nothing disallowed; checked again at start; 9 Dec 2026 (owner): RFC 9309 is the only robots
+rule: any 4xx robots answer = no rules = allowed, a 5xx or no answer = stop).
 Lines whose MAPSOURCE names OpenStreetMap / OSM are dropped (Brandon: no OSM lines). Only PUBLICDISPLAY='Public Map Display'
 and DATAACCESS='Unrestricted' lines are kept. Writes <out>/<UNITCODE>.geojson.gz (simplified ~3 m, 6 decimals) + <out>/index.json
 [{unit, name, lines, kb, bbox}], for an in-park trail map layer or a trail park tied to an NPS unit.
@@ -20,7 +21,8 @@ TOL = 0.00003
 
 
 def robots_ok(url, fetch=None):
-    """robots.txt: 404/410 = allowed; 401/403/5xx or an error = refused; else robotparser decides."""
+    """robots.txt: any 4xx = no rules = allowed; 5xx or an error = refused this run; 2xx = kpc_manners' longest-match parser decides.
+    9 Dec 2026 (owner): RFC 9309 is the only robots rule (was: 401/403 refused; urllib.robotparser)."""
     try:
         if fetch: code, body = fetch(HOST + '/robots.txt')
         else:
@@ -29,10 +31,10 @@ def robots_ok(url, fetch=None):
                     code, body = f.status, f.read().decode('utf-8', 'replace')
             except urllib.error.HTTPError as e: code, body = e.code, ''
     except Exception: return False  # noqa: BLE001
-    if code in (404, 410): return True
-    if code != 200: return False
-    rp = urllib.robotparser.RobotFileParser(); rp.parse(body.splitlines())
-    return rp.can_fetch(UA['User-Agent'], url)
+    if 400 <= code < 500: return True   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
+    if not 200 <= code < 300: return False
+    import kpc_manners   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (longest match, not urllib.robotparser)
+    return kpc_manners.robots_allowed(kpc_manners.parse_robots(body), UA['User-Agent'], url)
 
 
 PACE = float(os.environ.get('NPS_PACE') or 1.0)   # Nov 8: about one request per second to mapservices.nps.gov

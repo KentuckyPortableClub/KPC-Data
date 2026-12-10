@@ -146,10 +146,10 @@ class PoliteSession:
                 r = self._follow(root + "/robots.txt", timeout=20)
                 if r.status_code == 200 and "text/html" not in r.headers.get("content-type", ""):
                     rp.parse(r.text.splitlines())
-                elif r.status_code in (200, 404, 410):
-                    rp.parse([])  # no robots file (or an HTML page) = no rules
+                elif r.status_code == 200 or 400 <= r.status_code < 500:
+                    rp.parse([])  # no robots file (or an HTML page) = no rules; 9 Dec 2026 (owner): RFC 9309 is the only robots rule (any 4xx too)
                 else:
-                    rp.parse(STOP_ROBOTS)  # Nov 10: 401 / 403 / other 4xx / 5xx = disallow (fail closed)
+                    rp.parse(STOP_ROBOTS)  # 5xx = not this run (was: 401 / 403 / other 4xx too)
             except (requests.RequestException, Refused):
                 rp.parse(STOP_ROBOTS)  # no answer, or a refused redirect = disallow
             self.robots[root] = rp

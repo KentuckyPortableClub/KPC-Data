@@ -115,9 +115,9 @@ class Fetcher:
             rp = urllib.robotparser.RobotFileParser()
             try:
                 r = self._request("GET", root + "/robots.txt")
-                rp.parse(r.text.splitlines() if r.status_code == 200 else [])
+                rp.parse(r.text.splitlines() if r.status_code == 200 else (['User-agent: *', 'Disallow: /'] if r.status_code >= 500 else []))   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 4xx = no rules, 5xx = not this run
             except SourceDown:
-                rp.parse([])
+                rp.parse(['User-agent: *', 'Disallow: /'])   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: no answer = not this run
             self._robots[root] = rp
         return self._robots[root].can_fetch(USER_AGENT, url)
 

@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """KPC BOT MANNERS (Fable, chat 10 'bot workshop', Oct 28 2026). ONE small module every workshop bot imports, so the house
-rules are written once: the host rules first (kpc_host_rules.py, Nov 10: never-contact hosts, every services*.arcgis.com host
+rules are written once (9 Dec 2026 (owner): RFC 9309 is the only robots rule: kpc_host_rules.py's lists below are now EMPTY):
+the host rules first (kpc_host_rules.py, Nov 10: never-contact hosts, every services*.arcgis.com host
 except inside the store keeper's own jobs (22 Nov: KPC_KEEPER_HOST_RULES), and the saved-copy-only list get no request of any kind,
 robots.txt included), robots.txt obeyed with NO exemption (the old ArcGIS
 REST exemption is gone, Nov 10; Nov 15: robots.txt read by the store engine 3.6.2 rule, the same everywhere: 401 / 403 and any other
-4xx but 429 = "unavailable" = no rules, a web page with no robots line from the site's own address = no rules), 1 request / 2 s per host, back-off on 429 / 5xx, three strikes
+4xx (9 Dec 2026 (owner): RFC 9309 is the only robots rule: 429 too; no host lists either) = "unavailable" = no rules, a web page with no robots line from the site's own address = no rules), 1 request / 2 s per host, back-off on 429 / 5xx, three strikes
 = that host rests a day (remembered across runs in the bot's state file), range reads for PDFs, a User-Agent that names the club
 site and never an email. Nothing here decides anything about a park: it only fetches politely.
 
@@ -154,8 +155,8 @@ def safe_url(u):
 
 
 
-# RFC 9309: parse at least 500 KiB; a longer file is a parse error so we never
-# apply a truncated rule set (a Disallow past the cap would otherwise be missed).
+# RFC 9309: parse at least 500 KiB. 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a longer file is read up to the cap
+# (RFC 9309 2.5); a file with a NUL is not a robots file = no rules.
 ROBOTS_MAX = 512_000
 _UNRESERVED = frozenset('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~')
 _RESERVED = frozenset(":/?#[]@!$&'()*+,;=")
@@ -257,7 +258,8 @@ def _compile_robots_pattern(pattern):
 def parse_robots(text):
     """Parse a robots.txt body into RobotsRules. Raises on a parse error (callers must not fetch).
 
-    A file longer than ROBOTS_MAX, or one that contains a NUL, is a parse error.
+    9 Dec 2026 (owner): RFC 9309 is the only robots rule: a file longer than ROBOTS_MAX is read up to ROBOTS_MAX (RFC 9309 2.5) and
+    one that contains a NUL is not a robots file = no rules (both were a parse error = do not fetch).
     Blank lines do not end a group. Consecutive User-agent lines share rules; a new
     User-agent after Allow/Disallow have started begins a new group. Crawl-delay
     between User-agent lines does not start a new group. Directive names are
@@ -268,9 +270,9 @@ def parse_robots(text):
     if text.startswith('\ufeff'):
         text = text[1:]
     if '\x00' in text:
-        raise ValueError('NUL in robots.txt')
+        return RobotsRules([])   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (not a robots file = no rules)
     if len(text) > ROBOTS_MAX:
-        raise ValueError('robots.txt too long')
+        text = text[:ROBOTS_MAX]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (read up to the cap, RFC 9309 2.5)
     groups = []
     agents, rules, delay = [], [], None
 
@@ -353,7 +355,7 @@ def _robots_path(url):
 
 
 def robots_allowed(rules, useragent, url):
-    """May this user-agent fetch this URL? RFC 9309 longest-match; Disallow wins ties.
+    """May this user-agent fetch this URL? RFC 9309 longest-match; Allow wins ties (9 Dec 2026 (owner): RFC 9309 is the only robots rule).
 
     rules is RobotsRules (from parse_robots), None (no file = allowed), or False (unreadable
     or a parse error = do not fetch). A RobotFileParser or any other object is refused
@@ -374,7 +376,7 @@ def robots_allowed(rules, useragent, url):
             if regex.search(path) is None:
                 continue
             cand = (length, 0 if not allow else 1, allow)
-            if best is None or cand[0] > best[0] or (cand[0] == best[0] and cand[1] < best[1]):
+            if best is None or cand[0] > best[0] or (cand[0] == best[0] and cand[1] > best[1]):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (a tie goes to Allow)
                 best = cand
         if best is None:
             return True
@@ -419,8 +421,8 @@ class Manners:
         """Nov 15 (KPC owner, 2026-11-15: ONE robots rule everywhere = the store engine 3.6.2 rule, kpc_outline_store.read_robots):
         robots.txt 200 = its rules (a web page with no robots line, from this site's own /robots.txt address, that is not a sign-in or
         bot-challenge page = no rules; a page holding robots directives is parsed; any other web page = nothing fetched, for a person);
-        404/410 = no file; 401/403 and any other 4xx except 429 = "unavailable" = no rules (RFC 9309 2.3.1.3); 429, 5xx, a time-out,
-        no connection = we cannot know the rules, so this run does NOT fetch from that host:port, and that failure is never cached.
+        404/410 = no file; 401/403 and any other 4xx, 429 too = "unavailable" = no rules (RFC 9309 2.3.1.3; 9 Dec 2026 (owner): RFC 9309
+        is the only robots rule); 5xx, a time-out, no connection = we cannot know the rules, so this run does NOT fetch from that host:port, and that failure is never cached.
         The cache keeps the real status. The robots read is a request like any other (A5)."""
         h = self.host(u)
         if not HR.host_ok(u)[0]: return False                # Nov 10: the host rules first; robots.txt of a blocked host is never read
@@ -442,7 +444,7 @@ class Manners:
         pu = urllib.parse.urlparse(u)
         ru = f'{pu.scheme or "https"}://{pu.netloc}/robots.txt'
         c = self._cache_read('robots ' + ru, 1.0)
-        cacheable = lambda s_: isinstance(s_, int) and (s_ == 200 or (400 <= s_ < 500 and s_ != 429))
+        cacheable = lambda s_: isinstance(s_, int) and (s_ == 200 or 400 <= s_ < 500)   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (429 too)
         st, txt, hdr, final = (c[0], c[2], c[1] or {}, ru if str(c[3]).startswith('robots ') else c[3]) if c is not None and cacheable(c[0]) else (None, None, {}, ru)
         if st is None:
             self._pace(h, 0.0)
@@ -470,7 +472,7 @@ class Manners:
         if st == 200:
             try:
                 if isinstance(txt, (bytes, bytearray)) and len(txt) > ROBOTS_MAX:
-                    raise ValueError('robots.txt too long')
+                    txt = txt[:ROBOTS_MAX]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (read up to the cap, RFC 9309 2.5)
                 self.robots[rk] = parse_robots(txt.decode('utf-8', 'replace') if isinstance(txt, (bytes, bytearray)) else txt)
             except Exception:  # noqa: BLE001
                 self.robots[rk] = False
@@ -482,7 +484,7 @@ class Manners:
             # (Alaska: Allow: /parks, then Disallow: /) is not a whole-site block. A path that is
             # actually disallowed is still refused in robots_ok / get, and is never fetched.
         elif st in (404, 410): self.robots[rk] = None          # no rules
-        elif isinstance(st, int) and 400 <= st < 500 and st != 429:
+        elif isinstance(st, int) and 400 <= st < 500:   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (429 too)
             self.robots[rk] = None   # Nov 15: 401 / 403 / other 4xx = "unavailable" = no rules (the store engine 3.6.2 rule, RFC 9309 2.3.1.3)
         else:
             self.robots[rk] = False                             # unknown rules: refuse this run (not cached)

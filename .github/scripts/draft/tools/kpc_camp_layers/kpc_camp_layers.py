@@ -170,11 +170,11 @@ class Fetcher:
                 status, _h, body = self._raw(key + "/robots.txt", sp.netloc.lower())
             except FetchError:
                 status, body = 0, b""
-            if status in (401, 403):
+            if status == 0 or status >= 500:   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 5xx / unreachable = not this run (401 / 403 = no rules)
                 rp.disallow_all = True
             elif 200 <= status < 300:
                 rp.parse(body.decode("utf-8", "replace").splitlines())
-            else:                      # 404 / other / unreachable: no rules published
+            else:                      # any 4xx (401 / 403 / 404 / 429 ...): no rules published
                 rp.allow_all = True
             self.robots[key] = rp
         return self.robots[key].can_fetch(self.ua, url)

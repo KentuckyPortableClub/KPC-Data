@@ -30,9 +30,9 @@ MAX_LAYERS = 40           # layers read per service
 STAT = {'requests': 0, 'hits': 0, 'leads': 0, 'already_read': 0, 'skipped': 0, 'not_official': 0, 'robots': 0, 'strikes': 0, 'errors': 0}
 LAST, ROBOTS, DEAD = {}, {}, {}
 ROBOTS_SAID = {}          # host -> the first lines of its robots.txt (so HQ can see what refused us)
-# Nov 10: the Oct 27 arcgis.com robots exemption is DELETED. Every host obeys robots.txt (a 401 / 403 robots.txt counts as a
-# Disallow, a 5xx or no answer = not this run), and BEFORE robots.txt the one host check (kpc_host_rules.py): never-contact hosts,
-# every services*.arcgis.com host (services-eu1 too) and the saved-copy-only list get no request of any kind, robots.txt included.
+# Nov 10: the Oct 27 arcgis.com robots exemption is DELETED. Every host obeys robots.txt. 9 Dec 2026 (owner): RFC 9309 is the only
+# robots rule: any 4xx robots.txt (401 / 403 / 429 too) = no rules = allowed, a 5xx or no answer = not this run; kpc_host_rules.py
+# holds no host lists any more (it still refuses anything that is not plain http(s)).
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kpc_host_rules as HR  # noqa: E402
 HR.install()   # Nov 11 (review package A): also every urllib redirect hop of this process goes through the host rules
@@ -87,9 +87,9 @@ def robots_ok(u):
             with urllib.request.urlopen(urllib.request.Request(ru, headers={'User-Agent': UA}), timeout=15) as r: txt = r.read(512_000).decode('utf-8', 'replace')
             rp.parse(txt.splitlines()); ROBOTS[h] = rp
             ROBOTS_SAID[h] = ' | '.join(l.strip() for l in txt.splitlines() if l.strip() and not l.startswith('#'))[:160]
-        except urllib.error.HTTPError as e:   # Nov 10 (RFC 9309): 404 / 410 = no rules (allowed); 401 / 403 = a Disallow; anything else = not this run
-            ROBOTS[h] = None if e.code in (404, 410) else False
-            ROBOTS_SAID[h] = f'robots.txt answered {e.code}' + (' (no rules)' if e.code in (404, 410) else ' (counted as no)')
+        except urllib.error.HTTPError as e:   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: any 4xx = no rules (allowed); 5xx = not this run
+            ROBOTS[h] = None if 400 <= e.code < 500 else False
+            ROBOTS_SAID[h] = f'robots.txt answered {e.code}' + (' (no rules)' if 400 <= e.code < 500 else ' (not this run)')
         except Exception as e: ROBOTS[h] = False; ROBOTS_SAID[h] = 'robots.txt not read (' + str(e)[:30] + '): nothing fetched this run'  # noqa: BLE001
     rp = ROBOTS[h]
     if rp is False: ok = False

@@ -156,9 +156,8 @@ def robots_rkey(u):
 
 
 def _load_docs_robots(u, rk):
-    """Read robots.txt for this scheme+host. 200 = its rules; 404/410 and other 4xx except
-    429 = no rules (RFC 9309); 429, 5xx, a time-out, or no connection = unreadable: nothing
-    is fetched from this host this run (not treated as permission)."""
+    """Read robots.txt for this scheme+host. 200 = its rules; any 4xx (429 too) = no rules (RFC 9309; 9 Dec 2026 (owner): RFC 9309
+    is the only robots rule); 5xx, a time-out, or no connection = unreadable: nothing is fetched from this host this run."""
     pu = urllib.parse.urlparse(u)
     ru = f'{pu.scheme or "https"}://{pu.netloc}/robots.txt'
     try:
@@ -170,7 +169,7 @@ def _load_docs_robots(u, rk):
         ROBOTS[rk] = False
         ROBOTS_SAID[rk] = 'robots.txt unreadable (' + str(e)[:40] + ')'
         return
-    if st in (404, 410) or (isinstance(st, int) and 400 <= st < 500 and st != 429):
+    if st in (404, 410) or (isinstance(st, int) and 400 <= st < 500):   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (429 too)
         ROBOTS[rk] = None   # no file, or unavailable = no rules
         ROBOTS_SAID[rk] = f'no robots.txt ({st})' if st not in (404, 410) else 'no robots.txt'
         return
@@ -180,7 +179,7 @@ def _load_docs_robots(u, rk):
         return
     try:
         if len(raw) > kpc_manners.ROBOTS_MAX:
-            raise ValueError('robots.txt too long')
+            raw = raw[:kpc_manners.ROBOTS_MAX]   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (read up to the cap, RFC 9309 2.5)
         txt = raw.decode('utf-8', 'replace')
         ROBOTS[rk] = kpc_manners.parse_robots(txt)
         ROBOTS_SAID[rk] = ' | '.join(l.strip() for l in txt.splitlines() if l.strip() and not l.startswith('#'))[:160]

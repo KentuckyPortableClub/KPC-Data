@@ -13,17 +13,22 @@ www.arcgis.com, hub.arcgis.com and agency servers are not caught (they follow ro
 22 Nov 2026 (owner: "We can read arcgis"): inside the store KEEPER's own jobs only (KPC_KEEPER_HOST_RULES=owner-2026-11-15, set by
 KPC-Store), services*.arcgis.com and apps.fs.usda.gov may be read, as the owner ruled on 15 Nov for the keeper: slowly, robots.txt
 first. The never-contact hosts stay never-contact, and hosts added through KPC_SAVED_ONLY_HOSTS stay saved-copies only.
+9 Dec 2026 (owner): RFC 9309 is the only robots rule. The never-contact list, the services*.arcgis.com rule and the saved-copy-only
+list (DEFAULT_SAVED_ONLY and KPC_SAVED_ONLY_HOSTS) are EMPTY: every plain http(s) host is allowed here and robots.txt decides. The
+keeper exception (KPC_KEEPER_HOST_RULES) is kept by name only; with the lists empty it changes nothing.
 Standard library only, no state.
 """
 import os, re, urllib.error, urllib.parse, urllib.request
 
-NEVER_CONTACT = [('services.arcgis.com', '/33TOOklri9xpic7U'), ('ncnhde.natureserve.org', '')]
-ARCGIS_SERVICES_HOST_RE = re.compile(r'^services(?:\d+|-[a-z0-9]+)?\.arcgis\.com$')
-DEFAULT_SAVED_ONLY = 'services.arcgis.com,services1.arcgis.com,apps.fs.usda.gov'
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule (was: never contact services.arcgis.com/33TOOklri9xpic7U + ncnhde.natureserve.org;
+# services*.arcgis.com no live read; saved copies only for services.arcgis.com, services1.arcgis.com, apps.fs.usda.gov)
+NEVER_CONTACT = []
+ARCGIS_SERVICES_HOST_RE = re.compile(r'(?!x)x')   # matches no host
+DEFAULT_SAVED_ONLY = ''
 
 
 def saved_only_hosts():
-    return {h.strip().lower().rstrip('.') for h in (DEFAULT_SAVED_ONLY + ',' + (os.environ.get('KPC_SAVED_ONLY_HOSTS') or '')).split(',') if h.strip()}
+    return set()   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (KPC_SAVED_ONLY_HOSTS is no longer read)
 
 
 def parts(url):
@@ -64,7 +69,7 @@ def host_ok(url):
         if host == h and path.lower().startswith(p.lower()): return False, f'never contact {h}{p}'
     keeper = keeper_run()   # 22 Nov (owner: "We can read arcgis"): the keeper reads these hosts politely; robots.txt still decides
     if is_arcgis_services_host(host) and not keeper: return False, f'{host}: services*.arcgis.com, saved copies only (no live read, robots.txt included)'
-    extra = {h.strip().lower().rstrip('.') for h in (os.environ.get('KPC_SAVED_ONLY_HOSTS') or '').split(',') if h.strip()}
+    extra = set()   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (KPC_SAVED_ONLY_HOSTS is no longer read)
     if host in saved_only_hosts() and not (keeper and host not in extra and (is_arcgis_services_host(host) or host in KEEPER_HOSTS)):
         return False, f'{host}: saved copies only, no live read'
     return True, ''

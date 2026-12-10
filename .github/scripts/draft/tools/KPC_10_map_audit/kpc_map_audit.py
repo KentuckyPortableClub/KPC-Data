@@ -121,11 +121,13 @@ class Http:
                     if r.status_code == 200 and "html" not in r.headers.get("content-type", "").lower():
                         rp = RobotFileParser()
                         rp.parse(r.text.splitlines())
+                    elif r.status_code >= 500:
+                        rp = False   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: 5xx = not this run
                 except requests.RequestException:
-                    rp = None   # no robots file we can read = allowed (RFC 9309)
+                    rp = False   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: no answer = not this run (was: allowed)
             self.robots[base] = rp
         rp = self.robots[base]
-        return rp is None or rp.can_fetch(UA, url)
+        return rp is None or (rp is not False and rp.can_fetch(UA, url))
 
     @staticmethod
     def _key(url: str, params) -> str:
