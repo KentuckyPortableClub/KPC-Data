@@ -874,7 +874,7 @@ def web_rules_selftest():
             w.get_json(u, {'f': 'json'}, cache=False); problems.append('a 403 did not raise')
         except RuntimeError as e:
             if 'BLOCKED' not in str(e) or '403 Forbidden on https://blocked.example.gov/' not in str(e): problems.append(f'403 reason missing: {e}')
-    if len(calls) != 1: problems.append(f'a 403 host was asked {len(calls)} times (robots.txt, then nothing more)')
+    if len(calls) != 2: problems.append(f'a 403 host was asked {len(calls)} times (robots.txt, one data request, then nothing more)')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (the robots 403 = no rules; the data 403 = blocked)
     if not w.blocked.get('blocked.example.gov', '').startswith('403 Forbidden on '): problems.append(f'host not marked blocked: {w.blocked}')
     return problems
 

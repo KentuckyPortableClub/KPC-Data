@@ -9,6 +9,9 @@ blocked source is VISIBLE, never quiet fresh data.
   * world harvester installs the host rules (redirect hops too); the GIS hunter says BLOCKED, not 'no answer'; no stale 'ArcGIS REST
     exempt' text is left in the hunters' docs and no code reads KPC_ARCGIS_ROBOTS_EXEMPT.
 Every real connection is blocked in this process (socket level) and counted: the count must stay 0.
+9 Dec 2026 (owner): RFC 9309 is the only robots rule: services*.arcgis.com is an ordinary host now: the closures feeds, the GIS
+hunter and the nov7 converter no longer call it BLOCKED (checked through stubs, no request); the guard still refuses an address
+that is not plain http(s).
 Run: python3 -B tests/test_hostguard_pkg_a_nov11.py"""
 import importlib.util, io, json, os, pathlib, re, socket, subprocess, sys, tempfile, contextlib
 import yaml
@@ -117,7 +120,7 @@ check(not any('data/intake/phonebook' in l for l in live), 'phone book workflow:
 os.environ.update({'OFFLINE': '1', 'OUT': str(tmp / 'closures'), 'LINKS': str(tmp / 'nolinks'), 'BROWSER': '0'})
 CB = load_mod('kpc_closures_bot', S / 'kpc_closures_bot.py')
 blocked = {sid for sid in CB.FEED_URLS if CB.feed_blocked(sid)}
-check(blocked == {'ca-parks', 'wi-dnr', 'fl-parks', 'mt-fwp', 'nj-parks'}, f'closures: exactly the five services*.arcgis.com feeds are blocked ({sorted(blocked)})')
+check(blocked == set(), f'closures: no feed is blocked now (the five services*.arcgis.com feeds are ordinary) ({sorted(blocked)})')   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule
 calls = []
 
 
@@ -138,26 +141,28 @@ with contextlib.redirect_stdout(buf):
 log = buf.getvalue()
 d = json.load(open(tmp / 'closures' / 'US-CA.json'))
 s = (d.get('sources') or {}).get('ca-parks') or {}
-check(not [u for u in calls if 'arcgis.com' in u], f'closures: the blocked CA feed is never asked, not even through Manners ({[u for u in calls if "arcgis" in u][:2]})')
-check(s.get('blocked') is True and s.get('ok') is False and 'STALE since 2026-10-20' in s.get('why', ''), f'closures: the CA source says blocked + STALE since its last good read ({s.get("why")})')
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: the CA feed is ordinary now: in this OFFLINE run it is simply not read (like every source), not blocked
+check(not calls, f'closures: an offline run asks nothing ({calls[:2]})')
+check(not s.get('blocked') and s.get('ok') is False and s.get('why') == 'offline' and s.get('last_ok') == '2026-10-20', f'closures: the CA source is now ordinary: not read this run (offline), not blocked ({s.get("why")})')
 kept = [it for it in d.get('items', []) if it.get('src') == 'ca-parks']
-check(kept and all('STALE since 2026-10-20' in (it.get('stale') or '') for it in kept), 'closures: the kept CA item is marked stale, never carried as current')
-check('STALE since 2026-10-20' in log, 'closures: the log says STALE since')
+check(kept and kept[0]['details'] == old_item['details'] and not kept[0].get('stale'), 'closures: the CA item is kept as it was (a source not read this run keeps its list)')
+check('STALE since' not in log and 'blocked' not in log.lower(), 'closures: the log calls no source blocked or STALE')
 check(len(TRIES) == n0, 'closures: zero connection attempts')
 
 # ---------------------------------------------------------------- world harvester, GIS hunter, stale exemption text
 r = subprocess.run([sys.executable, '-B', '-c', "import sys, socket, urllib.request; sys.path.insert(0, sys.argv[1]); "
                     "socket.getaddrinfo = socket.create_connection = lambda *a, **k: (_ for _ in ()).throw(SystemExit('NETWORK TRIED')); "
                     "import kpc_world_harvest\n"
-                    "try: urllib.request.urlopen('https://services9.arcgis.com/robots.txt', timeout=2); print('NOT REFUSED')\n"
+                    "try: urllib.request.urlopen('ftp://services9.arcgis.com/robots.txt', timeout=2); print('NOT REFUSED')\n"   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (a non-http(s) address; services9 is ordinary)
                     "except Exception as e: print('REFUSED', type(e).__name__)", str(S)], capture_output=True, text=True, cwd=str(tmp), timeout=120)
-check('REFUSED HostRefused' in r.stdout, f'world harvester: importing it installs the host rules (a services9 robots.txt is refused, no request) {r.stdout.strip()[-80:]} {r.stderr.strip()[-200:]}')
+check('REFUSED HostRefused' in r.stdout, f'world harvester: importing it installs the host rules (a non-http(s) address is refused, no request) {r.stdout.strip()[-80:]} {r.stderr.strip()[-200:]}')
 os.environ['LINKS'] = str(tmp / 'nolinks')
 try:
     G = load_mod('kpc_gis_hunter', S / 'kpc_gis_hunter.py')
+    G.M = SpyM(); calls.clear()   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule: services1 is ordinary now; the stub answers 'offline' (no request)
     try: G.arc('https://services1.arcgis.com/abc/arcgis/rest/services/Parks/FeatureServer/0', {'where': '1=1'}); msg = 'no error'
     except RuntimeError as e: msg = str(e)
-    check(msg.startswith('BLOCKED') and len(TRIES) == n0, f'GIS hunter: a services1 layer is BLOCKED (not "no answer"), zero requests ({msg[:70]})')
+    check(not msg.startswith('BLOCKED') and any('services1.arcgis.com' in u for u in calls) and len(TRIES) == n0, f'GIS hunter: a services1 layer is now ordinary (asked through Manners, not BLOCKED), zero connections ({msg[:70]})')
 except Exception as e: check(False, f'GIS hunter import: {type(e).__name__}: {e}')
 for f in ('kpc_gis_hunter.py', 'kpc_detective_bot.py', 'kpc_intake_bot.py'):
     t = (S / f).read_text(encoding='utf-8')
@@ -174,13 +179,11 @@ try:
         if not getattr(_ra.HTTPAdapter.send, '_pkg_a', False) else _ra.HTTPAdapter.send
     for u in ('https://services3.arcgis.com/abc/arcgis/rest/services/T/FeatureServer/0/query?where=1%3D1',
               'https://apps.fs.usda.gov/arcx/rest/services/EDW/EDW_TrailNFSPublish_01/MapServer/0'):
-        try: CV.polite_get(u); r = 'asked'
-        except RuntimeError as e: r = str(e)
-        check(r.startswith('BLOCKED host') and not sent and not CV._robots and len(TRIES) == n0,
-              f'nov7 converter: {u.split("/")[2]} is BLOCKED before any request, robots.txt included ({r[:50]})')
-    try: import requests; requests.get('https://services1.arcgis.com/robots.txt', timeout=2); r = 'asked'
+        check(not CV._blocked(u) and not sent and len(TRIES) == n0,   # 9 Dec 2026 (owner): RFC 9309 is the only robots rule (checked without a request)
+              f'nov7 converter: {u.split("/")[2]} is now ordinary (not BLOCKED by host; robots.txt decides)')
+    try: import requests, types; requests.adapters.HTTPAdapter().send(types.SimpleNamespace(url='ftp://services1.arcgis.com/robots.txt')); r = 'asked'
     except Exception as e: r = type(e).__name__  # noqa: BLE001
-    check('Refused' in r and len(TRIES) == n0, f'nov7 converter: importing it installs the host rules for requests too ({r})')
+    check('Refused' in r and len(TRIES) == n0, f'nov7 converter: importing it installs the host rules for requests too (a non-http(s) address is refused) ({r})')
 except ImportError as e: check(False, f'nov7 converter import: {e}')
 check(len(TRIES) == 0, f'the whole test made zero connection attempts ({len(TRIES)})')
 print('ALL PASS' if ok else 'SOME FAILED')

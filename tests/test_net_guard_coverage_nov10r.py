@@ -47,15 +47,19 @@ check(f'every tool that loads kpc_host_rules installs it or calls host_ok ({weak
 sys.path.insert(0, str(S))
 import kpc_host_rules as HR
 HR.install(); HR.install()
-for u in ('https://services3.arcgis.com/robots.txt', 'https://apps.fs.usda.gov/x', 'ftp://example.org/x'):
+# 9 Dec 2026 (owner): RFC 9309 is the only robots rule: services*.arcgis.com and apps.fs.usda.gov are ordinary hosts now (checked without a request);
+# the installer still refuses an address that is not plain http(s)
+for u in ('https://services3.arcgis.com/robots.txt', 'https://apps.fs.usda.gov/x'):
+    check(f'host_ok: {u} is now ordinary', HR.host_ok(u)[0])
+for u in ('ftp://example.org/x',):
     try: urllib.request.urlopen(u, timeout=1); r = False
     except HR.HostRefused: r = True
     check(f'install(): urlopen refuses {u} before any request', r)
 try:
-    import requests
-    try: requests.get('https://services1.arcgis.com/x', timeout=1); r = False
+    import requests, types
+    try: requests.adapters.HTTPAdapter().send(types.SimpleNamespace(url='ftp://example.org/x')); r = False
     except HR.HostRefused: r = True
-    check('install(): requests refuses a services*.arcgis.com host before any request', r)
+    check('install(): requests refuses an address that is not plain http(s) before any request (was: a services*.arcgis.com host)', r)
 except ImportError: print('NOTE: requests not installed here')
 # https -> http redirect hops are refused (urllib and requests), offline
 import email.message, io

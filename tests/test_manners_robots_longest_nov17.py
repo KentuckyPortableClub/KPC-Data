@@ -60,10 +60,10 @@ check(K.robots_allowed(rp, UA, 'https://ex.test/a/b/x') is True,
 check(K.robots_allowed(rp, UA, 'https://ex.test/a/x') is False,
       'Disallow: /a still refuses a shorter path')
 
-# --- equal length: Disallow wins
+# --- equal length: Allow wins (9 Dec 2026 (owner): RFC 9309 is the only robots rule; was: Disallow wins)
 rp = rules('User-agent: *\nAllow: /a\nDisallow: /a\n')
-check(K.robots_allowed(rp, UA, 'https://ex.test/a/x') is False,
-      'at the same path length, Disallow wins')
+check(K.robots_allowed(rp, UA, 'https://ex.test/a/x') is True,
+      'at the same path length, Allow wins')
 
 # --- Allow: /parks after Disallow: /  (order that first-match would get wrong)
 rp = rules('User-agent: *\nDisallow: /\nAllow: /parks\nDisallow: /parks/guides/\n')
@@ -231,22 +231,23 @@ rp = rules(b'\xef\xbb\xbfUser-agent: *\r\nDisallow: /private\r\n')
 check(K.robots_allowed(rp, UA, 'https://ex.test/private/x') is False,
       'UTF-8 BOM bytes plus CRLF still apply Disallow: /private')
 
-# --- self-audit: a very long file or a NUL is a parse error (do not fetch)
-# A file over ROBOTS_MAX must not be silently truncated: a Disallow past the cap would fail open.
-long_err = None
+# --- self-audit: 9 Dec 2026 (owner): RFC 9309 is the only robots rule: a very long file is read up to ROBOTS_MAX (RFC 9309 2.5) and a file with a NUL
+# is not a robots file = no rules (both were a parse error = do not fetch)
+long_err, long_rp = None, None
 try:
-    K.parse_robots('User-agent: *\nDisallow: /\n' + '#' * (K.ROBOTS_MAX + 1))
+    long_rp = K.parse_robots('User-agent: *\nDisallow: /\n' + '#' * (K.ROBOTS_MAX + 1))
 except Exception as e:  # noqa: BLE001
     long_err = e
-check(long_err is not None, f'a robots.txt longer than ROBOTS_MAX is a parse error (got {long_err!r})')
-nul_err = None
+check(long_err is None and K.robots_allowed(long_rp, UA, 'https://ex.test/x') is False,
+      f'a robots.txt longer than ROBOTS_MAX is read up to the cap: its Disallow: / applies (got {long_err!r})')
+nul_err, nul_rp = None, None
 try:
-    K.parse_robots('User-agent: *\nDisallow: /\n\x00')
+    nul_rp = K.parse_robots('User-agent: *\nDisallow: /\n\x00')
 except Exception as e:  # noqa: BLE001
     nul_err = e
-check(nul_err is not None, f'a robots.txt with a NUL is a parse error (got {nul_err!r})')
+check(nul_err is None and K.robots_allowed(nul_rp, UA, 'https://ex.test/x') is True, f'a robots.txt with a NUL is not a robots file = no rules (got {nul_err!r})')
 
-# Through Manners: an oversized robots.txt is unreadable, so the page is not fetched
+# Through Manners: an oversized robots.txt is read up to the cap (9 Dec 2026 (owner): RFC 9309 is the only robots rule): its Disallow: /secret applies, /ok.htm is fetched
 class Hlong(http.server.BaseHTTPRequestHandler):
     def log_message(self, *a):
         pass
@@ -265,9 +266,9 @@ threading.Thread(target=sl.serve_forever, daemon=True).start()
 basel = f'http://127.0.0.1:{sl.server_address[1]}'
 Ml = K.Manners('too-long robots test'); Ml.gap = 0.0
 st_long, _, body_long, _ = Ml.get(basel + '/ok.htm')
-check(st_long == 'robots-unreadable', f'oversized robots.txt through get() is robots-unreadable (got {st_long!r})')
-check(body_long == b'' and hits.get(('long', '/ok.htm'), 0) == 0,
-      'an oversized robots.txt does not fail open: the page was not fetched')
+check(st_long == 200, f'oversized robots.txt through get() is read up to the cap: an allowed page is fetched (got {st_long!r})')
+check(body_long == b'should-not-be-read' and hits.get(('long', '/ok.htm'), 0) == 1 and Ml.robots_ok(basel + '/secret') is False,
+      'an oversized robots.txt: the page was fetched once, and the Disallow: /secret inside the cap still refuses /secret')
 sl.shutdown()
 
 s.shutdown(); s2.shutdown()
