@@ -461,10 +461,10 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM BOT closures super-bot (2026-12-09): FAILED its gate: US-KY — 12 of 27 of Kentucky's own reader's items found here on the same park (44%); 48 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48227778985)
 - FROM BOT closures super-bot (2026-12-10): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48467466779)
 - FROM BOT closures super-bot (2026-12-11): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48710047777)
-- FROM WAITING ROOM (held since 2026-11-20, 21 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
-- FROM WAITING ROOM (held since 2026-12-04, 7 days): trails data/trails/US-13182.json held: F-T3 length 12 -> 76 km (outside -25% / +50%)
-- FROM WAITING ROOM (held since 2026-11-08, 33 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
-- FROM WAITING ROOM (held since 2026-12-04, 7 days): trails data/trails/US-5718.json held: F-T3 length 107 -> 190 km (outside -25% / +50%)
-- FROM WAITING ROOM (held since 2026-12-04, 7 days): trails data/trails/state-report.json held: F-T1 the line has no points
-- FROM WAITING ROOM (held since 2026-11-10, 31 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
-- FROM WAITING ROOM (held since 2026-11-10, 31 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
+- FROM WAITING ROOM (held since 2026-11-20, 22 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
+- FROM WAITING ROOM (held since 2026-12-04, 8 days): trails data/trails/US-13182.json held: F-T3 length 12 -> 76 km (outside -25% / +50%)
+- FROM WAITING ROOM (held since 2026-11-08, 34 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
+- FROM WAITING ROOM (held since 2026-12-04, 8 days): trails data/trails/US-5718.json held: F-T3 length 107 -> 190 km (outside -25% / +50%)
+- FROM WAITING ROOM (held since 2026-12-04, 8 days): trails data/trails/state-report.json held: F-T1 the line has no points
+- FROM WAITING ROOM (held since 2026-11-10, 32 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
+- FROM WAITING ROOM (held since 2026-11-10, 32 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
