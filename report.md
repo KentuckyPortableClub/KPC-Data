@@ -1,0 +1,63 @@
+# kpc_gpspacks run report (2026-12-12)
+
+ℹ️ Maps and park info are a planning aid, not a guarantee. Always check the official agency map and rules before you go.
+
+Run time 5.1 s. Areas left for the next run: none.
+
+## Areas
+
+- US-AK: skipped (done in an earlier run and inputs unchanged)
+- US-AL: skipped (done in an earlier run and inputs unchanged)
+- US-AR: skipped (done in an earlier run and inputs unchanged)
+- US-AZ: skipped (done in an earlier run and inputs unchanged)
+- US-CA: skipped (done in an earlier run and inputs unchanged)
+- US-CO: skipped (done in an earlier run and inputs unchanged)
+- US-CT: skipped (done in an earlier run and inputs unchanged)
+- US-DC: skipped (done in an earlier run and inputs unchanged)
+- US-DE: skipped (done in an earlier run and inputs unchanged)
+- US-FL: skipped (done in an earlier run and inputs unchanged)
+- US-GA: skipped (done in an earlier run and inputs unchanged)
+- US-HI: skipped (done in an earlier run and inputs unchanged)
+- US-IA: skipped (done in an earlier run and inputs unchanged)
+- US-ID: skipped (done in an earlier run and inputs unchanged)
+- US-IL: skipped (done in an earlier run and inputs unchanged)
+- US-IN: skipped (done in an earlier run and inputs unchanged)
+- US-KS: skipped (done in an earlier run and inputs unchanged)
+- US-KY: 195 parks (190 official outline, 0 approximate, 5 pin only), 1683 access points, 0 trail lines, 0 2-fer spots; largest outline 1998 points; 1 GPX file(s); `data/gps/US-KY.gpx.zip` 475 KB, `data/gps/US-KY.kml.zip` 426 KB
+- US-LA: skipped (done in an earlier run and inputs unchanged)
+- US-MA: skipped (done in an earlier run and inputs unchanged)
+- US-MD: skipped (done in an earlier run and inputs unchanged)
+- US-ME: skipped (done in an earlier run and inputs unchanged)
+- US-MI: skipped (done in an earlier run and inputs unchanged)
+- US-MN: skipped (done in an earlier run and inputs unchanged)
+- US-MO: skipped (done in an earlier run and inputs unchanged)
+- US-MS: skipped (done in an earlier run and inputs unchanged)
+- US-MT: skipped (done in an earlier run and inputs unchanged)
+- US-NC: skipped (done in an earlier run and inputs unchanged)
+- US-ND: skipped (done in an earlier run and inputs unchanged)
+- US-NE: skipped (done in an earlier run and inputs unchanged)
+- US-NH: skipped (done in an earlier run and inputs unchanged)
+- US-NJ: skipped (done in an earlier run and inputs unchanged)
+- US-NM: skipped (done in an earlier run and inputs unchanged)
+- US-NV: skipped (done in an earlier run and inputs unchanged)
+- US-NY: skipped (done in an earlier run and inputs unchanged)
+- US-OH: skipped (done in an earlier run and inputs unchanged)
+- US-OK: skipped (done in an earlier run and inputs unchanged)
+- US-OR: skipped (done in an earlier run and inputs unchanged)
+- US-PA: skipped (done in an earlier run and inputs unchanged)
+- US-RI: skipped (done in an earlier run and inputs unchanged)
+- US-SC: skipped (done in an earlier run and inputs unchanged)
+- US-SD: skipped (done in an earlier run and inputs unchanged)
+- US-TN: skipped (done in an earlier run and inputs unchanged)
+- US-TX: skipped (done in an earlier run and inputs unchanged)
+- US-UT: skipped (done in an earlier run and inputs unchanged)
+- US-VA: skipped (done in an earlier run and inputs unchanged)
+- US-VT: skipped (done in an earlier run and inputs unchanged)
+- US-WA: skipped (done in an earlier run and inputs unchanged)
+- US-WI: skipped (done in an earlier run and inputs unchanged)
+- US-WV: skipped (done in an earlier run and inputs unchanged)
+- US-WY: skipped (done in an earlier run and inputs unchanged)
+
+## Problems (each item left out or changed, with the reason)
+
+- none
