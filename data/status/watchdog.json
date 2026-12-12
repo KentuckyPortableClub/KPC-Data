@@ -83,8 +83,13 @@
   "kpc-copy-from-links.yml|2026-12-11T22:11:00+00:00": "2026-12-11T23:15+00:00 started",
   "kpc-copy-from-links.yml|2026-12-12T01:11:00+00:00": "2026-12-12T01:45+00:00 started",
   "kpc-closures.yml|2026-12-12T01:38:00+00:00": "2026-12-12T04:15+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-12T06:11:00+00:00": "2026-12-12T06:45+00:00 started"
+  "kpc-copy-from-links.yml|2026-12-12T06:11:00+00:00": "2026-12-12T06:45+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-12T11:11:00+00:00": "2026-12-12T11:45+00:00 started",
+  "kpc-waiting-room.yml|2026-12-12T11:13:00+00:00": "2026-12-12T11:45+00:00 started"
  },
- "last": "2026-12-12T09:28+00:00",
- "last_restarted": []
+ "last": "2026-12-12T11:45+00:00",
+ "last_restarted": [
+  "kpc-copy-from-links.yml (missed Dec 12 11:11 UTC)",
+  "kpc-waiting-room.yml (missed Dec 12 11:13 UTC)"
+ ]
 }
