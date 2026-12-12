@@ -469,3 +469,4 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM WAITING ROOM (held since 2026-11-10, 32 days): truth data/truth/US-UT.json held: F-R2 6 OFF rows share the size 2,200,000.0 ac
 - FROM WAITING ROOM (held since 2026-11-10, 32 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
 - FROM WAITING ROOM HEALTH (2026-12-12): RED: 39 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)
+- FROM BOT closures super-bot (2026-12-12): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/48929743762)
