@@ -90,10 +90,13 @@
   "kpc-storage.yml|2026-12-13T09:06:00+00:00": "2026-12-13T12:06+00:00 started",
   "kpc-waiting-room.yml|2026-12-13T11:13:00+00:00": "2026-12-13T12:06+00:00 started",
   "kpc-wwff-dir.yml|2026-12-13T09:24:00+00:00": "2026-12-13T12:06+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-13T13:11:00+00:00": "2026-12-13T13:46+00:00 started"
+  "kpc-copy-from-links.yml|2026-12-13T13:11:00+00:00": "2026-12-13T13:46+00:00 started",
+  "kpc-closures.yml|2026-12-13T13:38:00+00:00": "2026-12-13T15:53+00:00 started",
+  "kpc-youtube-comments.yml|2026-12-13T13:36:00+00:00": "2026-12-13T15:53+00:00 skipped (not restarted)"
  },
- "last": "2026-12-13T13:46+00:00",
+ "last": "2026-12-13T15:53+00:00",
  "last_restarted": [
-  "kpc-copy-from-links.yml (missed Dec 13 13:11 UTC)"
+  "kpc-closures.yml (missed Dec 13 13:38 UTC)",
+  "kpc-youtube-comments.yml (missed Dec 13 13:36 UTC, NOT restarted: its next scheduled run catches up)"
  ]
 }
