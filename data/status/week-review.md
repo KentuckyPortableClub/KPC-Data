@@ -1,4 +1,4 @@
-# The week in numbers (2026-12-05 -> 2026-12-12)
+# The week in numbers (2026-12-06 -> 2026-12-13)
 
 For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snapshots in week-numbers.json.
 
@@ -6,7 +6,7 @@ For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snaps
 
 | key | official | approximate | pin | official change this week |
 |---|---|---|---|---|
-| US | 11,492 | 288 | 1,533 | +195 |
+| US | 11,492 | 288 | 1,533 | +0 |
 | Canada | 4,348 | 39 | 1,513 | +0 |
 | World | 28,666 | 0 | 17,333 | +0 |
 
