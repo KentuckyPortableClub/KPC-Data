@@ -465,15 +465,6 @@
    "net": true
   },
   {
-   "path": "data/wwff/FFF.json",
-   "kind": "wwff",
-   "why": [],
-   "notes": [],
-   "verdict": "PASS",
-   "fp": "999faedbaf1dcf18",
-   "net": false
-  },
-  {
    "path": "data/wwff/HLFF.json",
    "kind": "wwff",
    "why": [],
@@ -488,8 +479,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "a05dfc1c6812855c",
-   "net": false
+   "fp": "3e4a26adef5e3440",
+   "net": true
   },
   {
    "path": "data/wwff/OEFF.json",
@@ -501,22 +492,13 @@
    "net": true
   },
   {
-   "path": "data/wwff/OKFF.json",
-   "kind": "wwff",
-   "why": [],
-   "notes": [],
-   "verdict": "PASS",
-   "fp": "05cf9823c3da3c0d",
-   "net": false
-  },
-  {
    "path": "data/wwff/OMFF.json",
    "kind": "wwff",
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "ce7f3e2f77d60cf4",
-   "net": false
+   "fp": "6b4ec6c2fdb37a5c",
+   "net": true
   },
   {
    "path": "data/wwff/ONFF.json",
@@ -560,8 +542,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "e04cafc954ee64fd",
-   "net": false
+   "fp": "169df9c50643ac1b",
+   "net": true
   },
   {
    "path": "data/wwff/VEFF.json",
@@ -580,6 +562,24 @@
    "verdict": "PASS",
    "fp": "4d9e3b52ead4a881",
    "net": true
+  },
+  {
+   "path": "data/wwff/FFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "999faedbaf1dcf18",
+   "net": false
+  },
+  {
+   "path": "data/wwff/OKFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "05cf9823c3da3c0d",
+   "net": false
   }
  ]
 }
