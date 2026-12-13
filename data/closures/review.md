@@ -1,6 +1,6 @@
-# Closures super-bot: review (2026-12-12; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-13; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-12T14:17Z · requests 105 · pages 79 · PDFs 17 · sentences read 395 · unmatched 117 · look-alikes skipped 245 · sources failed 3
+Run: 2026-12-13T04:31Z · requests 105 · pages 79 · PDFs 17 · sentences read 395 · unmatched 117 · look-alikes skipped 245 · sources failed 3
 
 ## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here
 
@@ -10,7 +10,7 @@ Run: 2026-12-12T14:17Z · requests 105 · pages 79 · PDFs 17 · sentences read 
 - US-KY fs-gwj: HTTP 404 (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
 - US-KY ky-fs-dbnf: HTTP 404 (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-12T14:17)
+## US-KY (done, read 2026-12-13T04:31)
 whole 1 · part 0 · hunt 0 · seasonal 0 · note 58 · taken_down 9 · 0 banners
 
 Sources that failed (last items kept): ky-fs-dbnf (HTTP 404); fs-danielboone (HTTP 404); fs-gwj (HTTP 404)
