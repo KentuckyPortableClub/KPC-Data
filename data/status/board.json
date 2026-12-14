@@ -14,7 +14,7 @@
    "last_run": "2026-12-14",
    "made": "1068 audit rows not clean in 43 areas; waiting for audit 65, waiting for key 1",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49226486133",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49249656485",
    "waiting_on": "chat 11 / 12 (audit answers), chat 2 (fixes)"
   },
   "Cell coverage (FCC)": {
@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-14",
-   "made": "2 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 633 h (expected every 14 h or les); KPC-Data watchdog (Key bots)",
+   "made": "5 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 636 h (expected every 14 h or les); KPC-Data watchdog (Key bots); POTA spots to Discord (silent: no finished run in 4 h (expected every 3 h or less)); copy from KPC-Links (silent: no finished run in 4 h (exp",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49226486133",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49249656485",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,9 +1092,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-12-14",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49218173086",
+   "made": "2026-12-14 09:00 UTC: 4 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 14 08:11 UTC); kpc-gps-packs.yml (missed Dec 14 08:29 UTC); kpc-tile-index.yml (missed Dec 14 07:46 UTC); kpc-us-trails.yml (missed Dec 14 07:12 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49249656485",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1214,7 +1214,7 @@
    "last_run": "2026-12-14",
    "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49226486133",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49249656485",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
