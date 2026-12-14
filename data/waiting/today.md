@@ -2,7 +2,7 @@
 
 For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in data/waiting/approved.json; the nightly run lets it out.
 
-## Held files: 61 (US + Canada first, then North America, W1-W10, rest; oldest first inside)
+## Held files: 66 (US + Canada first, then North America, W1-W10, rest; oldest first inside)
 
 | since | days | file | last check | why |
 |---|---|---|---|---|
@@ -40,6 +40,11 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 | ? | ? | data/trails/US-13176.json | PASS |  |
 | ? | ? | data/trails/US-13179.json | PASS |  |
 | ? | ? | data/trails/US-2350.json | PASS |  |
+| ? | ? | data/trails/US-4239.json | PASS |  |
+| ? | ? | data/trails/US-4556.json | PASS |  |
+| ? | ? | data/trails/US-4559.json | RELEASE |  |
+| ? | ? | data/trails/US-4564.json | RELEASE |  |
+| ? | ? | data/trails/US-4567.json | PASS |  |
 | ? | ? | data/trails/US-8394.json | PASS |  |
 | ? | ? | data/trails/US-8395.json | PASS |  |
 | ? | ? | data/trails/US-8397.json | PASS |  |
@@ -47,12 +52,12 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 | ? | ? | data/us-key/US-KY.json | PASS |  |
 | 2026-11-20 | 24 | data/acres.json | HOLD | 1 rows without acres or a source (e.g. US-4564) |
 | 2026-12-04 | 10 | data/trails/state-report.json | HOLD | F-T1 the line has no points |
+| 2026-12-14 | 0 | data/world-key/AU.json | HOLD | F-O3 retired parks still outlined: AU-10173 |
 | ? | ? | data/cell/test-NV.json | PASS |  |
 | ? | ? | data/cell/test-VA.json | PASS |  |
 | ? | ? | data/trails/index-state.json | RELEASE |  |
 | ? | ? | data/trails/index.json | RELEASE |  |
 | ? | ? | data/us-key/index.json | RELEASE |  |
-| ? | ? | data/world-key/AU.json | PASS |  |
 | ? | ? | data/wwff/EAFF.json | PASS |  |
 | ? | ? | data/wwff/FFF.json | PASS |  |
 | ? | ? | data/wwff/HLFF.json | PASS |  |

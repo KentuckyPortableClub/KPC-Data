@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14T11:31Z",
+ "checked": "2026-12-14T14:01Z",
  "switched_on": false,
  "results": [
   {
@@ -330,7 +330,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "01c78c19769e0888",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/US-4556.json",
@@ -339,7 +339,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "5e7a9e03045ba20c",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/US-4559.json",
@@ -348,7 +348,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "7228fe0afc8fcb61",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/US-4564.json",
@@ -357,7 +357,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "fded5ce0ffeb3846",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/US-4567.json",
@@ -366,7 +366,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "f64183cdd5a5f3c9",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/US-5718.json",
@@ -431,7 +431,7 @@
    "notes": [],
    "verdict": "PASS",
    "fp": "c304272d03693019",
-   "net": false
+   "net": true
   },
   {
    "path": "data/trails/state-report.json",
@@ -494,9 +494,11 @@
   {
    "path": "data/world-key/AU.json",
    "kind": "key",
-   "why": [],
+   "why": [
+    "F-O3 retired parks still outlined: AU-10173"
+   ],
    "notes": [],
-   "verdict": "PASS",
+   "verdict": "HOLD",
    "fp": "90a445280ae56276",
    "net": true
   },
