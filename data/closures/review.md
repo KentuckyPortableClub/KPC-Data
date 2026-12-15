@@ -1,15 +1,15 @@
 # Closures super-bot: review (2026-12-15; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-15T02:32Z · requests 105 · pages 81 · PDFs 17 · sentences read 498 · unmatched 117 · look-alikes skipped 301 · sources failed 1
+Run: 2026-12-15T10:59Z · requests 105 · pages 81 · PDFs 17 · sentences read 498 · unmatched 117 · look-alikes skipped 301 · sources failed 1
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here
 
 ## Sources that failed this run
 
 - US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 
-## US-KY (done, read 2026-12-15T02:32)
-whole 1 · part 0 · hunt 0 · seasonal 0 · note 58 · taken_down 4 · 0 banners
+## US-KY (done, read 2026-12-15T10:59)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 54 · taken_down 9 · 0 banners
 
 Sources that failed (last items kept): fs-danielboone (HTTP 404)
 
@@ -47,7 +47,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 - Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 46 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 41 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
@@ -71,12 +71,9 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-0686 [note] "Big South Fork NRRA has announced the temporary closure of the historic Blue Heron Tipple Bridge, e
 - ONLY HERE: US-10124 [note] "This WMA is closed to the public during quota fox hunting field trials."
 - ONLY HERE: US-10153 [note] "The easternmost tract is currently closed to public use"
-- ONLY HERE: US-10159 [note] "Sugar Creek Trailhead and Redbird Crest Trail Sections 4, 5 and 6 will also be closed during operat
-- ONLY HERE: US-10159 [whole] "A portion of the Redbird Wildlife Management Area in Leslie County will be closed during planned pr
 - ONLY HERE: US-10170 [note] "This area is only open during the quota hunt on the second Saturday in December during odd-numbered
 - ONLY HERE: US-10171 [note] "This area is only open during the quota hunt on the second Saturday in December during even-numbere
 - ONLY HERE: US-1259 [note] "Parts of the park may be closed during the quota hunt Dec. 17-20 (archery/crossbow)."
-- ONLY HERE: US-1261 [note] "Parts of the park may be closed during the quota hunt Dec. 11-14."
 - ONLY HERE: US-1273 [note] "Barren River State Resort Park lodge is closed through spring of 2027."
 - ONLY HERE: US-1275 [note] "Buckhorn Lake Dam Ramp Access closed until Feb. 2027"
 - ONLY HERE: US-1277 [note] "Cumberland Falls State Resort Park lodge is closed through Spring/Summer of 2027 for renovation (ca
@@ -89,6 +86,9 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-3792 [note] "Wildlife Refuges will be closed from November 1, 2026 through March 15, 2027, seasonal wildlife ref
 - ONLY HERE: US-3793 [note] "Starting at the northwest city limits of Wickliffe in Ballard County to the middle of the Mississip
 - ONLY HERE: US-3793 [note] "The main unit is closed to unauthorized public access Oct. 15-Mar. 15"
+- ONLY HERE: US-3793 [note] "The hiking trail located in the no hunting tract off Loop Road, however, is closed Oct. 15-March 15
+- ONLY HERE: US-3808 [note] "Portions of the area are closed to all access Nov. 1-March 15."
+- ONLY HERE: US-3828 [note] "Persons entering the area for any purpose must obtain a Peabody WMA user permit ($15)."
 
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)
@@ -99,7 +99,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - US-10124 · ℹ️ Part closed (closed to non-hunters) 2027-09-09 – 2027-09-12: "The main tract of the management area is closed to public use Sept. 9-12, Sept. 23-26, 2026 and Feb. 24-27, 2027, except for those regi
 - US-10124 · ℹ️ Note: "This WMA is closed to the public during quota fox hunting field trials." (Kentucky Fish and Wildlife)
 - US-10153 · ℹ️ Part closed (easternmost tract): "The easternmost tract is currently closed to public use" (Kentucky Fish and Wildlife)
-- US-10159 · ℹ️ Part closed (Sugar Creek Trailhead and Redbird Crest Trail Sections 4, 5 and 6 will also be closed duri): "Sugar Creek Trailhead and Redbird Crest Trail Sections 4, 5 and 6 will also be closed duri
-- US-10159 · ⚠ CLOSED: "A portion of the Redbird Wildlife Management Area in Leslie County will be closed during planned prescribed burn operations on Tuesday, November 10, 2026." (Daniel Boone National Forest, 20
 - US-10170 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during odd-numbered years for mobility-impaired persons." (Kentucky Fish and Wildlife)
+- US-10171 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during even-numbered years for mobility-impaired persons.." (Kentucky Fish and Wildlife)
+- US-1259 · 🦌 Quota hunt: "Parts of the park may be closed during the quota hunt Dec. 17-20 (archery/crossbow)." (Kentucky Fish and Wildlife)
 
