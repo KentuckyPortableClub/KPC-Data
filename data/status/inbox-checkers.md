@@ -469,6 +469,7 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM BOT closures super-bot (2026-12-14): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 44 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49335731659)
 - FROM BOT closures super-bot (2026-12-15): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49447412174)
 - FROM BOT kpc_us_trails (2026-12-15): grade me: national trails data/trails/ — 145 national trails in the index, 39 rebuilt, 6 kept / failed · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49456394277)
+- FROM BOT closures super-bot (2026-12-15): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49524195397)
 - FROM WAITING ROOM (held since 2026-11-20, 25 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
 - FROM WAITING ROOM (held since 2026-12-04, 11 days): trails data/trails/US-13182.json held: F-T3 length 12 -> 76 km (outside -25% / +50%)
 - FROM WAITING ROOM (held since 2026-11-08, 37 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
@@ -478,4 +479,3 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM WAITING ROOM (held since 2026-11-10, 35 days): truth data/truth/US-WA.json held: F-R2 5 OFF rows share the size 564.0 ac · F-R3 69 of 115 sized parks are OFF (over half: a reading problem?)
 - FROM WAITING ROOM (held since 2026-12-14, 1 days): key data/world-key/AU.json held: F-O3 retired parks still outlined: AU-10173
 - FROM WAITING ROOM HEALTH (2026-12-15): RED: 55 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)
-- FROM BOT closures super-bot (2026-12-15): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49524195397)
