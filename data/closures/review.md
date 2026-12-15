@@ -1,21 +1,19 @@
-# Closures super-bot: review (2026-12-14; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-15; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-14T16:32Z · requests 105 · pages 79 · PDFs 17 · sentences read 395 · unmatched 117 · look-alikes skipped 245 · sources failed 3
+Run: 2026-12-15T02:32Z · requests 105 · pages 81 · PDFs 17 · sentences read 498 · unmatched 117 · look-alikes skipped 301 · sources failed 1
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 44 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 46 only here
 
 ## Sources that failed this run
 
 - US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
-- US-KY fs-gwj: HTTP 404 (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
-- US-KY ky-fs-dbnf: HTTP 404 (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-14T16:32)
-whole 1 · part 0 · hunt 0 · seasonal 0 · note 56 · taken_down 11 · 0 banners
+## US-KY (done, read 2026-12-15T02:32)
+whole 1 · part 0 · hunt 0 · seasonal 0 · note 58 · taken_down 4 · 0 banners
 
-Sources that failed (last items kept): ky-fs-dbnf (HTTP 404); fs-danielboone (HTTP 404); fs-gwj (HTTP 404)
+Sources that failed (last items kept): fs-danielboone (HTTP 404)
 
-Dropped as another state's place (multi-state forest): 2 notices
+Dropped as another state's place (multi-state forest): 35 notices
 
 Unmatched (two parks or none; for chat 11 to judge):
 - 1. Cave Run Lake [ky-fw-quota] · nearest park name: Mammoth Cave National Park (US-0050)
@@ -49,7 +47,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 - Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 44 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 46 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
