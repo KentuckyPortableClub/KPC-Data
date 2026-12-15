@@ -1,4 +1,4 @@
-# The week in numbers (2026-12-07 -> 2026-12-14)
+# The week in numbers (2026-12-08 -> 2026-12-15)
 
 For the weekly review (Fable, Nov 6). Made nightly by kpc_week_numbers.py; snapshots in week-numbers.json.
 

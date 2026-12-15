@@ -1,4 +1,4 @@
-# Waiting room: morning list (2026-12-14)
+# Waiting room: morning list (2026-12-15)
 
 For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in data/waiting/approved.json; the nightly run lets it out.
 
@@ -6,11 +6,11 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 
 | since | days | file | last check | why |
 |---|---|---|---|---|
-| 2026-11-08 | 36 | data/trails/US-13626.json | HOLD | F-T3 length 16 -> 114 km (outside -25% / +50%) |
-| 2026-11-10 | 34 | data/truth/US-UT.json | HOLD | F-R2 6 OFF rows share the size 2,200,000.0 ac |
-| 2026-11-10 | 34 | data/truth/US-WA.json | HOLD | F-R2 5 OFF rows share the size 564.0 ac; F-R3 69 of 115 sized parks are OFF (over half: a reading problem?) |
-| 2026-12-04 | 10 | data/trails/US-13182.json | HOLD | F-T3 length 12 -> 76 km (outside -25% / +50%) |
-| 2026-12-04 | 10 | data/trails/US-5718.json | HOLD | F-T3 length 107 -> 190 km (outside -25% / +50%) |
+| 2026-11-08 | 37 | data/trails/US-13626.json | HOLD | F-T3 length 16 -> 114 km (outside -25% / +50%) |
+| 2026-11-10 | 35 | data/truth/US-UT.json | HOLD | F-R2 6 OFF rows share the size 2,200,000.0 ac |
+| 2026-11-10 | 35 | data/truth/US-WA.json | HOLD | F-R2 5 OFF rows share the size 564.0 ac; F-R3 69 of 115 sized parks are OFF (over half: a reading problem?) |
+| 2026-12-04 | 11 | data/trails/US-13182.json | HOLD | F-T3 length 12 -> 76 km (outside -25% / +50%) |
+| 2026-12-04 | 11 | data/trails/US-5718.json | HOLD | F-T3 length 107 -> 190 km (outside -25% / +50%) |
 | ? | ? | data/campinfo/US-CO.json | PASS |  |
 | ? | ? | data/campinfo/US-GA.json | PASS |  |
 | ? | ? | data/campinfo/US-WV.json | PASS |  |
@@ -50,9 +50,9 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 | ? | ? | data/trails/US-8397.json | PASS |  |
 | ? | ? | data/trails/US-8398.json | PASS |  |
 | ? | ? | data/us-key/US-KY.json | PASS |  |
-| 2026-11-20 | 24 | data/acres.json | HOLD | 1 rows without acres or a source (e.g. US-4564) |
-| 2026-12-04 | 10 | data/trails/state-report.json | HOLD | F-T1 the line has no points |
-| 2026-12-14 | 0 | data/world-key/AU.json | HOLD | F-O3 retired parks still outlined: AU-10173 |
+| 2026-11-20 | 25 | data/acres.json | HOLD | 1 rows without acres or a source (e.g. US-4564) |
+| 2026-12-04 | 11 | data/trails/state-report.json | HOLD | F-T1 the line has no points |
+| 2026-12-14 | 1 | data/world-key/AU.json | HOLD | F-O3 retired parks still outlined: AU-10173 |
 | ? | ? | data/cell/test-NV.json | PASS |  |
 | ? | ? | data/cell/test-VA.json | PASS |  |
 | ? | ? | data/trails/index-state.json | RELEASE |  |
