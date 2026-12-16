@@ -2,7 +2,7 @@
 
 For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in data/waiting/approved.json; the nightly run lets it out.
 
-## Held files: 66 (US + Canada first, then North America, W1-W10, rest; oldest first inside)
+## Held files: 77 (US + Canada first, then North America, W1-W10, rest; oldest first inside)
 
 | since | days | file | last check | why |
 |---|---|---|---|---|
@@ -15,25 +15,36 @@ For chat 11. Held = checked, not live. Release = your YES (+ chat 2 recheck) in 
 | ? | ? | data/campinfo/US-GA.json | PASS |  |
 | ? | ? | data/campinfo/US-WV.json | PASS |  |
 | ? | ? | data/campstate/US-AK.json | PASS |  |
+| ? | ? | data/campstate/US-AR.json | PASS |  |
 | ? | ? | data/campstate/US-AZ.json | PASS |  |
+| ? | ? | data/campstate/US-CA.json | RELEASE |  |
 | ? | ? | data/campstate/US-CO.json | PASS |  |
 | ? | ? | data/campstate/US-FL.json | PASS |  |
+| ? | ? | data/campstate/US-GA.json | PASS |  |
 | ? | ? | data/campstate/US-HI.json | PASS |  |
 | ? | ? | data/campstate/US-IA.json | PASS |  |
+| ? | ? | data/campstate/US-ID.json | PASS |  |
 | ? | ? | data/campstate/US-IN.json | PASS |  |
 | ? | ? | data/campstate/US-MN.json | PASS |  |
 | ? | ? | data/campstate/US-MT.json | PASS |  |
 | ? | ? | data/campstate/US-ND.json | PASS |  |
+| ? | ? | data/campstate/US-NE.json | RELEASE |  |
 | ? | ? | data/campstate/US-NH.json | PASS |  |
 | ? | ? | data/campstate/US-NM.json | PASS |  |
 | ? | ? | data/campstate/US-NV.json | PASS |  |
+| ? | ? | data/campstate/US-NY.json | RELEASE |  |
 | ? | ? | data/campstate/US-OH.json | PASS |  |
 | ? | ? | data/campstate/US-OR.json | PASS |  |
 | ? | ? | data/campstate/US-PA.json | PASS |  |
 | ? | ? | data/campstate/US-SD.json | PASS |  |
+| ? | ? | data/campstate/US-TN.json | RELEASE |  |
+| ? | ? | data/campstate/US-TX.json | RELEASE |  |
 | ? | ? | data/campstate/US-UT.json | PASS |  |
 | ? | ? | data/campstate/US-VA.json | PASS |  |
 | ? | ? | data/campstate/US-VT.json | PASS |  |
+| ? | ? | data/campstate/US-WA.json | RELEASE |  |
+| ? | ? | data/campstate/US-WI.json | PASS |  |
+| ? | ? | data/campstate/US-WY.json | RELEASE |  |
 | ? | ? | data/cell/US-KY.json | PASS |  |
 | ? | ? | data/trails/US-10660.json | RELEASE |  |
 | ? | ? | data/trails/US-13174.json | PASS |  |
