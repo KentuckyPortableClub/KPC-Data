@@ -1,15 +1,15 @@
 # Closures super-bot: review (2026-12-16; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-16T14:52Z · requests 105 · pages 81 · PDFs 17 · sentences read 502 · unmatched 117 · look-alikes skipped 301 · sources failed 1
+Run: 2026-12-16T21:55Z · requests 105 · pages 81 · PDFs 17 · sentences read 504 · unmatched 117 · look-alikes skipped 301 · sources failed 1
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 43 only here
 
 ## Sources that failed this run
 
 - US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 
-## US-KY (done, read 2026-12-16T14:52)
-whole 0 · part 0 · hunt 0 · seasonal 0 · note 55 · taken_down 9 · 0 banners
+## US-KY (done, read 2026-12-16T21:55)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 56 · taken_down 9 · 0 banners
 
 Sources that failed (last items kept): fs-danielboone (HTTP 404)
 
@@ -47,7 +47,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 - Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 42 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 43 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
@@ -64,6 +64,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY THERE: US-3794 hc-US-3794-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3793 hc-US-3793-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-1255 hc-US-1255-2026-11-21: Kentucky Fish & Wildlife: Nov 21–22: closed to everyone except drawn hunters (and one helper each) f
+- ONLY HERE: US-0019 [note] "Due to a power outage, Sugar Run restrooms will be temporarily closed until further notice"
 - ONLY HERE: US-0019 [note] "The Pinnacle restrooms are closed, but portable restrooms are available for use instead"
 - ONLY HERE: US-0019 [note] "Pinnacle Road Temporarily Closed Due to Winter Weather."
 - ONLY HERE: US-0050 [note] "Elevator for Accessible Tour Out of Service."
@@ -88,8 +89,8 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-3793 [note] "Starting at the northwest city limits of Wickliffe in Ballard County to the middle of the Mississip
 - ONLY HERE: US-3793 [note] "The main unit is closed to unauthorized public access Oct. 15-Mar. 15"
 - ONLY HERE: US-3793 [note] "The hiking trail located in the no hunting tract off Loop Road, however, is closed Oct. 15-March 15
-- ONLY HERE: US-3808 [note] "Portions of the area are closed to all access Nov. 1-March 15."
 
+- US-0019 · ℹ️ Note: "Due to a power outage, Sugar Run restrooms will be temporarily closed until further notice" (National Park Service)
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
 - US-0019 · ℹ️ Part closed (Pinnacle Road Temporarily) updated 2026-12-15: "Pinnacle Road Temporarily Closed Due to Winter Weather." (National Park Service)
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)
@@ -101,5 +102,4 @@ Unmatched (two parks or none; for chat 11 to judge):
 - US-10124 · ℹ️ Note: "This WMA is closed to the public during quota fox hunting field trials." (Kentucky Fish and Wildlife)
 - US-10153 · ℹ️ Part closed (easternmost tract): "The easternmost tract is currently closed to public use" (Kentucky Fish and Wildlife)
 - US-10170 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during odd-numbered years for mobility-impaired persons." (Kentucky Fish and Wildlife)
-- US-10171 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during even-numbered years for mobility-impaired persons.." (Kentucky Fish and Wildlife)
 
