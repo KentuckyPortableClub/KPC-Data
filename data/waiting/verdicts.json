@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T12:16Z",
+ "checked": "2026-12-16T12:53Z",
  "switched_on": false,
  "results": [
   {
@@ -49,8 +49,19 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "a3baa0864d503bc3",
-   "net": true
+   "fp": "3636f727c2a805b6",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-AR.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [
+    "no live copy: first time this file is published"
+   ],
+   "verdict": "PASS",
+   "fp": "18d43e0b3dd9369a",
+   "net": false
   },
   {
    "path": "data/campstate/US-AZ.json",
@@ -58,8 +69,17 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "10237332c9eb0924",
-   "net": true
+   "fp": "448ab6147efe8927",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-CA.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "940f97f2677890b2",
+   "net": false
   },
   {
    "path": "data/campstate/US-CO.json",
@@ -67,8 +87,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "d15859c23f42b1d5",
-   "net": true
+   "fp": "db504b5e4b4e4eb8",
+   "net": false
   },
   {
    "path": "data/campstate/US-FL.json",
@@ -76,8 +96,17 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "e6c9c8689c524dff",
-   "net": true
+   "fp": "3ca746709ced8fff",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-GA.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "73d98c8803fa64bd",
+   "net": false
   },
   {
    "path": "data/campstate/US-HI.json",
@@ -85,8 +114,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "381d014fb9bdc9f3",
-   "net": true
+   "fp": "59ce78387cd904a6",
+   "net": false
   },
   {
    "path": "data/campstate/US-IA.json",
@@ -94,8 +123,17 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "f7469b522f5cff61",
-   "net": true
+   "fp": "beda4ba0a1431933",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-ID.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "eb5e9db1c0a9dd2a",
+   "net": false
   },
   {
    "path": "data/campstate/US-IN.json",
@@ -103,8 +141,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "d6669fc7a780cae7",
-   "net": true
+   "fp": "cde43bbbffff1d74",
+   "net": false
   },
   {
    "path": "data/campstate/US-MN.json",
@@ -112,8 +150,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "3cb73ae1e2714eee",
-   "net": true
+   "fp": "e54af9482fd76a95",
+   "net": false
   },
   {
    "path": "data/campstate/US-MT.json",
@@ -121,8 +159,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "0fcc99dd2b9e8268",
-   "net": true
+   "fp": "80ff4f639262f86a",
+   "net": false
   },
   {
    "path": "data/campstate/US-ND.json",
@@ -130,8 +168,17 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "c7603218f22b1e3f",
-   "net": true
+   "fp": "87ab46270efab71b",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-NE.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "63664720827efdda",
+   "net": false
   },
   {
    "path": "data/campstate/US-NH.json",
@@ -139,8 +186,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "bb76b5bd030d7188",
-   "net": true
+   "fp": "cc2f982aee4049cc",
+   "net": false
   },
   {
    "path": "data/campstate/US-NM.json",
@@ -148,8 +195,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "b7849e40991065e1",
-   "net": true
+   "fp": "f36721ba50162865",
+   "net": false
   },
   {
    "path": "data/campstate/US-NV.json",
@@ -157,8 +204,17 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "11c7e64b4b35f66a",
-   "net": true
+   "fp": "5ac94d1dee4ad821",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-NY.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "1a875674f735de89",
+   "net": false
   },
   {
    "path": "data/campstate/US-OH.json",
@@ -166,8 +222,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "e53d27861e3b8181",
-   "net": true
+   "fp": "e2eb51d732a71467",
+   "net": false
   },
   {
    "path": "data/campstate/US-OR.json",
@@ -175,8 +231,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "e7720fac04566ea6",
-   "net": true
+   "fp": "ff454dd908d9d79e",
+   "net": false
   },
   {
    "path": "data/campstate/US-PA.json",
@@ -184,8 +240,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "dd9fda0502dc7b09",
-   "net": true
+   "fp": "b3137017eb7f2ac8",
+   "net": false
   },
   {
    "path": "data/campstate/US-SD.json",
@@ -193,8 +249,26 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "99256561990e5f06",
-   "net": true
+   "fp": "19e93f454bf9195b",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-TN.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "aaadfe0bcae16425",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-TX.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "118260827808d4d5",
+   "net": false
   },
   {
    "path": "data/campstate/US-UT.json",
@@ -202,8 +276,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "db0fe504406f0f3e",
-   "net": true
+   "fp": "1e3315e9068be61c",
+   "net": false
   },
   {
    "path": "data/campstate/US-VA.json",
@@ -220,8 +294,37 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "d679df76875c3e4b",
-   "net": true
+   "fp": "53b9af9a99375971",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-WA.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "dcf5e711a3d07cef",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-WI.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [
+    "no live copy: first time this file is published"
+   ],
+   "verdict": "PASS",
+   "fp": "2a7cbe3a790fe20a",
+   "net": false
+  },
+  {
+   "path": "data/campstate/US-WY.json",
+   "kind": "campstate",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "626efe3782103b67",
+   "net": false
   },
   {
    "path": "data/cell/US-KY.json",
