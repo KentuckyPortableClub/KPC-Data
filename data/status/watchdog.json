@@ -1,7 +1,5 @@
 {
  "restarted": {
-  "kpc-youtube-comments.yml|2026-12-09T13:36:00+00:00": "2026-12-09T14:25+00:00 skipped (not restarted)",
-  "kpc-copy-from-links.yml|2026-12-09T14:11:00+00:00": "2026-12-09T14:43+00:00 started",
   "kpc-copy-from-links.yml|2026-12-09T17:11:00+00:00": "2026-12-09T17:45+00:00 started",
   "kpc-copy-from-links.yml|2026-12-09T19:11:00+00:00": "2026-12-09T20:20+00:00 started",
   "kpc-copy-from-links.yml|2026-12-09T22:11:00+00:00": "2026-12-09T22:50+00:00 started",
@@ -91,11 +89,15 @@
   "kpc-copy-from-links.yml|2026-12-16T08:11:00+00:00": "2026-12-16T09:15+00:00 started",
   "kpc-tile-index.yml|2026-12-16T07:46:00+00:00": "2026-12-16T09:15+00:00 started",
   "kpc-copy-from-links.yml|2026-12-16T11:11:00+00:00": "2026-12-16T12:15+00:00 started",
-  "kpc-waiting-room.yml|2026-12-16T11:13:00+00:00": "2026-12-16T12:15+00:00 started"
+  "kpc-waiting-room.yml|2026-12-16T11:13:00+00:00": "2026-12-16T12:15+00:00 started",
+  "kpc-closures.yml|2026-12-16T13:38:00+00:00": "2026-12-16T14:50+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-16T14:11:00+00:00": "2026-12-16T14:50+00:00 started",
+  "kpc-youtube-comments.yml|2026-12-16T13:36:00+00:00": "2026-12-16T14:50+00:00 skipped (not restarted)"
  },
- "last": "2026-12-16T12:15+00:00",
+ "last": "2026-12-16T14:50+00:00",
  "last_restarted": [
-  "kpc-copy-from-links.yml (missed Dec 16 11:11 UTC)",
-  "kpc-waiting-room.yml (missed Dec 16 11:13 UTC)"
+  "kpc-closures.yml (missed Dec 16 13:38 UTC)",
+  "kpc-copy-from-links.yml (missed Dec 16 14:11 UTC)",
+  "kpc-youtube-comments.yml (missed Dec 16 13:36 UTC, NOT restarted: its next scheduled run catches up)"
  ]
 }
