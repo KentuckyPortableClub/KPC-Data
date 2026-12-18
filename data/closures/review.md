@@ -1,19 +1,44 @@
-# Closures super-bot: review (2026-12-17; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-18; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-17T18:38Z · requests 0 · pages 0 · PDFs 0 · sentences read 0 · unmatched 0 · look-alikes skipped 0 · sources failed 0
+Run: 2026-12-18T04:21Z · requests 105 · pages 81 · PDFs 17 · sentences read 504 · unmatched 118 · look-alikes skipped 301 · sources failed 1
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 43 only here
+## Kentucky gate: **FAIL** — 15 of 31 of Kentucky's own reader's items found here on the same park (48%); 43 only here
 
-## US-KY (done, read 2026-12-17T15:27)
-hunt 0 · note 56 · part 0 · seasonal 0 · taken_down 9 · whole 0 · 0 banners
+## Sources that failed this run
+
+- US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
+
+## US-KY (done, read 2026-12-18T04:21)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 56 · taken_down 9 · 0 banners
 
 Sources that failed (last items kept): fs-danielboone (HTTP 404)
-
-Skipped quietly (a secret is missing): ky-lbl-site (robots-unreadable (read again next run; last items)
 
 Dropped as another state's place (multi-state forest): 35 notices
 
 Unmatched (two parks or none; for chat 11 to judge):
+- Shanty Hollow Lake boat ramp temporarily closed [ky-fw-alerts] · nearest park name: Dale Hollow State Park (US-1278)
+- 1. Cave Run Lake [ky-fw-quota] · nearest park name: Mammoth Cave National Park (US-0050)
+- ARCHERY SEASON [ky-fw-quota] · no park name shares a word
+- BLIND RESTRICTIONS [ky-fw-quota] · no park name shares a word
+- Big Rivers WMA (noon Central to 5 p.m.) in Union County and at the Roberts Tract [ky-fw-quota] · nearest park name: Big Rivers Wildlife Management Area (US-3796)
+- CROSSBOW SEASON [ky-fw-quota] · no park name shares a word
+- Clay WMA & Yellowbank WMA [ky-fw-quota] · nearest park name: Yellowbank Wildlife Management Area (US-3840)
+- Day of the hunt requirements [ky-fw-quota] · no park name shares a word
+- Defined Terms [ky-fw-quota] · no park name shares a word
+- Green River Lake WMA [ky-fw-quota] = no POTA park: Green River Lake WMA has no POTA number (Green River Lake State Park US-1259 is another park) · nearest park name: Green River Lake State Park (US-1259)
+- JENNY HOLE QUOTA HUNTS: [ky-fw-quota] · nearest park name: Jenny Wiley State Park (US-1281)
+- LIGHT GOOSE CONSERVATION ORDER SEASON [ky-fw-quota] · no park name shares a word
+- MODERN GUN EQUIPMENT [ky-fw-quota] · no park name shares a word
+- Public Land Closures [ky-fw-quota] · nearest park name: Land Between the Lakes National Recreation Area (US-3792)
+- SHOT SIZE, TYPE, SHOT SHELL LENGTH RESTRICTIONS [ky-fw-quota] · no park name shares a word
+- Sandhill Crane Quota Hunts [ky-fw-quota] · no park name shares a word
+- Sauerheber, Crenshaw and Duncan II Units [ky-fw-quota] · no park name shares a word
+- Special WMA Regulations [ky-fw-quota] · no park name shares a word
+- Year-round Wildlife Feeding Exemptions: [ky-fw-quota] · no park name shares a word
+- are open every Saturday and Sunday in January. [ky-fw-quota] · no park name shares a word
+- no more than 4 persons shall occupy a single hunt site at any one time; and [ky-fw-quota] · no park name shares a word
+- ​3. West Kentucky WMA [ky-fw-quota] · no park name shares a word
+- ​​Waterfowl Zones [ky-fw-quota] · no park name shares a word
 - Accessible/ Mobility-Impaired WMA | [ky-fw-public-land] · no park name shares a word
 - BLIND RESTRICTIONS [ky-fw-public-land] · no park name shares a word
 - Big Rivers WMA (noon Central to 5 p.m.) in Union County and at the Roberts Tract [ky-fw-public-land] · nearest park name: Big Rivers Wildlife Management Area (US-3796)
@@ -21,32 +46,10 @@ Unmatched (two parks or none; for chat 11 to judge):
 - Daniel Boone National Forest | [ky-fw-public-land] · nearest park name: Daniel Boone National Forest (US-4484)
 - Day of the hunt requirements [ky-fw-public-land] · no park name shares a word
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
-- Elk Horn Coal Hunting Access Area [ky-fw-public-land] · no park name shares a word
-- Exceptions: [ky-fw-public-land] · no park name shares a word
-- GRAYSON LAKE WMA - Carter & Elliott counties [ky-fw-public-land] · nearest park name: Grayson Lake State Park (US-1258)
-- Green River Lake WMA [ky-fw-public-land] = no POTA park: Green River Lake WMA has no POTA number (Green River Lake State Park US-1259 is another park) · nearest park name: Green River Lake State Park (US-1259)
-- Icon Guide [ky-fw-public-land] · no park name shares a word
-- JENNY HOLE QUOTA HUNTS: [ky-fw-public-land] · nearest park name: Jenny Wiley State Park (US-1281)
-- LAKE BARKLEY WMA - Livingston, Lyon and Trigg Counties [ky-fw-public-land] · nearest park name: Lake Barkley State Park (US-1284)
-- LAKE CUMBERLAND WMA - Pulaski County [ky-fw-public-land] · nearest park name: Cumberland Gap National Historical Park (US-0019)
-- LAND BETWEEN THE LAKES - Trigg & Lyon Counties​ [ky-fw-public-land] · nearest park name: Land Between the Lakes National Recreation Area (US-3792)
-- LEGAL ELK HUNTING EQUIPMENT [ky-fw-public-land] · no park name shares a word
-- No more than four (4) persons shall occupy a single hunt site at any one time; a [ky-fw-public-land] · no park name shares a word
-- OHIO RIVER - Ballard County [ky-fw-public-land] · nearest park name: Ohio River Islands National Wildlife Refuge (US-0608)
-- Other Restrictions: [ky-fw-public-land] · no park name shares a word
-- Overview [ky-fw-public-land] · no park name shares a word
-- Public Land Closures [ky-fw-public-land] · nearest park name: Land Between the Lakes National Recreation Area (US-3792)
-- ROBINSON FOREST WMA - Breathitt, Perry & Knott counties [ky-fw-public-land] · no park name shares a word
-- Sandhill Crane Quota Hunts [ky-fw-public-land] · no park name shares a word
-- Sauerheber, Crenshaw and Duncan II Units [ky-fw-public-land] · no park name shares a word
-- 1. Cave Run Lake [ky-fw-quota] · nearest park name: Mammoth Cave National Park (US-0050)
-- ARCHERY SEASON [ky-fw-quota] · no park name shares a word
-- BLIND RESTRICTIONS [ky-fw-quota] · no park name shares a word
-- Big Rivers WMA (noon Central to 5 p.m.) in Union County and at the Roberts Tract [ky-fw-quota] · nearest park name: Big Rivers Wildlife Management Area (US-3796)
-- CROSSBOW SEASON [ky-fw-quota] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 43 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 43 · only there 16
 
+- ONLY THERE: US-7708 pa-nps-07861199-E056-4CEC-8B41-469961C5554E-US-7708: Park Closed Due to Adverse Weather Conditions — Mill Springs Battlefield National Monument has close
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3831 hc-US-3831-2026-11-15: Kentucky Fish & Wildlife: Nov 15–Jan 15: closed to all hunting and public access, except waterfowl a
@@ -62,7 +65,6 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY THERE: US-3794 hc-US-3794-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3793 hc-US-3793-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-1255 hc-US-1255-2026-11-21: Kentucky Fish & Wildlife: Nov 21–22: closed to everyone except drawn hunters (and one helper each) f
-- ONLY HERE: US-0019 [note] "Due to a power outage, Sugar Run restrooms will be temporarily closed until further notice"
 - ONLY HERE: US-0019 [note] "The Pinnacle restrooms are closed, but portable restrooms are available for use instead"
 - ONLY HERE: US-0019 [note] "Pinnacle Road Temporarily Closed Due to Winter Weather."
 - ONLY HERE: US-0050 [note] "Elevator for Accessible Tour Out of Service."
@@ -87,8 +89,8 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-3793 [note] "Starting at the northwest city limits of Wickliffe in Ballard County to the middle of the Mississip
 - ONLY HERE: US-3793 [note] "The main unit is closed to unauthorized public access Oct. 15-Mar. 15"
 - ONLY HERE: US-3793 [note] "The hiking trail located in the no hunting tract off Loop Road, however, is closed Oct. 15-March 15
+- ONLY HERE: US-3808 [note] "Portions of the area are closed to all access Nov. 1-March 15."
 
-- US-0019 · ℹ️ Note: "Due to a power outage, Sugar Run restrooms will be temporarily closed until further notice" (National Park Service)
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
 - US-0019 · ℹ️ Part closed (Pinnacle Road Temporarily) updated 2026-12-15: "Pinnacle Road Temporarily Closed Due to Winter Weather." (National Park Service)
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)
@@ -100,4 +102,5 @@ Unmatched (two parks or none; for chat 11 to judge):
 - US-10124 · ℹ️ Note: "This WMA is closed to the public during quota fox hunting field trials." (Kentucky Fish and Wildlife)
 - US-10153 · ℹ️ Part closed (easternmost tract): "The easternmost tract is currently closed to public use" (Kentucky Fish and Wildlife)
 - US-10170 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during odd-numbered years for mobility-impaired persons." (Kentucky Fish and Wildlife)
+- US-10171 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during even-numbered years for mobility-impaired persons.." (Kentucky Fish and Wildlife)
 
