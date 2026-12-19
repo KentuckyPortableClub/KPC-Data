@@ -1,5 +1,5 @@
 {
- "made": "2026-12-19 11:55 UTC",
+ "made": "2026-12-19 15:55 UTC",
  "snap": {
   "date": "2026-12-19",
   "outlines": {
@@ -1314,9 +1314,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-19",
-   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 755 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 16 h (expected every 6 h or less))",
+   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 761 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (kpc_engine.py)",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50465104143",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50497192056",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1378,9 +1378,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-12-19",
-   "made": "2026-12-19 08:25 UTC: 2 skipped run(s) started again: kpc-camp-layers.yml (missed Dec 19 07:49 UTC); kpc-tile-index.yml (missed Dec 19 07:46 UTC)",
+   "made": "2026-12-19 14:10 UTC: 3 skipped run(s) started again: kpc-closures.yml (missed Dec 19 13:38 UTC); kpc-copy-from-links.yml (missed Dec 19 13:11 UTC); kpc-youtube-comments.yml (missed Dec 19 13:36 UTC, NOT restarted: its next scheduled run catches up)",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50465104143",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50497192056",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1498,10 +1498,10 @@
   "Website copy (site branch)": {
    "areas": "",
    "last_run": "2026-12-19",
-   "made": "site = main: the website has the newest data",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50465104143",
-   "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
+   "made": "site is 135 min behind main (1 commits, 12 website files): the copy bot did not catch up, so the watchdog published site itself (kpc_site_publish.sh)",
+   "result": "red",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50497192056",
+   "waiting_on": "HQ: look at kpc-pages-sync.yml runs"
   },
   "answer-sheet-check": {
    "areas": "",
@@ -1520,11 +1520,11 @@
    "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
   },
   "closures super-bot": {
-   "areas": "0 done, 0 left",
+   "areas": "1 done, 0 left",
    "last_run": "2026-12-19",
-   "made": "0 areas read, 0 saved; see data/closures/review.md",
+   "made": "1 areas read, 1 saved; see data/closures/review.md",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50456822685",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50497231707",
    "waiting_on": "chat 11 grades the Kentucky side-by-side; Brandon GO before any merge (CL-5)"
   },
   "hours fees permits bot": {
@@ -1593,7 +1593,7 @@
   },
   "waiting room": {
    "last_run": "2026-12-19",
-   "made": "46 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
+   "made": "75 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
    "result": "red",
    "waiting_on": "chat 11 (look at the waiting room run)"
   },
