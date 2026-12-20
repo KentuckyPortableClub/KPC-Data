@@ -1,7 +1,7 @@
 {
- "made": "2026-12-19 15:55 UTC",
+ "made": "2026-12-20 12:47 UTC",
  "snap": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "outlines": {
    "US": {
     "official": 11492,
@@ -144,7 +144,7 @@
   }
  },
  "first": {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "outlines": {
    "US": {
     "official": 11492,
@@ -1385,10 +1385,10 @@
   },
   "Storage keeper (weekly)": {
    "areas": "",
-   "last_run": "2026-12-14",
-   "made": "KPC-Links 297 MB, KPC-Data 274 MB, branch lookup 0 MB, artifacts MB (this repo) 1210 MB",
+   "last_run": "2026-12-20",
+   "made": "KPC-Links 310 MB, KPC-Data 282 MB, branch lookup 0 MB, artifacts MB (this repo) 908 MB",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/49187131060",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50613219162",
    "waiting_on": "HQ: over the line = decide (squash / move files); the keeper never rewrites main"
   },
   "T1 map-match": {
@@ -1520,11 +1520,11 @@
    "waiting_on": "chat 8 grades the sample; Brandon GO before any card"
   },
   "closures super-bot": {
-   "areas": "1 done, 0 left",
-   "last_run": "2026-12-19",
-   "made": "1 areas read, 1 saved; see data/closures/review.md",
+   "areas": "0 done, 0 left",
+   "last_run": "2026-12-20",
+   "made": "0 areas read, 0 saved; see data/closures/review.md",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50497231707",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50594224953",
    "waiting_on": "chat 11 grades the Kentucky side-by-side; Brandon GO before any merge (CL-5)"
   },
   "hours fees permits bot": {
@@ -1537,10 +1537,10 @@
   },
   "key-doctor": {
    "areas": "",
-   "last_run": "2026-12-19",
-   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 195 held, 1 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-19.md ",
+   "last_run": "2026-12-20",
+   "made": "NOs: 434 of 723 NOs landed; 289 missing (re-applied to overrides.fixed.json); 1211 came back in the key release: 0 parks pass, 195 held, 1 files; per-park release ON stuck: 0 area(s) stuck; see stuck-2026-12-20.md ",
    "result": "amber",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50484184678",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50627010854",
    "waiting_on": "chat 10 (came-back NOs / stuck areas); per-park release in release-approved"
   },
   "layer intake": {
@@ -1592,8 +1592,8 @@
    "waiting_on": "nothing (facts only)"
   },
   "waiting room": {
-   "last_run": "2026-12-19",
-   "made": "75 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
+   "last_run": "2026-12-20",
+   "made": "74 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)",
    "result": "red",
    "waiting_on": "chat 11 (look at the waiting room run)"
   },
@@ -1615,10 +1615,10 @@
   }
  },
  "storage": {
-  "date": "2026-12-14",
-  "KPC-Links": 297,
-  "KPC-Data": 274,
+  "date": "2026-12-20",
+  "KPC-Links": 310,
+  "KPC-Data": 282,
   "branch lookup": 0,
-  "artifacts MB (this repo)": 1210
+  "artifacts MB (this repo)": 908
  }
 }
