@@ -12,37 +12,49 @@
    },
    "failed": 1,
    "items": 64,
-   "read": "2026-12-19T14:12Z",
+   "read": "2026-12-20T03:22Z",
    "sources": 73,
    "status": "done"
   }
  },
  "hosts": {},
  "last": {
-  "areas": [],
+  "areas": [
+   "US-KY"
+  ],
   "browser": [],
-  "done": [],
-  "failed": [],
+  "done": [
+   "US-KY"
+  ],
+  "failed": [
+   {
+    "area": "US-KY",
+    "src": "fs-danielboone",
+    "url": "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+    "why": "HTTP 404"
+   }
+  ],
   "manners": {
    "errors": 0,
    "for_person_urls": [],
    "host_rule": 0,
-   "requests": 0,
+   "keyed_api": 1,
+   "requests": 111,
    "rested": 0,
    "robots": 0,
    "strikes": 0
   },
   "stat": {
    "items": 0,
-   "pages": 0,
-   "pdfs": 0,
-   "requests": 0,
-   "sentences": 0,
-   "sources_failed": 0,
-   "unmatched": 0,
-   "unreadable": 0
+   "pages": 81,
+   "pdfs": 17,
+   "requests": 105,
+   "sentences": 498,
+   "sources_failed": 1,
+   "unmatched": 118,
+   "unreadable": 301
   },
-  "when": "2026-12-19T17:51Z"
+  "when": "2026-12-20T03:22Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
@@ -67,7 +79,7 @@
   ],
   "own": 30,
   "result": "FAIL",
-  "when": "2026-12-19",
+  "when": "2026-12-20",
   "why": "15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here"
  }
 }
