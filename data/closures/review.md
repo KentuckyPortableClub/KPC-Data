@@ -1,15 +1,15 @@
 # Closures super-bot: review (2026-12-21; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-21T02:31Z · requests 105 · pages 81 · PDFs 17 · sentences read 507 · unmatched 118 · look-alikes skipped 301 · sources failed 1
+Run: 2026-12-21T07:50Z · requests 105 · pages 81 · PDFs 17 · sentences read 507 · unmatched 118 · look-alikes skipped 301 · sources failed 1
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 44 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here
 
 ## Sources that failed this run
 
 - US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 
-## US-KY (done, read 2026-12-21T02:31)
-whole 0 · part 0 · hunt 0 · seasonal 0 · note 57 · taken_down 9 · 0 banners
+## US-KY (done, read 2026-12-21T07:50)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 55 · taken_down 11 · 0 banners
 
 Sources that failed (last items kept): fs-danielboone (HTTP 404)
 
@@ -47,7 +47,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - Day of the hunt requirements [ky-fw-public-land] · no park name shares a word
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 44 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 42 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
@@ -75,11 +75,9 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-10153 [note] "The easternmost tract is currently closed to public use"
 - ONLY HERE: US-10170 [note] "This area is only open during the quota hunt on the second Saturday in December during odd-numbered
 - ONLY HERE: US-10171 [note] "This area is only open during the quota hunt on the second Saturday in December during even-numbere
-- ONLY HERE: US-1259 [note] "Parts of the park may be closed during the quota hunt Dec. 17-20 (archery/crossbow)."
 - ONLY HERE: US-1273 [note] "Barren River State Resort Park lodge is closed through spring of 2027."
 - ONLY HERE: US-1275 [note] "Buckhorn Lake Dam Ramp Access closed until Feb. 2027"
 - ONLY HERE: US-1277 [note] "Cumberland Falls State Resort Park lodge is closed through Spring/Summer of 2027 for renovation (ca
-- ONLY HERE: US-1280 [note] "Parts of the park may be closed during the quota hunt Dec. 17-20."
 - ONLY HERE: US-1281 [note] "Jenny Wiley State Resort Park lodge is closed for critical structural integrity renovations."
 - ONLY HERE: US-1284 [note] "Parts of the park may be closed during the quota hunt Jan. 5-6."
 - ONLY HERE: US-12974 [note] "The main tract of the management area is closed to public use Sept. 9-12, Sept. 23-26, 2026 and Feb
@@ -89,6 +87,8 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-3792 [note] "Wildlife Refuges will be closed from November 1, 2026 through March 15, 2027, seasonal wildlife ref
 - ONLY HERE: US-3793 [note] "Starting at the northwest city limits of Wickliffe in Ballard County to the middle of the Mississip
 - ONLY HERE: US-3793 [note] "The main unit is closed to unauthorized public access Oct. 15-Mar. 15"
+- ONLY HERE: US-3793 [note] "The hiking trail located in the no hunting tract off Loop Road, however, is closed Oct. 15-March 15
+- ONLY HERE: US-3808 [note] "Portions of the area are closed to all access Nov. 1-March 15."
 
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)

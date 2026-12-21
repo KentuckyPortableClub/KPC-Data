@@ -488,3 +488,4 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM WAITING ROOM (held since 2026-12-14, 6 days): key data/world-key/AU.json held: F-O3 retired parks still outlined: AU-10173
 - FROM WAITING ROOM HEALTH (2026-12-20): RED: 74 files waiting over 3 days in data/waiting/in/ (e.g. acres.json)
 - FROM BOT closures super-bot (2026-12-21): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 44 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50714794716)
+- FROM BOT closures super-bot (2026-12-21): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/50754439396)
