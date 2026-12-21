@@ -97,12 +97,11 @@
   "kpc-waiting-room.yml|2026-12-21T11:13:00+00:00": "2026-12-21T11:44+00:00 started",
   "kpc-closures.yml|2026-12-21T13:38:00+00:00": "2026-12-21T14:21+00:00 started",
   "kpc-copy-from-links.yml|2026-12-21T13:11:00+00:00": "2026-12-21T14:21+00:00 started",
-  "kpc-youtube-comments.yml|2026-12-21T13:36:00+00:00": "2026-12-21T14:21+00:00 skipped (not restarted)"
+  "kpc-youtube-comments.yml|2026-12-21T13:36:00+00:00": "2026-12-21T14:21+00:00 skipped (not restarted)",
+  "kpc-pages-sync.yml|2026-12-21T14:09:00+00:00": "2026-12-21T14:58+00:00 started"
  },
- "last": "2026-12-21T14:21+00:00",
+ "last": "2026-12-21T14:58+00:00",
  "last_restarted": [
-  "kpc-closures.yml (missed Dec 21 13:38 UTC)",
-  "kpc-copy-from-links.yml (missed Dec 21 13:11 UTC)",
-  "kpc-youtube-comments.yml (missed Dec 21 13:36 UTC, NOT restarted: its next scheduled run catches up)"
+  "kpc-pages-sync.yml (missed Dec 21 14:09 UTC)"
  ]
 }
