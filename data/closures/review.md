@@ -1,6 +1,6 @@
-# Closures super-bot: review (2026-12-21; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-22; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-21T21:50Z · requests 105 · pages 81 · PDFs 17 · sentences read 507 · unmatched 118 · look-alikes skipped 301 · sources failed 1
+Run: 2026-12-22T04:02Z · requests 105 · pages 81 · PDFs 17 · sentences read 507 · unmatched 118 · look-alikes skipped 301 · sources failed 1
 
 ## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here
 
@@ -8,8 +8,8 @@ Run: 2026-12-21T21:50Z · requests 105 · pages 81 · PDFs 17 · sentences read 
 
 - US-KY fs-danielboone: HTTP 404 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 
-## US-KY (done, read 2026-12-21T21:50)
-whole 0 · part 0 · hunt 0 · seasonal 0 · note 55 · taken_down 11 · 0 banners
+## US-KY (done, read 2026-12-22T04:02)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 55 · taken_down 10 · 0 banners
 
 Sources that failed (last items kept): fs-danielboone (HTTP 404)
 
