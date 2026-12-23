@@ -12,13 +12,13 @@
    },
    "failed": 3,
    "items": 64,
-   "read": "2026-12-23T14:22Z",
+   "read": "2026-12-23T19:42Z",
    "sources": 73,
    "status": "done"
   }
  },
  "hosts": {
-  "www.fs.usda.gov": 1798036602.1452038
+  "www.fs.usda.gov": 1798141610.1214724
  },
  "last": {
   "areas": [
@@ -33,7 +33,7 @@
     "area": "US-KY",
     "src": "fs-danielboone",
     "url": "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
-    "why": "rest (host resting after an earlier strike; last items kept)"
+    "why": "HTTP 403"
    },
    {
     "area": "US-KY",
@@ -45,18 +45,29 @@
     "area": "US-KY",
     "src": "ky-fs-dbnf",
     "url": "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
-    "why": "rest (host resting after an earlier strike; last items kept)"
+    "why": "HTTP 403"
    }
   ],
   "manners": {
    "errors": 0,
-   "for_person_urls": [],
+   "for_person": 2,
+   "for_person_urls": [
+    [
+     "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+     "HTTP 403 twice"
+    ],
+    [
+     "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+     "HTTP 403 twice"
+    ]
+   ],
    "host_rule": 0,
    "keyed_api": 1,
-   "requests": 107,
-   "rested": 3,
+   "requests": 112,
+   "rested": 1,
+   "retry403": 2,
    "robots": 0,
-   "strikes": 0
+   "strikes": 4
   },
   "stat": {
    "items": 0,
@@ -68,7 +79,7 @@
    "unmatched": 118,
    "unreadable": 245
   },
-  "when": "2026-12-23T14:22Z"
+  "when": "2026-12-23T19:42Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
