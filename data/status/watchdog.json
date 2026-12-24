@@ -1,6 +1,5 @@
 {
  "restarted": {
-  "kpc-copy-from-links.yml|2026-12-17T10:40:00+00:00": "2026-12-17T11:10+00:00 started",
   "kpc-copy-from-links.yml|2026-12-17T12:11:00+00:00": "2026-12-17T12:52+00:00 started",
   "kpc-waiting-room.yml|2026-12-17T11:13:00+00:00": "2026-12-17T12:52+00:00 started",
   "kpc-copy-from-links.yml|2026-12-17T16:11:00+00:00": "2026-12-17T16:50+00:00 started",
@@ -93,8 +92,13 @@
   "kpc-pages-sync.yml|2026-12-24T00:09:00+00:00": "2026-12-24T00:41+00:00 started",
   "kpc-closures.yml|2026-12-24T01:38:00+00:00": "2026-12-24T03:20+00:00 started",
   "kpc-copy-from-links.yml|2026-12-24T05:11:00+00:00": "2026-12-24T05:50+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-24T08:11:00+00:00": "2026-12-24T08:44+00:00 started"
+  "kpc-copy-from-links.yml|2026-12-24T08:11:00+00:00": "2026-12-24T08:44+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-24T11:11:00+00:00": "2026-12-24T11:45+00:00 started",
+  "kpc-waiting-room.yml|2026-12-24T11:13:00+00:00": "2026-12-24T11:45+00:00 started"
  },
- "last": "2026-12-24T09:12+00:00",
- "last_restarted": []
+ "last": "2026-12-24T11:45+00:00",
+ "last_restarted": [
+  "kpc-copy-from-links.yml (missed Dec 24 11:11 UTC)",
+  "kpc-waiting-room.yml (missed Dec 24 11:13 UTC)"
+ ]
 }

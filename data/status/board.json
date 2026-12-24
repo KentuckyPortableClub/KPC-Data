@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "4 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 876 h (expected every 14 h or les); KPC-Data watchdog (Key bots); POTA spots to Discord (silent: no finished run in 21 h (expected every 3 h or less)); waiting room (silent: no finished run in 15 h (expected",
+   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 878 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 18 h (expected every 6 h or less))",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51552948988",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51578184930",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,9 +1092,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51552948988",
+   "made": "2026-12-24 11:45 UTC: 2 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 24 11:11 UTC); kpc-waiting-room.yml (missed Dec 24 11:13 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51578184930",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1212,9 +1212,9 @@
   "Website copy (site branch)": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "site is under 60 min behind main: the copy bot will catch up",
+   "made": "site = main: the website has the newest data",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51544417049",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51578184930",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
