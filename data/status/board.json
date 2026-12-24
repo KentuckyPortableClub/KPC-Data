@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "2 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 884 h (expected every 14 h or les); KPC-Data watchdog (Key bots)",
+   "made": "5 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 887 h (expected every 14 h or les); KPC-Data watchdog (Key bots); activation / CW boards (silent: no finished run in 4 h (expected every 3 h or less)); band alerts (NOAA) (silent: no finished run in 3 h (exp",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51629307049",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51657630853",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1092,9 +1092,9 @@
   "Skipped-run watchdog": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "nothing skipped",
-   "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51632084810",
+   "made": "2026-12-24 20:01 UTC: 1 skipped run(s) started again: kpc-copy-from-links.yml (missed Dec 24 19:11 UTC)",
+   "result": "amber",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51657630853",
    "waiting_on": "nobody (it restarts them itself)"
   },
   "Storage keeper (weekly)": {
@@ -1212,9 +1212,9 @@
   "Website copy (site branch)": {
    "areas": "",
    "last_run": "2026-12-24",
-   "made": "site = main: the website has the newest data",
+   "made": "site is under 60 min behind main: the copy bot will catch up",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51633950224",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51657630853",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
@@ -1307,7 +1307,7 @@
   },
   "waiting room": {
    "last_run": "2026-12-24",
-   "made": "heartbeat 3 h old, 79 files waiting",
+   "made": "heartbeat 2 h old, 79 files waiting",
    "result": "green",
    "waiting_on": "nothing"
   },
