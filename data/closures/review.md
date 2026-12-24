@@ -1,19 +1,19 @@
-# Closures super-bot: review (2026-12-23; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-24; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-23T19:42Z · requests 105 · pages 79 · PDFs 17 · sentences read 404 · unmatched 118 · look-alikes skipped 245 · sources failed 3
+Run: 2026-12-24T03:22Z · requests 105 · pages 79 · PDFs 17 · sentences read 404 · unmatched 118 · look-alikes skipped 245 · sources failed 3
 
 ## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here
 
 ## Sources that failed this run
 
-- US-KY fs-danielboone: HTTP 403 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
+- US-KY fs-danielboone: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
-- US-KY ky-fs-dbnf: HTTP 403 (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
+- US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-23T19:42)
+## US-KY (done, read 2026-12-24T03:22)
 whole 0 · part 0 · hunt 0 · seasonal 0 · note 55 · taken_down 9 · 0 banners
 
-Sources that failed (last items kept): ky-fs-dbnf (HTTP 403); fs-danielboone (HTTP 403); fs-gwj (rest (host resting after an earlier strike; last items kept))
+Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-danielboone (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
 
 Dropped as another state's place (multi-state forest): 2 notices
 
