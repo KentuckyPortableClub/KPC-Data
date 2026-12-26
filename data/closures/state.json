@@ -7,12 +7,12 @@
     "note": 55,
     "part": 0,
     "seasonal": 0,
-    "taken_down": 9,
+    "taken_down": 8,
     "whole": 0
    },
    "failed": 3,
-   "items": 64,
-   "read": "2026-12-25T15:57Z",
+   "items": 63,
+   "read": "2026-12-26T02:16Z",
    "sources": 73,
    "status": "done"
   }
@@ -21,30 +21,54 @@
   "www.fs.usda.gov": 1798257065.1473773
  },
  "last": {
-  "areas": [],
+  "areas": [
+   "US-KY"
+  ],
   "browser": [],
-  "done": [],
-  "failed": [],
+  "done": [
+   "US-KY"
+  ],
+  "failed": [
+   {
+    "area": "US-KY",
+    "src": "fs-danielboone",
+    "url": "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   },
+   {
+    "area": "US-KY",
+    "src": "fs-gwj",
+    "url": "https://www.fs.usda.gov/alerts/gwj/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   },
+   {
+    "area": "US-KY",
+    "src": "ky-fs-dbnf",
+    "url": "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   }
+  ],
   "manners": {
    "errors": 0,
    "for_person_urls": [],
    "host_rule": 0,
-   "requests": 0,
-   "rested": 0,
+   "keyed_api": 1,
+   "requests": 107,
+   "rested": 3,
    "robots": 0,
    "strikes": 0
   },
   "stat": {
    "items": 0,
-   "pages": 0,
-   "pdfs": 0,
-   "requests": 0,
-   "sentences": 0,
-   "sources_failed": 0,
-   "unmatched": 0,
-   "unreadable": 0
+   "pages": 79,
+   "pdfs": 17,
+   "requests": 105,
+   "sentences": 404,
+   "sources_failed": 3,
+   "unmatched": 118,
+   "unreadable": 245
   },
-  "when": "2026-12-25T19:27Z"
+  "when": "2026-12-26T02:16Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
@@ -69,7 +93,7 @@
   ],
   "own": 30,
   "result": "FAIL",
-  "when": "2026-12-25",
+  "when": "2026-12-26",
   "why": "15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here"
  }
 }
