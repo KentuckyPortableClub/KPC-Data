@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T07:47Z",
+ "checked": "2026-12-27T10:18Z",
  "switched_on": false,
  "results": [
   {
@@ -611,8 +611,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "723937a601d94678",
-   "net": true
+   "fp": "089bd12b0dfaa1a7",
+   "net": false
   },
   {
    "path": "data/wwff/ESFF.json",
@@ -640,6 +640,24 @@
    "verdict": "PASS",
    "fp": "8df6d44f10cb9db9",
    "net": true
+  },
+  {
+   "path": "data/wwff/IFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "34d4f14519d77244",
+   "net": false
+  },
+  {
+   "path": "data/wwff/KFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "99d682dc5dbf1c7e",
+   "net": false
   },
   {
    "path": "data/wwff/LAFF.json",
@@ -710,8 +728,8 @@
    "why": [],
    "notes": [],
    "verdict": "PASS",
-   "fp": "5c9bd5591f1e02db",
-   "net": true
+   "fp": "4fcdcfee84154e04",
+   "net": false
   },
   {
    "path": "data/wwff/S5FF.json",
@@ -721,6 +739,17 @@
    "verdict": "PASS",
    "fp": "bd0bb2b2fd67f385",
    "net": true
+  },
+  {
+   "path": "data/wwff/SELECT.json",
+   "kind": "wwff",
+   "why": [
+    "F-W2 rows 2 -> 1 (under 80% of the saved list)"
+   ],
+   "notes": [],
+   "verdict": "HOLD",
+   "fp": "287f12a92db62afa",
+   "net": false
   },
   {
    "path": "data/wwff/SMFF.json",
@@ -748,6 +777,15 @@
    "verdict": "PASS",
    "fp": "4d9e3b52ead4a881",
    "net": true
+  },
+  {
+   "path": "data/wwff/ZLFF.json",
+   "kind": "wwff",
+   "why": [],
+   "notes": [],
+   "verdict": "PASS",
+   "fp": "ffeec56c500ebbba",
+   "net": false
   }
  ]
 }
