@@ -12,39 +12,74 @@
    },
    "failed": 3,
    "items": 60,
-   "read": "2026-12-27T03:58Z",
+   "read": "2026-12-27T15:58Z",
    "sources": 70,
    "status": "done"
   }
  },
  "hosts": {
-  "www.fs.usda.gov": 1798357929.948509
+  "www.fs.usda.gov": 1798473759.8938608
  },
  "last": {
-  "areas": [],
+  "areas": [
+   "US-KY"
+  ],
   "browser": [],
-  "done": [],
-  "failed": [],
+  "done": [
+   "US-KY"
+  ],
+  "failed": [
+   {
+    "area": "US-KY",
+    "src": "fs-danielboone",
+    "url": "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+    "why": "HTTP 403"
+   },
+   {
+    "area": "US-KY",
+    "src": "fs-gwj",
+    "url": "https://www.fs.usda.gov/alerts/gwj/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   },
+   {
+    "area": "US-KY",
+    "src": "ky-fs-dbnf",
+    "url": "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+    "why": "HTTP 403"
+   }
+  ],
   "manners": {
    "errors": 0,
-   "for_person_urls": [],
+   "for_person": 2,
+   "for_person_urls": [
+    [
+     "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+     "HTTP 403 twice"
+    ],
+    [
+     "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+     "HTTP 403 twice"
+    ]
+   ],
    "host_rule": 0,
-   "requests": 0,
-   "rested": 0,
+   "keyed_api": 1,
+   "requests": 105,
+   "rested": 1,
+   "retry403": 2,
    "robots": 0,
-   "strikes": 0
+   "strikes": 4
   },
   "stat": {
    "items": 0,
-   "pages": 0,
-   "pdfs": 0,
-   "requests": 0,
-   "sentences": 0,
-   "sources_failed": 0,
-   "unmatched": 0,
-   "unreadable": 0
+   "pages": 76,
+   "pdfs": 17,
+   "requests": 99,
+   "sentences": 394,
+   "sources_failed": 3,
+   "unmatched": 118,
+   "unreadable": 238
   },
-  "when": "2026-12-27T07:45Z"
+  "when": "2026-12-27T15:58Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
