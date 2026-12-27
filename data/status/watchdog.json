@@ -1,7 +1,5 @@
 {
  "restarted": {
-  "kpc-closures.yml|2026-12-20T01:38:00+00:00": "2026-12-20T03:20+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-20T02:11:00+00:00": "2026-12-20T03:20+00:00 started",
   "kpc-pota-activity.yml|2026-12-20T05:10:00+00:00": "2026-12-20T07:50+00:00 started",
   "kpc-copy-from-links.yml|2026-12-20T09:11:00+00:00": "2026-12-20T10:25+00:00 started",
   "kpc-storage.yml|2026-12-20T09:06:00+00:00": "2026-12-20T10:25+00:00 started",
@@ -96,10 +94,13 @@
   "kpc-copy-from-links.yml|2026-12-26T22:11:00+00:00": "2026-12-26T22:37+00:00 started",
   "kpc-pages-sync.yml|2026-12-26T22:09:00+00:00": "2026-12-26T22:37+00:00 started",
   "kpc-copy-from-links.yml|2026-12-26T23:11:00+00:00": "2026-12-26T23:37+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-27T01:11:00+00:00": "2026-12-27T01:57+00:00 started"
+  "kpc-copy-from-links.yml|2026-12-27T01:11:00+00:00": "2026-12-27T01:57+00:00 started",
+  "kpc-closures.yml|2026-12-27T01:38:00+00:00": "2026-12-27T03:57+00:00 started",
+  "kpc-copy-from-links.yml|2026-12-27T03:11:00+00:00": "2026-12-27T03:57+00:00 started"
  },
- "last": "2026-12-27T01:57+00:00",
+ "last": "2026-12-27T03:57+00:00",
  "last_restarted": [
-  "kpc-copy-from-links.yml (missed Dec 27 01:11 UTC)"
+  "kpc-closures.yml (missed Dec 27 01:38 UTC)",
+  "kpc-copy-from-links.yml (missed Dec 27 03:11 UTC)"
  ]
 }
