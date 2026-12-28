@@ -1,9 +1,5 @@
 {
  "restarted": {
-  "kpc-copy-from-links.yml|2026-12-21T08:11:00+00:00": "2026-12-21T09:02+00:00 started",
-  "kpc-gps-packs.yml|2026-12-21T08:29:00+00:00": "2026-12-21T09:02+00:00 started",
-  "kpc-tile-index.yml|2026-12-21T07:46:00+00:00": "2026-12-21T09:02+00:00 started",
-  "kpc-us-trails.yml|2026-12-21T07:12:00+00:00": "2026-12-21T09:02+00:00 started",
   "kpc-copy-from-links.yml|2026-12-21T11:11:00+00:00": "2026-12-21T11:44+00:00 started",
   "kpc-waiting-room.yml|2026-12-21T11:13:00+00:00": "2026-12-21T11:44+00:00 started",
   "kpc-closures.yml|2026-12-21T13:38:00+00:00": "2026-12-21T14:21+00:00 started",
@@ -97,8 +93,15 @@
   "kpc-closures.yml|2026-12-28T01:38:00+00:00": "2026-12-28T02:17+00:00 started",
   "kpc-copy-from-links.yml|2026-12-28T01:40:00+00:00": "2026-12-28T02:17+00:00 started",
   "kpc-copy-from-links.yml|2026-12-28T03:11:00+00:00": "2026-12-28T04:17+00:00 started",
-  "kpc-copy-from-links.yml|2026-12-28T05:11:00+00:00": "2026-12-28T06:07+00:00 started"
+  "kpc-copy-from-links.yml|2026-12-28T05:11:00+00:00": "2026-12-28T06:07+00:00 started",
+  "kpc-gps-packs.yml|2026-12-28T08:29:00+00:00": "2026-12-28T09:17+00:00 started",
+  "kpc-tile-index.yml|2026-12-28T07:46:00+00:00": "2026-12-28T09:17+00:00 started",
+  "kpc-us-trails.yml|2026-12-28T07:12:00+00:00": "2026-12-28T09:17+00:00 started"
  },
- "last": "2026-12-28T07:16+00:00",
- "last_restarted": []
+ "last": "2026-12-28T09:17+00:00",
+ "last_restarted": [
+  "kpc-gps-packs.yml (missed Dec 28 08:29 UTC)",
+  "kpc-tile-index.yml (missed Dec 28 07:46 UTC)",
+  "kpc-us-trails.yml (missed Dec 28 07:12 UTC)"
+ ]
 }
