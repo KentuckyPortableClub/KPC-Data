@@ -14,7 +14,7 @@
    "last_run": "2026-12-28",
    "made": "1068 audit rows not clean in 43 areas; waiting for audit 65, waiting for key 1",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52367621110",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52387426236",
    "waiting_on": "chat 11 / 12 (audit answers), chat 2 (fixes)"
   },
   "Cell coverage (FCC)": {
@@ -1028,9 +1028,9 @@
   "Key bots: errors and silence": {
    "areas": "",
    "last_run": "2026-12-28",
-   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 982 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 54 h (expected every 6 h or less))",
+   "made": "3 key bot(s) with errors or gone silent: Europe weather warnings (silent: no finished run in 984 h (expected every 14 h or les); KPC-Data watchdog (Key bots); waiting room (silent: no finished run in 56 h (expected every 6 h or less))",
    "result": "red",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52362926278",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52387426236",
    "waiting_on": "HQ: open the watchdog run summary for the run links"
   },
   "Layer collector": {
@@ -1212,9 +1212,9 @@
   "Website copy (site branch)": {
    "areas": "",
    "last_run": "2026-12-28",
-   "made": "site = main: the website has the newest data",
+   "made": "site is under 60 min behind main: the copy bot will catch up",
    "result": "green",
-   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52367621110",
+   "run": "https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52387426236",
    "waiting_on": "nobody (the watchdog restarts the copy bot itself)"
   },
   "answer-sheet-check": {
