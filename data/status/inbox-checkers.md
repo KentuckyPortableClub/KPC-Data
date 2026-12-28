@@ -488,6 +488,7 @@ Bots append one line per batch: "grade me" = a passed self-gate + a 10-12 record
 - FROM BOT closures super-bot (2026-12-26): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 42 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/51882673627)
 - FROM BOT closures super-bot (2026-12-27): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 40 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52053641232)
 - FROM BOT closures super-bot (2026-12-28): FAILED its gate: US-KY — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 40 only here · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52208412568)
+- FROM BOT kpc_us_trails (2026-12-28): grade me: national trails data/trails/ — 145 national trails in the index, 39 rebuilt, 6 kept / failed · [run](https://github.com/KentuckyPortableClub/KPC-Data/actions/runs/52264478428)
 - FROM WAITING ROOM (held since 2026-11-20, 38 days): acres data/acres.json held: 1 rows without acres or a source (e.g. US-4564)
 - FROM WAITING ROOM (held since 2026-12-04, 24 days): trails data/trails/US-13182.json held: F-T3 length 12 -> 76 km (outside -25% / +50%)
 - FROM WAITING ROOM (held since 2026-11-08, 50 days): trails data/trails/US-13626.json held: F-T3 length 16 -> 114 km (outside -25% / +50%)
