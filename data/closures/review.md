@@ -1,19 +1,19 @@
 # Closures super-bot: review (2026-12-30; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-30T02:40Z · requests 99 · pages 76 · PDFs 17 · sentences read 398 · unmatched 118 · look-alikes skipped 238 · sources failed 3
+Run: 2026-12-30T08:34Z · requests 99 · pages 76 · PDFs 17 · sentences read 398 · unmatched 118 · look-alikes skipped 238 · sources failed 3
 
 ## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here
 
 ## Sources that failed this run
 
-- US-KY fs-danielboone: HTTP 403 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
+- US-KY fs-danielboone: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
-- US-KY ky-fs-dbnf: HTTP 403 (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
+- US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-30T02:40)
+## US-KY (done, read 2026-12-30T08:34)
 whole 0 · part 0 · hunt 0 · seasonal 0 · note 54 · taken_down 5 · 0 banners
 
-Sources that failed (last items kept): ky-fs-dbnf (HTTP 403); fs-danielboone (HTTP 403); fs-gwj (rest (host resting after an earlier strike; last items kept))
+Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-danielboone (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
 
 Unmatched (two parks or none; for chat 11 to judge):
 - Shanty Hollow Lake boat ramp temporarily closed [ky-fw-alerts] · nearest park name: Dale Hollow State Park (US-1278)
