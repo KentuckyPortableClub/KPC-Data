@@ -1,19 +1,19 @@
-# Closures super-bot: review (2026-12-30; RULE SHEET D; compared quietly, nothing on cards until GO)
+# Closures super-bot: review (2026-12-31; RULE SHEET D; compared quietly, nothing on cards until GO)
 
-Run: 2026-12-30T20:26Z · requests 99 · pages 76 · PDFs 17 · sentences read 394 · unmatched 118 · look-alikes skipped 238 · sources failed 3
+Run: 2026-12-31T03:18Z · requests 99 · pages 76 · PDFs 17 · sentences read 394 · unmatched 118 · look-alikes skipped 238 · sources failed 3
 
-## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 41 only here
+## Kentucky gate: **FAIL** — 15 of 30 of Kentucky's own reader's items found here on the same park (50%); 40 only here
 
 ## Sources that failed this run
 
-- US-KY fs-danielboone: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
+- US-KY fs-danielboone: HTTP 403 (https://www.fs.usda.gov/alerts/danielboone/alerts-notices)
 - US-KY fs-gwj: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/gwj/alerts-notices)
-- US-KY ky-fs-dbnf: rest (host resting after an earlier strike; last items kept) (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
+- US-KY ky-fs-dbnf: HTTP 403 (https://www.fs.usda.gov/alerts/dbnf/alerts-notices)
 
-## US-KY (done, read 2026-12-30T20:26)
-whole 0 · part 0 · hunt 0 · seasonal 0 · note 54 · taken_down 5 · 0 banners
+## US-KY (done, read 2026-12-31T03:18)
+whole 0 · part 0 · hunt 0 · seasonal 0 · note 53 · taken_down 6 · 0 banners
 
-Sources that failed (last items kept): ky-fs-dbnf (rest (host resting after an earlier strike; last items kept)); fs-danielboone (rest (host resting after an earlier strike; last items kept)); fs-gwj (rest (host resting after an earlier strike; last items kept))
+Sources that failed (last items kept): ky-fs-dbnf (HTTP 403); fs-danielboone (HTTP 403); fs-gwj (rest (host resting after an earlier strike; last items kept))
 
 Unmatched (two parks or none; for chat 11 to judge):
 - Shanty Hollow Lake boat ramp temporarily closed [ky-fw-alerts] · nearest park name: Dale Hollow State Park (US-1278)
@@ -47,7 +47,7 @@ Unmatched (two parks or none; for chat 11 to judge):
 - Day of the hunt requirements [ky-fw-public-land] · no park name shares a word
 - EXCEPTIONS [ky-fw-public-land] · no park name shares a word
 
-### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 41 · only there 15
+### Side-by-side vs Kentucky's own reader (kpc_park_alerts.py + hc-): matched 15 · only here 40 · only there 15
 
 - ONLY THERE: US-4687 hc-US-4687-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-3834 hc-US-3834-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
@@ -65,7 +65,6 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY THERE: US-3793 hc-US-3793-2026-11-07: Kentucky Fish & Wildlife: Nov 7–8: closed to everyone except drawn hunters (and one helper each) for
 - ONLY THERE: US-1255 hc-US-1255-2026-11-21: Kentucky Fish & Wildlife: Nov 21–22: closed to everyone except drawn hunters (and one helper each) f
 - ONLY HERE: US-0019 [note] "The Pinnacle restrooms are closed, but portable restrooms are available for use instead"
-- ONLY HERE: US-0019 [note] "Pinnacle Road Temporarily Closed Due to Winter Weather."
 - ONLY HERE: US-0050 [note] "Elevator for Accessible Tour Out of Service."
 - ONLY HERE: US-0050 [note] "Use caution around curves, hills, wildlife, and areas with limited visibility"
 - ONLY HERE: US-0686 [note] "Big South Fork NRRA has announced the temporary closure of the historic Blue Heron Tipple Bridge, e
@@ -89,9 +88,9 @@ Unmatched (two parks or none; for chat 11 to judge):
 - ONLY HERE: US-3793 [note] "The hiking trail located in the no hunting tract off Loop Road, however, is closed Oct. 15-March 15
 - ONLY HERE: US-3808 [note] "Portions of the area are closed to all access Nov. 1-March 15."
 - ONLY HERE: US-3828 [note] "Persons entering the area for any purpose must obtain a Peabody WMA user permit ($15)."
+- ONLY HERE: US-3828 [note] "Peabody WMA has two waterfowl refuge areas that are closed to public access."
 
 - US-0019 · ℹ️ Note: "The Pinnacle restrooms are closed, but portable restrooms are available for use instead" (National Park Service)
-- US-0019 · ℹ️ Part closed (Pinnacle Road Temporarily) updated 2026-12-29: "Pinnacle Road Temporarily Closed Due to Winter Weather." (National Park Service)
 - US-0050 · ℹ️ Note: "Elevator for Accessible Tour Out of Service." (National Park Service)
 - US-0050 · ℹ️ Note: "Use caution around curves, hills, wildlife, and areas with limited visibility" (National Park Service)
 - US-0686 · ℹ️ Part closed (Blue Heron Tipple Bridge) updated 2025-09-29: "Big South Fork NRRA has announced the temporary closure of the historic Blue Heron Tipple Bridge, effective immediately in the interest o · stale: may be out of date: check the agency page
@@ -102,4 +101,5 @@ Unmatched (two parks or none; for chat 11 to judge):
 - US-10153 · ℹ️ Part closed (easternmost tract): "The easternmost tract is currently closed to public use" (Kentucky Fish and Wildlife)
 - US-10170 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during odd-numbered years for mobility-impaired persons." (Kentucky Fish and Wildlife)
 - US-10171 · ℹ️ May not be public land now: "This area is only open during the quota hunt on the second Saturday in December during even-numbered years for mobility-impaired persons.." (Kentucky Fish and Wildlife)
+- US-1273 · ℹ️ Note: "Barren River State Resort Park lodge is closed through spring of 2027." (Kentucky State Parks)
 
