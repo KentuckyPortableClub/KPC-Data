@@ -4020,9 +4020,36 @@
       "finished_at": "2026-10-31T22:59:32+00:00"
     },
     "fs_usda_gov_unit_page_cd34bef426": {
-      "status": "error",
+      "status": "done",
       "agency": "fs.usda.gov unit page",
-      "error": "RuntimeError: index page could not be fetched: HTTP 404 https://www.fs.usda.gov/mapfinder"
+      "index_url": "https://www.fs.usda.gov/mapfinder",
+      "results": {
+        "US-13670": {
+          "status": "NONE",
+          "match_score": 0.0,
+          "park_name": "Rock Creek Recreation Site",
+          "why": "no candidate link scored >= 0.75 against the park name(s) (0 candidate links on 0 pages)",
+          "agency": "fs.usda.gov unit page",
+          "page_url": "https://www.fs.usda.gov/mapfinder",
+          "map_url": null,
+          "kind": null,
+          "map_date": null
+        }
+      },
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 1,
+      "candidates": 0,
+      "browser_used": true,
+      "notes": [
+        "HTTP 403 https://www.fs.usda.gov/mapfinder: trying the headless browser"
+      ],
+      "seconds": 4.2,
+      "finished_at": "2027-01-02T05:57:38+00:00"
     }
   },
   "verified": {

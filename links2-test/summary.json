@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:42:39+00:00",
+  "generated_at": "2027-01-02T05:57:38+00:00",
   "agencies": [
     {
       "agency": "Tennessee State Parks (TDEC)",
@@ -195,14 +195,21 @@
     {
       "agency": "fs.usda.gov unit page",
       "index_url": "https://www.fs.usda.gov/mapfinder",
-      "status": "error",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": "RuntimeError: index page could not be fetched: HTTP 404 https://www.fs.usda.gov/mapfinder",
-      "notes": null
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 1,
+      "candidates": 0,
+      "browser_used": true,
+      "seconds": 4.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.fs.usda.gov/mapfinder: trying the headless browser"
+      ]
     },
     {
       "agency": "fs.usda.gov unit page",
