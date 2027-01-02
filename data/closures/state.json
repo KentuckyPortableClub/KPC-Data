@@ -4,50 +4,87 @@
   "US-KY": {
    "counts": {
     "hunt": 0,
-    "note": 53,
+    "note": 51,
     "part": 0,
     "seasonal": 0,
-    "taken_down": 6,
+    "taken_down": 8,
     "whole": 0
    },
    "failed": 3,
    "items": 59,
-   "read": "2027-01-02T03:58Z",
+   "read": "2027-01-02T15:38Z",
    "sources": 70,
    "status": "done"
   }
  },
- "hosts": {},
+ "hosts": {
+  "www.fs.usda.gov": 1798990952.6049535
+ },
  "last": {
-  "areas": [],
+  "areas": [
+   "US-KY"
+  ],
   "browser": [],
-  "done": [],
-  "failed": [],
+  "done": [
+   "US-KY"
+  ],
+  "failed": [
+   {
+    "area": "US-KY",
+    "src": "fs-danielboone",
+    "url": "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+    "why": "HTTP 403"
+   },
+   {
+    "area": "US-KY",
+    "src": "fs-gwj",
+    "url": "https://www.fs.usda.gov/alerts/gwj/alerts-notices",
+    "why": "rest (host resting after an earlier strike; last items kept)"
+   },
+   {
+    "area": "US-KY",
+    "src": "ky-fs-dbnf",
+    "url": "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+    "why": "HTTP 403"
+   }
+  ],
   "manners": {
    "errors": 0,
-   "for_person_urls": [],
+   "for_person": 2,
+   "for_person_urls": [
+    [
+     "https://www.fs.usda.gov/alerts/dbnf/alerts-notices",
+     "HTTP 403 twice"
+    ],
+    [
+     "https://www.fs.usda.gov/alerts/danielboone/alerts-notices",
+     "HTTP 403 twice"
+    ]
+   ],
    "host_rule": 0,
-   "requests": 0,
-   "rested": 0,
+   "keyed_api": 1,
+   "requests": 105,
+   "rested": 1,
+   "retry403": 2,
    "robots": 0,
-   "strikes": 0
+   "strikes": 4
   },
   "stat": {
    "items": 0,
-   "pages": 0,
-   "pdfs": 0,
-   "requests": 0,
-   "sentences": 0,
-   "sources_failed": 0,
-   "unmatched": 0,
-   "unreadable": 0
+   "pages": 76,
+   "pdfs": 17,
+   "requests": 99,
+   "sentences": 390,
+   "sources_failed": 3,
+   "unmatched": 118,
+   "unreadable": 238
   },
-  "when": "2027-01-02T08:27Z"
+  "when": "2027-01-02T15:38Z"
  },
  "proven": "2026-10-31 (Brandon GO Oct 30 6:07 AM 'Yes': KY closures live Sat Oct 31; dry runs clean Oct 30). The 6-hour schedule runs from now; the site keeps reading the old Kentucky reader until chat 11's side-by-side PASS (CL-5).",
  "test": {
   "matched": 15,
-  "only_here": 40,
+  "only_here": 38,
   "only_there": [
    "hc-US-4687-2026-11-07",
    "hc-US-3834-2026-11-07",
@@ -68,6 +105,6 @@
   "own": 30,
   "result": "FAIL",
   "when": "2027-01-02",
-  "why": "15 of 30 of Kentucky's own reader's items found here on the same park (50%); 40 only here"
+  "why": "15 of 30 of Kentucky's own reader's items found here on the same park (50%); 38 only here"
  }
 }
