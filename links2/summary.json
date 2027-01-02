@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T05:41:21+00:00",
+  "generated_at": "2027-01-02T12:59:19+00:00",
   "agencies": [
     {
       "agency": "Alaska DNR Division of Parks & Outdoor Recreation",
@@ -391,14 +391,21 @@
     {
       "agency": "Louisiana Department of Wildlife and Fisheries",
       "index_url": "https://www.wlf.louisiana.gov/page/wmas-refuges-and-conservation-areas",
-      "status": "error",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": "RuntimeError: index page could not be fetched: HTTP 405 https://www.wlf.louisiana.gov/page/wmas-refuges-and-conservation-areas",
-      "notes": null
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 62
+      },
+      "pages_fetched": 1,
+      "candidates": 0,
+      "browser_used": true,
+      "seconds": 4.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.wlf.louisiana.gov/page/wmas-refuges-and-conservation-areas: trying the headless browser"
+      ]
     },
     {
       "agency": "Maryland DNR Wildlife & Heritage Service",
@@ -868,14 +875,21 @@
     {
       "agency": "Texas Parks and Wildlife Department",
       "index_url": "https://tpwd.texas.gov/state-parks/park-information/maps",
-      "status": "error",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": "RuntimeError: index page could not be fetched: skipped https://tpwd.texas.gov/state-parks/park-information/maps: robots.txt disallows https://tpwd.texas.gov/state-parks/park-information/maps",
-      "notes": null
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 154
+      },
+      "pages_fetched": 1,
+      "candidates": 5,
+      "browser_used": true,
+      "seconds": 5.9,
+      "error": null,
+      "notes": [
+        "index page static HTML (49869 chars, 5 doc links) had no park-matching links; rendering with headless browser"
+      ]
     },
     {
       "agency": "Utah Division of State Parks",
@@ -1143,6 +1157,1070 @@
     {
       "agency": "Wyoming Game and Fish Department",
       "index_url": "https://wgfd.wyo.gov/Public-Access/WHMA",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 257
+      },
+      "pages_fetched": 19,
+      "candidates": 76,
+      "browser_used": false,
+      "seconds": 33.8,
+      "error": null,
+      "notes": []
+    },
+    {
+      "agency": "Wyoming State Parks, Historic Sites & Trails",
+      "index_url": "https://wyoparks.wyo.gov/index.php/maps-brochures",
+      "status": "error",
+      "counts": null,
+      "pages_fetched": null,
+      "candidates": null,
+      "browser_used": null,
+      "seconds": null,
+      "error": "RuntimeError: index page could not be fetched: skipped https://wyoparks.wyo.gov/index.php/maps-brochures: robots.txt disallows https://wyoparks.wyo.gov/index.php/maps-brochures",
+      "notes": null
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/delta-wild-and-scenic-river-wayside",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 37,
+      "candidates": 525,
+      "browser_used": true,
+      "seconds": 61.9,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/clearwater-creek-wayside",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 494,
+      "browser_used": true,
+      "seconds": 54.0,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/brushkana-creek-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 35,
+      "candidates": 506,
+      "browser_used": true,
+      "seconds": 55.7,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/paxson-lake-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 58.4,
+      "error": null,
+      "notes": [
+        "HTTP 404 https://www.blm.gov/visit/denaliclearwateral-conservation-lands/alaska/delta-wsr",
+        "HTTP 404 https://www.blm.gov/visit/denaliclearwater",
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/sourdough-creek-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 35,
+      "candidates": 501,
+      "browser_used": true,
+      "seconds": 55.9,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/eagle-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/walker-fork-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/programs/national-conservation-lands/alaska/fortymile-wsr",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 36,
+      "candidates": 510,
+      "browser_used": true,
+      "seconds": 59.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/five-mile-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/arctic-circle-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/marion-creek-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.6,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/galbraith-lake-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/fred-blixt-cabin",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/mount-prindle-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 54.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/ophir-creek-campground-0",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 45,
+      "candidates": 684,
+      "browser_used": true,
+      "seconds": 70.8,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/cripple-creek-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/pinnell-mountain-trail",
+      "status": "done",
+      "counts": {
+        "OK": 1,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 59.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/fort-egbert-national-historic-site",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 53.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/sites/default/files/docs/2022-06/News%20Release.Fowl%20River_FINAL.pdf",
+      "status": "error",
+      "counts": null,
+      "pages_fetched": null,
+      "candidates": null,
+      "browser_used": null,
+      "seconds": null,
+      "error": "RuntimeError: index page could not be fetched: ",
+      "notes": null
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/dos-cabezas-mountains-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 53.7,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/sunshine-loop-and-dutchman-mountain-bike-trails",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.5,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/eagletail-mountains-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/trigo-mountain-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.5,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/new-water-mountains-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/wabayuma-peak-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 36,
+      "candidates": 510,
+      "browser_used": true,
+      "seconds": 60.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/virgin-river-canyon-recreation-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/little-pan-staging-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/dominguez-escalante-site",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 54.5,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/hot-well-dunes",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/round-mountain-rockhound-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 494,
+      "browser_used": true,
+      "seconds": 54.7,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/sears-point",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 496,
+      "browser_used": true,
+      "seconds": 55.6,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/visit/sears-point: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/boulders-ohv-staging-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/agua-fria",
+      "status": "done",
+      "counts": {
+        "OK": 1,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 42,
+      "candidates": 584,
+      "browser_used": true,
+      "seconds": 68.8,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/national-conservation-lands/arizona/sonoran-desert",
+      "status": "done",
+      "counts": {
+        "OK": 1,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 56,
+      "candidates": 771,
+      "browser_used": true,
+      "seconds": 104.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/stateline-campground",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 53.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/honeymoon-trail",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/little-black-mountain-petroglyph-site",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 35,
+      "candidates": 501,
+      "browser_used": true,
+      "seconds": 55.8,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/beaver-dam-mountains-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/las-cienegas-national-conservation-area",
+      "status": "done",
+      "counts": {
+        "OK": 1,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 34,
+      "candidates": 494,
+      "browser_used": true,
+      "seconds": 57.0,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/muggins-mountain-wilderness",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 53.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/mittry-lake-wildlife-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.6,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/national-conservation-lands/arizona/gilabox",
+      "status": "done",
+      "counts": {
+        "OK": 1,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 53,
+      "candidates": 679,
+      "browser_used": true,
+      "seconds": 89.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/programs/national-conservation-lands/california/merced-wsr#:~:text=From%20Yosemite%20National%20Park%2C%20the,this%20Wild%20and%20Scenic%20River.",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 35,
+      "candidates": 497,
+      "browser_used": true,
+      "seconds": 56.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/trona-pinnacles",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/rainbow-basin-natural-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 492,
+      "browser_used": true,
+      "seconds": 54.3,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/el-mirage-ohv-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 494,
+      "browser_used": true,
+      "seconds": 54.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/stoddard-valley-ohv-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 493,
+      "browser_used": true,
+      "seconds": 54.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/nevada/montgomery-pass",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 490,
+      "browser_used": true,
+      "seconds": 54.0,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/clear-creek-greenway",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 36,
+      "candidates": 564,
+      "browser_used": true,
+      "seconds": 57.4,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/programs/national-conservation-lands/california/alabama-hills-national-scenic-area",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 1,
+        "SHARED": 0,
+        "NONE": 0
+      },
+      "pages_fetched": 36,
+      "candidates": 518,
+      "browser_used": true,
+      "seconds": 59.2,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/site-page/programs-national-conservation-lands-colorado-palisade-wsa",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 490,
+      "browser_used": true,
+      "seconds": 55.1,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/site-page/programs-national-conservation-lands-colorado-sewemup-wsa",
+      "status": "done",
+      "counts": {
+        "OK": 0,
+        "POSSIBLE": 0,
+        "SHARED": 0,
+        "NONE": 1
+      },
+      "pages_fetched": 34,
+      "candidates": 490,
+      "browser_used": true,
+      "seconds": 56.0,
+      "error": null,
+      "notes": [
+        "HTTP 403 https://www.blm.gov/programs/national-conservation-lands/colorado/canyons-of-the-ancients/visitor-center: trying the headless browser",
+        "HTTP 403 https://www.blm.gov/programs/natural-resources/native-plant-communities/pollinators: trying the headless browser"
+      ]
+    },
+    {
+      "agency": "blm.gov unit page",
+      "index_url": "https://www.blm.gov/visit/little-book-cliffs-wsa",
       "status": "partial",
       "counts": null,
       "pages_fetched": null,
@@ -1150,654 +2228,6 @@
       "browser_used": null,
       "seconds": null,
       "error": "time budget reached during crawl",
-      "notes": null
-    },
-    {
-      "agency": "Wyoming State Parks, Historic Sites & Trails",
-      "index_url": "https://wyoparks.wyo.gov/index.php/maps-brochures",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/delta-wild-and-scenic-river-wayside",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/clearwater-creek-wayside",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/brushkana-creek-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/paxson-lake-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/sourdough-creek-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/eagle-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/walker-fork-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/programs/national-conservation-lands/alaska/fortymile-wsr",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/five-mile-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/arctic-circle-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/marion-creek-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/galbraith-lake-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/fred-blixt-cabin",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/mount-prindle-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/ophir-creek-campground-0",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/cripple-creek-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/pinnell-mountain-trail",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/fort-egbert-national-historic-site",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/sites/default/files/docs/2022-06/News%20Release.Fowl%20River_FINAL.pdf",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/dos-cabezas-mountains-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/sunshine-loop-and-dutchman-mountain-bike-trails",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/eagletail-mountains-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/trigo-mountain-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/new-water-mountains-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/wabayuma-peak-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/virgin-river-canyon-recreation-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/little-pan-staging-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/dominguez-escalante-site",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/hot-well-dunes",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/round-mountain-rockhound-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/sears-point",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/boulders-ohv-staging-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/agua-fria",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/national-conservation-lands/arizona/sonoran-desert",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/stateline-campground",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/honeymoon-trail",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/little-black-mountain-petroglyph-site",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/beaver-dam-mountains-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/las-cienegas-national-conservation-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/muggins-mountain-wilderness",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/mittry-lake-wildlife-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/national-conservation-lands/arizona/gilabox",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/programs/national-conservation-lands/california/merced-wsr#:~:text=From%20Yosemite%20National%20Park%2C%20the,this%20Wild%20and%20Scenic%20River.",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/trona-pinnacles",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/rainbow-basin-natural-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/el-mirage-ohv-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/stoddard-valley-ohv-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/programs/wild-horse-and-burro/herd-management/herd-management-areas/nevada/montgomery-pass",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/clear-creek-greenway",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/programs/national-conservation-lands/california/alabama-hills-national-scenic-area",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/site-page/programs-national-conservation-lands-colorado-palisade-wsa",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/site-page/programs-national-conservation-lands-colorado-sewemup-wsa",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
-      "notes": null
-    },
-    {
-      "agency": "blm.gov unit page",
-      "index_url": "https://www.blm.gov/visit/little-book-cliffs-wsa",
-      "status": "not started",
-      "counts": null,
-      "pages_fetched": null,
-      "candidates": null,
-      "browser_used": null,
-      "seconds": null,
-      "error": null,
       "notes": null
     },
     {
@@ -16706,9 +17136,9 @@
     }
   ],
   "totals": {
-    "OK": 391,
-    "POSSIBLE": 175,
+    "OK": 396,
+    "POSSIBLE": 176,
     "SHARED": 40,
-    "NONE": 6724
+    "NONE": 6718
   }
 }
