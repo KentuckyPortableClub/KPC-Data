@@ -98,8 +98,15 @@
   "kpc-map-links.yml|2027-01-02T05:10:00+00:00": "2027-01-02T05:56+00:00 started",
   "kpc-tile-index.yml|2027-01-02T07:46:00+00:00": "2027-01-02T08:57+00:00 started",
   "kpc-copy-from-links.yml|2027-01-02T10:11:00+00:00": "2027-01-02T10:57+00:00 started",
-  "kpc-copy-from-links.yml|2027-01-02T12:11:00+00:00": "2027-01-02T12:57+00:00 started"
+  "kpc-copy-from-links.yml|2027-01-02T12:11:00+00:00": "2027-01-02T12:57+00:00 started",
+  "kpc-closures.yml|2027-01-02T13:38:00+00:00": "2027-01-02T15:37+00:00 started",
+  "kpc-copy-from-links.yml|2027-01-02T15:11:00+00:00": "2027-01-02T15:37+00:00 started",
+  "kpc-youtube-comments.yml|2027-01-02T13:36:00+00:00": "2027-01-02T15:37+00:00 skipped (not restarted)"
  },
- "last": "2027-01-02T13:31+00:00",
- "last_restarted": []
+ "last": "2027-01-02T15:37+00:00",
+ "last_restarted": [
+  "kpc-closures.yml (missed Jan 02 13:38 UTC)",
+  "kpc-copy-from-links.yml (missed Jan 02 15:11 UTC)",
+  "kpc-youtube-comments.yml (missed Jan 02 13:36 UTC, NOT restarted: its next scheduled run catches up)"
+ ]
 }
